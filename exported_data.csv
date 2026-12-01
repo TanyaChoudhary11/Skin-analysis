@@ -1,0 +1,1001 @@
+Name,Age,Gender,Location,Diet,Water Intake (liters/day),Hydration Level,Skin Concerns,Skin Texture,Skin Color,Skin Problems,Allergies,Sun Exposure (hours/day),Sleep (hours/night),Stress Level,Smoking Habit,Exercise Frequency (times/week),Skin Type,SPF Usage
+David Thomas,22,Male,"Curryview, Ukraine",Vegetarian,2.4,High,"Pigmentation, Redness",Rough,Medium,Psoriasis,"Dust, None",4.4,5,Moderate,No,0,Combination,Regular
+Derrick Baker,45,Other,"Cardenasbury, Sri Lanka",Vegetarian,3.0,High,Redness,Smooth,Olive,Psoriasis,Dust,4.9,9,High,No,3,Oily,Regular
+Susan Edwards,67,Female,"West Kathryn, Germany",Vegetarian,1.7,High,"Wrinkles, Pigmentation",Rough,Dark,Eczema,"Dust, Pollen",0.3,5,Moderate,Yes,7,Oily,Regular
+Kelsey Warren,46,Other,"North Danielle, Dominica",Non-Vegetarian,1.0,High,"Wrinkles, Redness, Acne",Smooth,Dark,,,4.5,8,Moderate,No,5,Normal,Occasional
+Jennifer Estrada,53,Other,"West Tracyton, Luxembourg",Vegan,2.5,Moderate,"Pigmentation, Wrinkles",Smooth,Medium,Psoriasis,"None, Pollen",1.7,8,Low,No,0,Normal,Never
+Destiny Baldwin,31,Male,"Jessicafurt, Seychelles",Vegan,4.0,Low,Dryness,Rough,Dark,Psoriasis,,5.1,8,Low,No,0,Dry,Regular
+Courtney Delacruz,44,Other,"Lake Douglasbury, Sudan",Non-Vegetarian,3.1,Moderate,"Redness, Dryness",Smooth,Olive,Psoriasis,"Pollen, None",0.6,4,High,Yes,0,Combination,Occasional
+Dana Kaiser,35,Other,"East Brittney, Nigeria",Vegan,1.0,Low,"Dryness, Pigmentation",Combination,Olive,Psoriasis,,0.5,9,Low,Yes,7,Combination,Occasional
+Anthony Johnston,38,Male,"Cassandraville, Costa Rica",Non-Vegetarian,3.2,Low,Wrinkles,Smooth,Medium,Psoriasis,Pollen,1.8,9,Low,No,7,Combination,Occasional
+Ronald Graham,53,Male,"Blairland, Aruba",Vegetarian,1.7,Moderate,"Wrinkles, Dryness",Rough,Dark,Eczema,Dust,0.3,9,High,Yes,2,Combination,Occasional
+Jerry Perez,69,Male,"Sotochester, Ukraine",Vegetarian,2.6,Moderate,"Pigmentation, Redness",Rough,Dark,Psoriasis,Dust,5.8,4,Low,No,0,Combination,Occasional
+Michael Brown,48,Other,"Pooleton, Bermuda",Vegetarian,2.0,High,"Wrinkles, Pigmentation",Combination,Dark,,,2.8,9,Moderate,Yes,3,Combination,Regular
+Bradley Douglas,50,Other,"Johnburgh, Turks and Caicos Islands",Vegetarian,4.0,High,Pigmentation,Smooth,Fair,Psoriasis,Dust,5.3,8,Low,Yes,4,Combination,Occasional
+Rebecca Hernandez,36,Male,"Lake Matthew, Vanuatu",Vegetarian,3.5,Low,"Pigmentation, Dryness, Wrinkles",Rough,Fair,Eczema,,1.0,10,High,No,2,Dry,Never
+Mr. Miguel Allen DDS,39,Male,"Jerrymouth, Guatemala",Non-Vegetarian,1.9,Low,"Wrinkles, Dryness",Smooth,Olive,Psoriasis,,3.0,10,High,Yes,0,Normal,Regular
+Abigail Williams,22,Female,"Ericksonfurt, Philippines",Vegan,3.2,High,"Dryness, Pigmentation, Redness",Combination,Olive,,,3.7,7,Moderate,Yes,5,Dry,Never
+Matthew Dunn,69,Other,"South Robert, Peru",Vegan,1.3,High,"Acne, Dryness, Redness",Rough,Fair,Psoriasis,,1.1,4,Moderate,Yes,1,Combination,Never
+Dawn Smith,50,Male,"East Jesseberg, Sudan",Non-Vegetarian,1.0,High,"Acne, Pigmentation",Smooth,Fair,Psoriasis,"Pollen, None",5.3,9,Moderate,No,4,Dry,Occasional
+Colin King,53,Male,"New Markview, Colombia",Vegetarian,2.0,Moderate,"Dryness, Redness, Wrinkles",Rough,Dark,,"None, Dust",4.5,5,High,Yes,6,Oily,Never
+Dr. Andrea Murphy,48,Male,"Dawnfurt, Cocos (Keeling) Islands",Vegan,3.2,Low,Acne,Smooth,Olive,Eczema,"Dust, None",4.6,6,Low,No,0,Dry,Occasional
+Zachary Kane,39,Female,"Christensenborough, Rwanda",Vegan,3.7,Moderate,"Wrinkles, Acne",Smooth,Dark,Psoriasis,Dust,4.5,4,Low,No,5,Dry,Never
+Gregory Cuevas,48,Other,"West Keithberg, Zimbabwe",Vegetarian,2.0,High,Redness,Rough,Dark,,"Dust, None",5.3,10,Moderate,No,4,Normal,Never
+Samantha Kelley,39,Male,"Lauraton, Norfolk Island",Non-Vegetarian,3.4,Moderate,"Wrinkles, Acne",Smooth,Fair,Psoriasis,Dust,0.1,5,Low,No,3,Normal,Never
+Cameron Hoover,63,Other,"Stevenshire, Chad",Vegetarian,3.6,Low,"Dryness, Acne",Combination,Medium,Psoriasis,Dust,0.3,5,Low,No,7,Combination,Regular
+Caitlyn Jones,57,Female,"Kathleenton, Korea",Vegan,1.5,Moderate,"Redness, Wrinkles, Dryness",Combination,Dark,Eczema,"Dust, None",4.8,10,Low,No,6,Oily,Regular
+Kayla Schneider,23,Other,"Ericksonport, Luxembourg",Vegan,3.9,Moderate,"Dryness, Wrinkles",Rough,Olive,Psoriasis,Dust,2.5,5,Low,Yes,7,Dry,Regular
+Logan Mendez,40,Other,"Martinfort, Bolivia",Vegan,3.0,High,Wrinkles,Combination,Olive,,,2.8,8,High,No,1,Combination,Occasional
+Jeremy Martinez,67,Female,"East Jessicaland, Sri Lanka",Vegetarian,3.2,High,Acne,Smooth,Fair,,,2.1,5,Moderate,Yes,1,Normal,Occasional
+Darrell Valenzuela,44,Female,"Johnsontown, Nauru",Vegetarian,2.7,Low,Dryness,Combination,Olive,,"None, Dust",3.0,10,Moderate,No,0,Normal,Regular
+Cynthia Little,23,Male,"Conwayborough, Botswana",Vegan,1.3,High,"Wrinkles, Dryness, Pigmentation",Rough,Medium,,,1.2,7,Low,Yes,7,Oily,Occasional
+Glenn Wilson,45,Other,"Marvinfurt, Kyrgyz Republic",Vegetarian,1.9,Low,"Redness, Wrinkles",Rough,Dark,Psoriasis,,1.3,8,Moderate,Yes,1,Oily,Regular
+Marie Harper,22,Female,"New Traci, Norfolk Island",Vegan,1.9,High,Redness,Smooth,Fair,Psoriasis,Pollen,4.1,8,Moderate,Yes,2,Oily,Never
+Cody Fields,30,Female,"Jasonview, Jersey",Vegetarian,2.7,Moderate,"Redness, Dryness, Pigmentation",Combination,Fair,Eczema,"Pollen, None",1.9,8,Moderate,Yes,1,Oily,Regular
+Dr. Victoria Davis,52,Male,"Richardville, Puerto Rico",Non-Vegetarian,2.6,Low,"Dryness, Wrinkles",Combination,Fair,,Pollen,4.4,6,High,Yes,3,Normal,Regular
+Mr. Jordan Wilson,28,Female,"West Corey, Guatemala",Non-Vegetarian,3.5,Moderate,"Wrinkles, Acne, Redness",Combination,Olive,Psoriasis,,1.6,9,High,Yes,0,Dry,Never
+Antonio Barron,35,Other,"Sarahside, Wallis and Futuna",Vegetarian,3.1,Moderate,"Redness, Wrinkles, Pigmentation",Rough,Dark,,,3.2,5,High,Yes,7,Normal,Occasional
+Emily Obrien,24,Male,"East Cherylbury, Comoros",Vegan,2.4,Moderate,"Acne, Dryness",Combination,Fair,Eczema,,3.5,8,Low,Yes,4,Combination,Never
+Gwendolyn Pierce,25,Other,"North Alan, Georgia",Vegan,2.6,Low,"Pigmentation, Dryness",Rough,Dark,,,3.9,4,Moderate,No,4,Normal,Occasional
+Steven Anderson,50,Other,"Murphyfort, Greece",Non-Vegetarian,3.2,Moderate,Redness,Combination,Olive,,,3.6,4,High,Yes,1,Dry,Regular
+Jennifer Cox,18,Other,"Erikaberg, Belgium",Non-Vegetarian,2.7,Low,"Redness, Wrinkles, Pigmentation",Smooth,Dark,Psoriasis,,0.3,7,Moderate,No,2,Combination,Occasional
+Heather Alvarez,25,Male,"East Jeromeshire, Saint Vincent and the Grenadines",Vegetarian,3.6,Low,Wrinkles,Rough,Olive,Psoriasis,Pollen,0.5,9,Moderate,Yes,4,Combination,Regular
+Shelly Brown,39,Female,"Kimmouth, New Zealand",Vegetarian,1.9,Moderate,"Dryness, Pigmentation",Rough,Olive,,"Pollen, Dust",2.7,9,High,Yes,5,Dry,Regular
+Daniel Chandler,59,Male,"Port Nicholas, Chad",Vegetarian,3.7,Moderate,Dryness,Combination,Fair,Psoriasis,"Dust, None",0.9,6,Moderate,Yes,4,Dry,Occasional
+Sandra Rivera,57,Female,"Melindafort, Barbados",Vegan,2.9,Low,"Redness, Acne, Pigmentation",Smooth,Olive,Eczema,"Dust, Pollen",0.5,6,High,Yes,3,Dry,Never
+Edward Carter Jr.,51,Female,"Lake Christopherfort, United States Minor Outlying Islands",Vegetarian,1.8,Moderate,Dryness,Combination,Medium,Psoriasis,Dust,5.4,7,High,Yes,0,Combination,Never
+Leah Ward,50,Other,"East Michael, Guyana",Non-Vegetarian,2.9,High,"Dryness, Redness, Pigmentation",Smooth,Medium,Eczema,Dust,3.4,9,Moderate,Yes,6,Oily,Regular
+Robin Brooks,66,Female,"Aprilmouth, Papua New Guinea",Non-Vegetarian,1.5,Moderate,"Dryness, Redness",Smooth,Medium,,,4.3,9,Moderate,No,4,Oily,Regular
+Vanessa Bailey,32,Male,"Leestad, Taiwan",Vegetarian,2.7,Low,"Wrinkles, Pigmentation",Rough,Dark,Psoriasis,"Dust, None",5.5,5,High,Yes,5,Normal,Never
+Kelly Kelley,45,Other,"Port Amanda, Yemen",Non-Vegetarian,3.7,Moderate,"Dryness, Acne, Redness",Rough,Olive,,Pollen,3.5,7,High,No,6,Combination,Occasional
+Jonathan Griffin,35,Female,"Chelseashire, Moldova",Vegetarian,1.0,High,"Wrinkles, Pigmentation, Dryness",Combination,Fair,Eczema,,1.3,8,High,Yes,6,Combination,Occasional
+Anthony Hooper,20,Female,"Robertsside, Namibia",Vegetarian,3.4,Low,Acne,Smooth,Olive,,"None, Dust",3.5,8,Moderate,No,5,Dry,Occasional
+Kathryn Taylor,23,Female,"Farrellhaven, India",Non-Vegetarian,3.5,Moderate,Acne,Rough,Fair,Eczema,,1.0,4,Low,Yes,2,Combination,Never
+Lori Harrison,64,Female,"Jenkinsview, Botswana",Vegan,1.8,High,"Pigmentation, Dryness, Wrinkles",Smooth,Dark,,,5.3,4,Low,Yes,7,Combination,Never
+Meghan Daniels,53,Male,"West Davidchester, Guadeloupe",Non-Vegetarian,1.3,Low,Dryness,Smooth,Medium,,Pollen,5.1,6,Moderate,No,7,Dry,Occasional
+Steven Perez,38,Female,"Port Brianburgh, Djibouti",Vegan,1.8,Low,"Dryness, Wrinkles, Acne",Combination,Dark,,Dust,0.5,7,Moderate,No,6,Normal,Never
+Eric Miller,20,Female,"Alexandershire, Timor-Leste",Non-Vegetarian,3.2,Moderate,Redness,Combination,Fair,Eczema,,4.9,6,Moderate,Yes,2,Dry,Occasional
+Denise Avila,21,Male,"Port Ashley, Antigua and Barbuda",Non-Vegetarian,1.0,Low,"Redness, Acne, Wrinkles",Combination,Dark,Psoriasis,,2.9,9,High,No,2,Dry,Regular
+Katrina Herring,26,Male,"Smithtown, Cyprus",Non-Vegetarian,2.1,Low,"Wrinkles, Dryness",Combination,Fair,Psoriasis,"Dust, None",2.1,8,High,No,2,Oily,Occasional
+Paul Torres,41,Female,"Kariborough, Mongolia",Vegan,2.3,High,"Dryness, Acne, Redness",Combination,Olive,Psoriasis,,2.8,7,Moderate,No,5,Normal,Regular
+Benjamin Hill,26,Male,"Nicholston, Slovakia (Slovak Republic)",Non-Vegetarian,2.3,High,"Dryness, Wrinkles",Combination,Medium,,"Pollen, None",2.1,6,Moderate,Yes,7,Dry,Regular
+Michael Nash,42,Female,"Campbelltown, Anguilla",Non-Vegetarian,3.8,Low,"Acne, Redness, Dryness",Rough,Dark,Psoriasis,,5.4,7,Low,No,5,Dry,Occasional
+Patrick Harmon,49,Other,"Joshuahaven, Bahrain",Non-Vegetarian,1.7,High,Acne,Rough,Olive,,,2.3,9,Low,No,5,Dry,Regular
+John Rivera,58,Male,"Francotown, Italy",Vegan,1.9,Low,"Redness, Acne",Smooth,Medium,Eczema,Dust,1.7,5,Moderate,No,7,Dry,Regular
+Hannah Stuart,38,Male,"Abigailmouth, Myanmar",Vegan,3.9,Moderate,"Pigmentation, Wrinkles",Smooth,Olive,Eczema,,0.9,10,Low,Yes,6,Dry,Never
+Kim Galvan,67,Male,"Jonshire, Bahrain",Vegetarian,3.0,Low,"Pigmentation, Dryness",Rough,Olive,Eczema,Pollen,4.9,4,Low,Yes,1,Combination,Regular
+Melissa Reynolds,60,Male,"Brianshire, Gabon",Vegetarian,2.5,High,"Pigmentation, Dryness",Rough,Fair,,"Dust, Pollen",2.2,8,High,No,5,Oily,Regular
+William Matthews,36,Male,"North Steven, French Guiana",Non-Vegetarian,2.2,Moderate,Dryness,Combination,Fair,Psoriasis,,5.3,10,Moderate,Yes,3,Oily,Never
+Joshua Hatfield,19,Male,"New Janet, Sudan",Vegetarian,3.9,High,Pigmentation,Smooth,Olive,,"None, Dust",2.0,7,High,Yes,4,Oily,Never
+Brett Johnson,36,Other,"New Karenshire, Netherlands Antilles",Vegetarian,2.9,High,Dryness,Rough,Dark,Eczema,,2.3,6,Low,Yes,5,Oily,Regular
+Jonathan Guerra,66,Female,"East Edward, Serbia",Non-Vegetarian,3.3,High,Acne,Rough,Olive,,Pollen,5.6,7,Low,No,6,Normal,Regular
+Samuel Rogers,18,Other,"Trevinoland, Niger",Non-Vegetarian,3.8,High,"Pigmentation, Wrinkles",Combination,Dark,,,0.4,5,High,Yes,6,Oily,Occasional
+Laura Barron,66,Other,"Lake Marktown, Saint Barthelemy",Non-Vegetarian,2.3,Low,"Acne, Wrinkles, Dryness",Combination,Dark,,Dust,3.8,5,Low,No,7,Normal,Regular
+Stephanie Ferguson,39,Male,"Newmanberg, Sierra Leone",Non-Vegetarian,3.6,High,"Dryness, Pigmentation",Combination,Medium,,"Pollen, Dust",2.4,8,Moderate,No,1,Dry,Occasional
+Mackenzie Cook,41,Other,"Beckhaven, United States Virgin Islands",Non-Vegetarian,2.2,High,"Acne, Redness",Smooth,Medium,,,3.1,6,Low,No,4,Oily,Regular
+Erik Hayes,45,Male,"Robertland, Mongolia",Non-Vegetarian,3.2,High,Acne,Rough,Medium,Eczema,,4.0,10,Low,Yes,4,Oily,Occasional
+Rachel Crane,70,Female,"Wrightville, Central African Republic",Vegetarian,3.5,Moderate,Dryness,Combination,Dark,Psoriasis,Dust,5.9,8,High,No,3,Combination,Regular
+Richard Morse,65,Female,"Hesterport, Algeria",Non-Vegetarian,1.7,Low,Pigmentation,Rough,Fair,,,5.9,5,High,Yes,2,Dry,Never
+Tina Baker,22,Male,"Anthonyshire, China",Vegetarian,2.6,High,"Dryness, Pigmentation, Redness",Combination,Fair,Eczema,,4.9,10,High,No,4,Oily,Occasional
+Brooke Taylor,46,Other,"Jennifertown, El Salvador",Vegan,2.8,High,Acne,Rough,Medium,Psoriasis,Pollen,1.4,10,Low,No,7,Dry,Regular
+Shane Wilson,57,Male,"Mitchellstad, Nauru",Vegetarian,1.2,Low,"Pigmentation, Acne",Rough,Dark,Eczema,,4.2,5,High,Yes,3,Combination,Never
+Paula Miles,59,Male,"New Lisaview, Togo",Non-Vegetarian,2.3,Low,Dryness,Combination,Dark,Psoriasis,,3.9,10,Low,Yes,3,Dry,Never
+Denise Wallace,49,Other,"Garcialand, Nepal",Vegetarian,1.9,Moderate,"Wrinkles, Acne, Pigmentation",Combination,Medium,Psoriasis,"None, Pollen",4.5,5,High,Yes,4,Oily,Never
+Laura Blair,70,Female,"West Justin, Lebanon",Non-Vegetarian,2.2,High,"Dryness, Acne",Rough,Dark,Eczema,,5.1,9,Moderate,No,4,Dry,Never
+Jennifer Valenzuela,26,Other,"Millermouth, Holy See (Vatican City State)",Non-Vegetarian,1.3,High,"Acne, Wrinkles",Combination,Medium,,,4.2,10,Moderate,Yes,6,Normal,Regular
+Hannah Anderson,30,Other,"West Frankport, French Guiana",Vegan,1.7,Moderate,"Acne, Wrinkles, Dryness",Rough,Dark,Eczema,,4.2,7,High,No,2,Oily,Regular
+Wanda Gomez,24,Female,"Port Davidfurt, Kazakhstan",Non-Vegetarian,3.3,Moderate,Redness,Smooth,Medium,Eczema,Pollen,1.3,10,Low,Yes,3,Combination,Regular
+Kristy Marsh,36,Male,"Brandishire, Tokelau",Vegan,3.6,Low,"Pigmentation, Acne",Rough,Dark,,"Pollen, None",5.1,6,Moderate,No,7,Oily,Regular
+Michael King,24,Female,"Allenbury, Kyrgyz Republic",Vegetarian,4.0,Low,Redness,Combination,Dark,Eczema,,1.8,9,Low,Yes,5,Oily,Occasional
+David White,69,Other,"Lake Michele, Palestinian Territory",Non-Vegetarian,2.7,Moderate,Wrinkles,Combination,Olive,Eczema,Pollen,3.5,4,Moderate,Yes,5,Normal,Never
+Heidi Rogers,39,Other,"Hodgesstad, Gibraltar",Vegetarian,2.4,High,Acne,Rough,Medium,Eczema,Pollen,1.1,7,High,No,7,Combination,Occasional
+Steve Brown,58,Male,"Williamsberg, Chad",Vegan,2.3,High,Redness,Combination,Fair,Psoriasis,Dust,3.6,9,Low,No,0,Oily,Never
+Alex Taylor,35,Other,"West Caroline, Ukraine",Vegan,1.7,Moderate,"Dryness, Acne, Wrinkles",Combination,Dark,Psoriasis,,4.5,10,Moderate,No,2,Normal,Never
+Jorge Garcia MD,62,Female,"Flowersbury, Georgia",Vegetarian,2.7,Low,"Wrinkles, Pigmentation",Rough,Medium,Eczema,"Dust, Pollen",4.6,9,Moderate,Yes,3,Normal,Regular
+Brian Vazquez,21,Female,"Robertsmouth, Heard Island and McDonald Islands",Vegan,3.5,Low,"Wrinkles, Redness, Pigmentation",Smooth,Fair,Psoriasis,Dust,2.6,9,High,Yes,1,Combination,Never
+Paula Singh,28,Female,"Jamesberg, Zambia",Vegan,2.8,Moderate,"Pigmentation, Acne, Dryness",Smooth,Dark,,,1.1,6,Low,No,0,Oily,Regular
+Robert Goodman,67,Other,"Teresaview, Palau",Non-Vegetarian,2.1,High,"Acne, Wrinkles",Rough,Olive,Eczema,"Dust, None",0.6,4,Low,Yes,0,Oily,Never
+Raymond Wallace,20,Female,"New Craig, United States Virgin Islands",Vegetarian,3.0,High,"Acne, Wrinkles, Pigmentation",Rough,Fair,Psoriasis,"Pollen, Dust",3.8,5,High,Yes,7,Dry,Occasional
+Tyrone Beasley,62,Other,"Cooktown, Italy",Non-Vegetarian,3.1,Low,"Acne, Dryness, Redness",Smooth,Olive,Eczema,"Pollen, Dust",5.0,4,Moderate,Yes,4,Dry,Never
+Erin Schwartz,69,Female,"South Amandaport, Uruguay",Vegan,2.0,High,"Acne, Dryness, Pigmentation",Rough,Dark,Eczema,"Pollen, None",0.9,8,Low,No,7,Dry,Regular
+Michael Willis,53,Other,"Ronnieside, Nicaragua",Vegan,1.7,High,"Pigmentation, Dryness",Smooth,Medium,Eczema,"Dust, None",3.9,10,Low,No,6,Oily,Occasional
+David Dodson,32,Male,"North Wendy, Angola",Non-Vegetarian,2.0,Low,Pigmentation,Combination,Dark,Eczema,,1.9,8,Moderate,No,4,Combination,Regular
+Sandra Wilcox,42,Other,"Cannonshire, Antarctica (the territory South of 60 deg S)",Vegetarian,2.3,Moderate,"Wrinkles, Pigmentation, Acne",Rough,Medium,,Pollen,2.8,7,Low,Yes,1,Normal,Regular
+Kara Berger,57,Other,"West Sarah, Seychelles",Non-Vegetarian,3.8,Moderate,Redness,Rough,Olive,Eczema,"None, Dust",0.9,10,Moderate,Yes,2,Oily,Occasional
+Dr. Victoria Ramos DVM,29,Other,"Lake Matthewside, Mayotte",Vegetarian,1.7,High,"Wrinkles, Pigmentation",Combination,Dark,,"Dust, None",1.5,7,Moderate,No,0,Normal,Never
+Ashley Barber,47,Female,"Goodmanberg, Turks and Caicos Islands",Vegan,4.0,High,Acne,Combination,Fair,Eczema,"Dust, None",1.9,5,Low,Yes,6,Dry,Never
+Kathryn Butler,62,Other,"Coleburgh, Mongolia",Vegan,1.7,Moderate,"Acne, Pigmentation",Rough,Olive,Psoriasis,,1.8,5,Low,Yes,4,Dry,Never
+Lauren Scott,49,Other,"Port Robert, Afghanistan",Vegan,1.7,Moderate,"Wrinkles, Redness",Rough,Dark,,Pollen,3.8,5,Moderate,Yes,7,Dry,Occasional
+Natasha Floyd,33,Other,"Tonyaborough, Romania",Non-Vegetarian,1.9,Moderate,"Dryness, Acne, Wrinkles",Rough,Olive,,"None, Dust",2.5,4,Moderate,Yes,4,Combination,Regular
+Nicholas Cook,27,Other,"East Josephton, Thailand",Non-Vegetarian,1.6,Moderate,"Dryness, Pigmentation",Smooth,Olive,,,5.5,6,Low,Yes,0,Dry,Regular
+Jason Thompson,58,Male,"Fernandezfurt, Guadeloupe",Non-Vegetarian,1.2,Low,Pigmentation,Combination,Dark,,"None, Pollen",2.0,9,High,Yes,7,Normal,Never
+Ivan Smith,70,Male,"Pagefort, Saint Martin",Vegan,3.5,Low,"Dryness, Wrinkles, Acne",Smooth,Fair,,"Pollen, Dust",3.0,10,High,Yes,1,Combination,Never
+Jade Garcia,28,Other,"South Evanborough, Maldives",Non-Vegetarian,3.7,High,"Pigmentation, Redness, Acne",Rough,Dark,,"Dust, Pollen",1.4,7,Low,No,0,Normal,Regular
+Shawn Graves,22,Female,"Jessicaton, Cook Islands",Vegan,2.0,Low,Dryness,Smooth,Dark,Psoriasis,Dust,1.2,8,High,No,0,Oily,Occasional
+Vernon Stone,26,Other,"Popebury, Isle of Man",Vegetarian,2.5,Moderate,Dryness,Smooth,Dark,,,4.9,5,High,No,6,Normal,Never
+Jacqueline Allen,55,Male,"North Andrewfurt, Venezuela",Vegetarian,3.0,Moderate,Redness,Rough,Medium,,,3.4,10,High,Yes,2,Combination,Occasional
+Mr. Michael Franco,68,Other,"Rebeccafurt, Puerto Rico",Vegan,2.3,High,Wrinkles,Smooth,Medium,Psoriasis,,1.1,4,Low,No,6,Normal,Occasional
+Sheila King,21,Female,"Perezfort, South Georgia and the South Sandwich Islands",Vegetarian,2.5,Low,Redness,Combination,Dark,Eczema,"None, Pollen",5.0,7,Moderate,No,7,Combination,Regular
+Melinda Collins,70,Male,"North Davidport, Cocos (Keeling) Islands",Non-Vegetarian,3.8,Low,"Redness, Pigmentation, Acne",Rough,Olive,Psoriasis,,5.2,9,Low,No,1,Dry,Regular
+Kendra Delgado,62,Other,"South Yolandabury, Tuvalu",Vegan,2.8,Low,"Acne, Redness, Dryness",Combination,Fair,Eczema,"Pollen, Dust",5.9,8,High,No,5,Dry,Regular
+Brenda Lopez,27,Male,"Melissafort, Mexico",Vegetarian,2.1,Low,"Acne, Dryness, Redness",Rough,Fair,Eczema,"Pollen, Dust",3.9,7,Moderate,Yes,0,Normal,Never
+Kim Johnson,29,Male,"Megantown, Bangladesh",Vegan,2.2,Moderate,Wrinkles,Rough,Olive,Eczema,,2.2,5,Low,Yes,6,Dry,Occasional
+Teresa Richardson,20,Male,"Donnaside, Albania",Non-Vegetarian,1.2,Moderate,"Wrinkles, Redness, Dryness",Rough,Dark,,Pollen,2.8,5,Moderate,No,6,Normal,Regular
+Kelli Holmes,31,Male,"Jamesborough, Montenegro",Non-Vegetarian,1.3,Moderate,Acne,Combination,Dark,Psoriasis,,4.9,9,Low,No,6,Normal,Never
+Allen Rodriguez,53,Female,"North Sharon, Puerto Rico",Vegetarian,3.2,High,Pigmentation,Rough,Medium,Eczema,,4.7,6,Moderate,No,6,Combination,Never
+Evan Luna,59,Female,"Andrewhaven, Afghanistan",Vegan,3.8,High,"Dryness, Acne",Combination,Dark,,Pollen,5.8,8,Low,No,1,Dry,Never
+Robert Franklin,41,Other,"South Elizabeth, Bouvet Island (Bouvetoya)",Non-Vegetarian,1.4,Moderate,Redness,Combination,Fair,Psoriasis,Pollen,3.8,7,Moderate,Yes,3,Combination,Occasional
+Sarah Lopez,18,Male,"Lake Barry, Bosnia and Herzegovina",Non-Vegetarian,3.4,High,Wrinkles,Rough,Medium,,,0.6,9,Moderate,Yes,0,Normal,Regular
+Amber Jones,23,Other,"West Marcstad, Solomon Islands",Non-Vegetarian,1.1,Moderate,Pigmentation,Rough,Olive,,Dust,2.2,10,High,No,0,Dry,Occasional
+Patricia Hall,66,Other,"Warnerfort, Latvia",Vegan,2.7,Moderate,Wrinkles,Combination,Fair,Eczema,Pollen,0.8,9,Moderate,Yes,2,Dry,Regular
+Brittany Wright,60,Female,"Cindyland, Jordan",Vegan,3.2,Low,Pigmentation,Combination,Medium,Psoriasis,"Pollen, None",1.3,6,Moderate,No,5,Combination,Occasional
+Nathaniel Robbins,19,Other,"Lake Maria, Switzerland",Non-Vegetarian,3.8,Low,Pigmentation,Smooth,Olive,Eczema,Pollen,5.1,10,Moderate,Yes,7,Dry,Regular
+Deanna Phillips,55,Male,"Cainshire, Mexico",Vegetarian,2.9,Low,Pigmentation,Rough,Fair,Psoriasis,"Dust, None",6.0,10,High,No,3,Oily,Regular
+Jamie Alexander,50,Male,"Ramirezhaven, Belize",Vegetarian,2.9,Low,"Pigmentation, Redness",Smooth,Fair,Psoriasis,,0.6,10,High,Yes,1,Normal,Never
+Laura Roberts,34,Female,"Monicabury, Turks and Caicos Islands",Vegan,3.9,Low,Acne,Rough,Olive,Psoriasis,,4.6,10,High,No,5,Oily,Regular
+Sherri Nguyen,38,Other,"South Tyroneport, Iran",Non-Vegetarian,1.3,Moderate,"Dryness, Redness",Combination,Olive,,,1.4,6,High,Yes,1,Normal,Regular
+Dr. Robert Fritz DVM,24,Female,"East Eric, Antarctica (the territory South of 60 deg S)",Vegetarian,1.2,High,Wrinkles,Smooth,Dark,Psoriasis,,5.4,8,Moderate,Yes,1,Dry,Regular
+Jeffrey Nunez,35,Male,"New Pamela, Zimbabwe",Vegetarian,1.0,High,"Wrinkles, Acne, Pigmentation",Rough,Olive,Eczema,"None, Pollen",0.4,7,Low,Yes,0,Combination,Never
+Joseph Nguyen,46,Male,"Wilsonville, Norfolk Island",Non-Vegetarian,1.1,Low,Redness,Combination,Olive,,Pollen,5.8,9,High,Yes,7,Oily,Never
+Judith Graham,22,Female,"Lake Mario, Aruba",Non-Vegetarian,2.1,Moderate,"Pigmentation, Acne, Dryness",Combination,Olive,Eczema,,4.2,6,Moderate,No,6,Dry,Never
+Vanessa Garcia,55,Male,"Ashleyland, Marshall Islands",Non-Vegetarian,3.7,Low,"Pigmentation, Dryness, Redness",Smooth,Medium,,"Dust, Pollen",1.6,9,Low,Yes,0,Combination,Occasional
+Glenn Brown,21,Male,"Lake Jeffreybury, Somalia",Non-Vegetarian,3.0,High,Dryness,Rough,Medium,,,0.4,4,Moderate,Yes,6,Normal,Regular
+Carrie Savage,39,Female,"North Kathrynland, Palau",Vegetarian,2.3,High,Pigmentation,Smooth,Fair,,,4.4,6,Low,No,5,Dry,Occasional
+Kristina Garcia,64,Female,"South Amanda, Bolivia",Non-Vegetarian,3.6,Moderate,"Acne, Redness, Pigmentation",Smooth,Medium,Eczema,"Dust, Pollen",2.8,9,Low,No,7,Oily,Regular
+David Alvarado,61,Female,"Lake Jordan, Bhutan",Vegan,1.2,High,"Dryness, Pigmentation, Redness",Rough,Medium,,,2.0,6,Moderate,No,5,Combination,Regular
+Jessica Hall,66,Male,"North Anitafurt, Christmas Island",Vegetarian,1.3,Low,"Pigmentation, Dryness",Rough,Dark,,,2.2,10,Moderate,Yes,5,Normal,Never
+Anna Hudson,69,Other,"South Adam, Pakistan",Non-Vegetarian,2.4,Low,Redness,Rough,Medium,Eczema,,5.3,8,Moderate,No,7,Combination,Regular
+Lisa Robinson,43,Female,"Lake Luis, Gibraltar",Vegetarian,3.2,Low,"Dryness, Acne",Smooth,Medium,Psoriasis,,2.6,8,High,No,1,Combination,Occasional
+Daniel Hernandez,64,Female,"East Yvonne, Argentina",Vegan,3.8,Moderate,Acne,Smooth,Fair,Eczema,,0.9,7,High,No,4,Normal,Never
+Elizabeth Wagner,18,Male,"West Matthew, Uganda",Vegetarian,1.4,Low,Dryness,Rough,Fair,Eczema,,4.5,5,High,No,6,Normal,Never
+Kelli Beck,43,Female,"East Gregory, Ireland",Vegetarian,2.1,High,"Redness, Pigmentation, Acne",Combination,Olive,Psoriasis,,2.7,8,Moderate,Yes,4,Dry,Regular
+Melanie Oconnor,56,Other,"East Elizabeth, Spain",Vegan,1.1,Moderate,Dryness,Smooth,Medium,Psoriasis,,4.5,5,High,No,7,Combination,Never
+Craig Phillips,39,Female,"East Alexisville, Monaco",Vegan,2.9,Low,Dryness,Rough,Dark,,,3.1,10,High,No,6,Combination,Regular
+William Schneider,38,Female,"West Jefffort, Mauritius",Non-Vegetarian,3.9,High,"Dryness, Acne",Combination,Olive,,Pollen,0.5,8,Low,Yes,0,Combination,Occasional
+Michael Morris,22,Other,"East Elizabeth, Mauritania",Vegan,3.5,Low,"Acne, Wrinkles, Pigmentation",Smooth,Dark,Psoriasis,Dust,2.4,9,Low,No,4,Combination,Never
+Samuel Johnston,58,Female,"Port Christianmouth, Lithuania",Vegetarian,1.6,Moderate,"Redness, Wrinkles, Acne",Rough,Fair,Eczema,"None, Dust",3.9,6,Moderate,Yes,6,Normal,Occasional
+Michael Morrison,40,Female,"North Matthew, Brazil",Vegan,3.5,Low,"Redness, Acne, Wrinkles",Combination,Medium,Psoriasis,,5.3,5,Moderate,Yes,6,Combination,Never
+Tonya Taylor,28,Male,"Brandonland, Cook Islands",Vegetarian,1.5,Low,Pigmentation,Combination,Dark,Eczema,Dust,0.2,6,High,No,6,Dry,Never
+Albert Rhodes Jr.,36,Male,"Andrewside, Iceland",Vegetarian,3.0,Low,Wrinkles,Rough,Dark,Psoriasis,"Dust, Pollen",2.5,6,Low,No,4,Dry,Regular
+Tara Warren,66,Female,"Brownville, Botswana",Vegetarian,4.0,High,Pigmentation,Rough,Medium,Eczema,"None, Dust",2.2,5,High,No,6,Normal,Regular
+William Thompson,48,Male,"Melissachester, India",Non-Vegetarian,2.9,Moderate,Acne,Combination,Fair,,"Dust, Pollen",4.0,8,High,No,3,Oily,Never
+Stacey Jones,27,Male,"East Nathanmouth, Japan",Non-Vegetarian,2.9,Low,Redness,Combination,Olive,Eczema,,0.6,4,Moderate,Yes,3,Normal,Never
+Jessica Harper,69,Other,"West Terri, Sudan",Vegetarian,3.8,Moderate,"Pigmentation, Wrinkles, Dryness",Smooth,Medium,Psoriasis,,2.7,5,Moderate,Yes,1,Combination,Regular
+Sally Lewis,30,Female,"Port Carla, Croatia",Non-Vegetarian,2.4,Low,"Pigmentation, Acne, Dryness",Smooth,Fair,Psoriasis,,2.9,7,Moderate,No,4,Normal,Occasional
+Haley Jensen,65,Male,"New Keith, China",Vegetarian,1.1,Moderate,"Acne, Dryness",Combination,Olive,,"None, Dust",4.1,10,High,No,3,Dry,Occasional
+Karen Mills,25,Male,"Lisamouth, Christmas Island",Vegan,2.0,High,"Pigmentation, Redness",Smooth,Olive,Psoriasis,Dust,5.7,10,Low,No,2,Normal,Never
+Kimberly Chase,61,Other,"Port Deannaborough, Cook Islands",Non-Vegetarian,2.1,Low,"Pigmentation, Acne",Rough,Dark,Psoriasis,,3.2,10,Low,Yes,2,Oily,Occasional
+Christina Dougherty,61,Female,"Staceymouth, Poland",Vegan,2.5,Low,Wrinkles,Rough,Olive,,"Pollen, None",1.9,9,Moderate,Yes,6,Combination,Never
+Christopher Collins,58,Other,"Kimfort, Russian Federation",Non-Vegetarian,1.1,Moderate,Acne,Smooth,Olive,,Pollen,5.9,4,High,No,7,Oily,Never
+Brian Parker,61,Female,"West Ryan, Panama",Vegan,2.2,High,"Acne, Pigmentation",Combination,Fair,Psoriasis,,1.4,5,Low,No,7,Oily,Occasional
+Nicole Frazier,23,Female,"Aguilarside, American Samoa",Vegan,3.9,Low,Pigmentation,Combination,Fair,Psoriasis,"Pollen, None",5.8,6,Low,Yes,4,Dry,Regular
+Russell Bowers,30,Female,"New Frankton, Uganda",Vegan,1.3,High,Pigmentation,Smooth,Fair,,,4.0,9,High,Yes,6,Normal,Occasional
+Jennifer Johnson,37,Male,"Alexanderview, Denmark",Vegan,2.1,Moderate,"Pigmentation, Redness",Combination,Dark,Eczema,,5.0,4,Low,No,5,Oily,Regular
+Alexis Jefferson,70,Male,"Wardland, Singapore",Non-Vegetarian,1.2,Low,"Wrinkles, Pigmentation",Combination,Fair,,,5.7,10,High,No,2,Dry,Regular
+Jose Martin,36,Male,"Abigailhaven, Tuvalu",Vegetarian,2.0,High,"Pigmentation, Wrinkles",Smooth,Dark,Psoriasis,"None, Pollen",5.4,10,Low,Yes,7,Normal,Regular
+Eric Romero,63,Female,"New Lindsaytown, United States Virgin Islands",Vegan,3.8,Low,Redness,Rough,Fair,Eczema,"Dust, None",2.0,9,High,Yes,0,Dry,Occasional
+Mason Adams,68,Other,"Whiteland, Korea",Non-Vegetarian,3.2,High,"Acne, Dryness",Combination,Medium,Psoriasis,Dust,6.0,5,Low,No,6,Normal,Never
+Herbert Williams,48,Female,"South Brianna, Martinique",Vegetarian,3.3,Low,"Dryness, Wrinkles",Rough,Fair,Psoriasis,,4.7,6,Moderate,No,7,Normal,Never
+Tammy Maynard,27,Male,"Christineville, Barbados",Vegan,3.3,High,Dryness,Rough,Medium,Eczema,,1.9,4,Low,Yes,0,Oily,Never
+John Lane,33,Female,"Angelastad, Saint Kitts and Nevis",Non-Vegetarian,1.6,High,"Redness, Pigmentation, Wrinkles",Smooth,Medium,Psoriasis,,2.0,6,Low,No,4,Combination,Regular
+Mathew Harris,67,Male,"New Gerald, India",Vegetarian,3.0,Low,"Acne, Redness",Smooth,Fair,,"Pollen, None",6.0,8,High,Yes,1,Combination,Never
+Jonathan Carroll,54,Male,"Loriborough, Anguilla",Vegan,3.5,High,Wrinkles,Combination,Olive,Eczema,,0.9,4,Moderate,Yes,7,Dry,Occasional
+Vanessa Maldonado,40,Other,"South Samanthaton, Sierra Leone",Non-Vegetarian,2.9,Moderate,"Redness, Wrinkles",Smooth,Dark,,,1.1,6,Moderate,No,6,Combination,Regular
+Charles Gomez,21,Male,"West Sara, Lao People's Democratic Republic",Vegan,1.6,High,Wrinkles,Combination,Olive,Psoriasis,"Pollen, Dust",4.8,5,Low,No,6,Normal,Never
+Paul Gill,66,Other,"Underwoodberg, Yemen",Vegetarian,2.4,Low,Pigmentation,Combination,Medium,Eczema,"Dust, None",0.0,6,Moderate,No,5,Dry,Never
+Cindy Gates,42,Other,"Sarahton, Macedonia",Vegan,2.9,Low,"Pigmentation, Acne, Wrinkles",Smooth,Olive,Psoriasis,Pollen,3.3,9,Low,No,3,Dry,Never
+John Hernandez,62,Other,"Vaughnborough, South Georgia and the South Sandwich Islands",Vegan,3.6,Low,"Pigmentation, Redness",Rough,Dark,Eczema,Pollen,3.2,8,Moderate,Yes,3,Oily,Never
+Dennis Bonilla,63,Female,"Lake Jesusshire, Marshall Islands",Vegetarian,1.8,Low,Pigmentation,Combination,Medium,Eczema,"Dust, Pollen",0.8,5,Moderate,No,0,Oily,Regular
+Richard Benton DDS,37,Male,"West James, Eritrea",Vegetarian,1.7,Moderate,"Redness, Pigmentation, Dryness",Smooth,Medium,Eczema,"Pollen, None",4.9,7,Low,Yes,5,Oily,Occasional
+Zachary Weaver,24,Male,"West Melissa, Burundi",Non-Vegetarian,2.4,Moderate,"Acne, Dryness",Combination,Fair,Eczema,,2.9,7,Moderate,Yes,5,Combination,Occasional
+Kenneth Cooper,66,Female,"Wolfebury, Greece",Non-Vegetarian,2.9,Moderate,"Redness, Pigmentation",Rough,Medium,,,1.6,5,High,No,6,Dry,Never
+Zachary Smith,47,Male,"Dunlapton, Croatia",Vegan,2.2,Low,"Wrinkles, Redness, Acne",Smooth,Dark,Eczema,"None, Dust",5.3,8,Low,No,0,Combination,Occasional
+Jason Kim,24,Female,"Monicaport, Lesotho",Vegetarian,4.0,Moderate,"Pigmentation, Redness",Combination,Fair,Eczema,,0.1,4,High,No,6,Dry,Regular
+Angela Ruiz,25,Male,"Kennethhaven, Australia",Vegan,3.0,Moderate,"Wrinkles, Dryness, Pigmentation",Rough,Olive,,Pollen,5.3,8,Moderate,Yes,3,Oily,Never
+Ian Lyons,22,Female,"Aaronville, French Southern Territories",Vegan,2.1,Low,"Acne, Dryness",Smooth,Fair,Eczema,"Pollen, Dust",3.8,6,Low,Yes,7,Combination,Occasional
+Stephanie Barnett,40,Female,"Port Lori, Azerbaijan",Vegan,2.7,High,"Acne, Dryness, Wrinkles",Rough,Olive,,,5.2,8,Moderate,No,0,Combination,Occasional
+Joseph Chapman,33,Other,"Lisamouth, Korea",Non-Vegetarian,1.9,Low,"Pigmentation, Wrinkles",Combination,Fair,Psoriasis,"None, Dust",5.2,8,Low,Yes,7,Dry,Occasional
+Luke Ferguson,46,Female,"Lewisland, United Kingdom",Vegan,2.2,High,"Pigmentation, Dryness",Rough,Olive,Eczema,Dust,4.1,7,High,No,5,Oily,Occasional
+Bonnie Fernandez,33,Other,"South Carl, Cambodia",Vegetarian,2.6,Moderate,"Pigmentation, Redness, Wrinkles",Smooth,Dark,,"None, Dust",4.0,5,High,Yes,7,Oily,Regular
+Lisa Thompson,55,Female,"Kylietown, Bhutan",Vegan,1.6,Low,"Pigmentation, Redness",Rough,Dark,,"None, Pollen",4.4,9,Moderate,No,7,Oily,Never
+Douglas Huynh,53,Male,"Port Tammy, Benin",Vegetarian,3.9,Low,"Dryness, Acne, Wrinkles",Rough,Olive,Eczema,"Pollen, None",0.4,9,High,Yes,7,Dry,Never
+Adam Whitaker,68,Other,"West Petermouth, United Kingdom",Vegetarian,1.2,Low,"Dryness, Redness, Acne",Smooth,Medium,Eczema,Pollen,3.5,7,Low,Yes,3,Dry,Never
+Laurie Black,51,Other,"South Michaelstad, Reunion",Vegetarian,1.1,High,"Dryness, Wrinkles",Smooth,Olive,Psoriasis,"Dust, Pollen",4.6,7,Moderate,No,5,Normal,Never
+Christopher Sanders,37,Male,"New Michaelstad, Bermuda",Non-Vegetarian,2.2,Low,"Pigmentation, Acne",Smooth,Dark,,"None, Dust",1.0,6,High,No,6,Normal,Regular
+Dave Ryan,29,Male,"Osborneland, Venezuela",Vegetarian,1.2,Low,Wrinkles,Smooth,Medium,Eczema,"Pollen, None",5.8,5,High,No,2,Normal,Never
+Kayla Cox,63,Other,"South Codyfurt, Czech Republic",Vegan,3.8,Moderate,Redness,Combination,Medium,Psoriasis,,1.3,6,High,No,2,Oily,Occasional
+Latoya Webb,56,Female,"Thomaston, Paraguay",Vegetarian,2.6,Low,Redness,Smooth,Dark,,,1.2,10,High,No,7,Dry,Never
+David Bennett,56,Female,"New Janet, Cook Islands",Vegetarian,1.3,Moderate,"Redness, Pigmentation, Wrinkles",Smooth,Olive,,,4.0,8,Low,Yes,5,Combination,Occasional
+Kathleen Wilson,63,Female,"New Rebeccafurt, Dominican Republic",Vegan,2.3,Moderate,Dryness,Smooth,Medium,Eczema,Dust,1.5,7,Moderate,No,1,Normal,Regular
+Emily Bailey,55,Other,"East Matthewchester, Bermuda",Vegetarian,4.0,High,Dryness,Smooth,Medium,Psoriasis,"None, Pollen",1.2,5,High,No,4,Dry,Regular
+Brandon Brown,59,Male,"Port Jennifer, Solomon Islands",Vegetarian,2.3,Moderate,"Pigmentation, Redness, Acne",Combination,Fair,Eczema,,1.3,10,Low,No,2,Combination,Regular
+Richard White,51,Male,"Robertborough, Luxembourg",Vegetarian,2.6,Low,Acne,Smooth,Dark,Eczema,Dust,0.4,4,High,No,2,Combination,Never
+Amber Smith,45,Other,"Amyside, Kenya",Vegan,2.9,High,Wrinkles,Rough,Olive,Eczema,,4.2,10,Low,Yes,6,Normal,Never
+Alejandro Preston,45,Female,"Amyhaven, Bolivia",Non-Vegetarian,2.2,Moderate,Dryness,Rough,Fair,Psoriasis,,0.7,9,High,No,3,Dry,Never
+Joyce Haynes,70,Female,"Joshuastad, Maldives",Non-Vegetarian,2.9,Moderate,Pigmentation,Rough,Medium,,"None, Dust",4.3,6,Moderate,Yes,7,Dry,Never
+Megan Moore,20,Female,"Christopherview, Czech Republic",Vegetarian,2.8,Low,Redness,Combination,Olive,,,5.6,10,Low,Yes,1,Dry,Occasional
+Roger Gonzales,65,Female,"North Edward, Gambia",Vegetarian,2.4,Low,Pigmentation,Smooth,Fair,Psoriasis,,4.0,4,Moderate,Yes,3,Dry,Regular
+Brian Sanchez,69,Male,"Morsechester, Sri Lanka",Vegetarian,2.6,Moderate,"Dryness, Redness, Wrinkles",Combination,Dark,Eczema,Dust,5.5,7,Low,No,1,Normal,Occasional
+Gary Mills,29,Male,"South Ricky, Afghanistan",Non-Vegetarian,2.4,Moderate,Pigmentation,Rough,Olive,,Pollen,0.8,7,Low,No,0,Normal,Occasional
+Matthew Perez,47,Male,"Cabreraton, Cameroon",Non-Vegetarian,2.1,High,"Pigmentation, Wrinkles",Smooth,Dark,Eczema,,5.5,4,High,Yes,2,Normal,Regular
+Melanie Parker,62,Female,"Michaelside, Montserrat",Vegetarian,1.4,Low,Dryness,Rough,Olive,Eczema,,2.7,7,High,Yes,2,Normal,Never
+Harry Robbins,62,Other,"Port Davidside, Bouvet Island (Bouvetoya)",Vegetarian,2.1,High,Wrinkles,Rough,Olive,,Pollen,2.1,4,Low,Yes,0,Combination,Occasional
+Melissa Anderson,35,Female,"East Daniel, Poland",Vegetarian,1.5,Low,"Dryness, Wrinkles, Redness",Smooth,Olive,,,4.2,4,High,Yes,1,Dry,Regular
+Brendan Bailey,38,Other,"Lake Alexaberg, Northern Mariana Islands",Non-Vegetarian,1.2,High,"Pigmentation, Dryness, Redness",Rough,Dark,,"Pollen, None",4.9,8,Low,Yes,1,Dry,Occasional
+Sarah Jones,47,Female,"Toddburgh, Finland",Non-Vegetarian,3.8,High,Pigmentation,Combination,Fair,,"Pollen, Dust",3.5,9,Low,Yes,2,Dry,Never
+Mrs. Tammy Kane MD,59,Male,"Jeremyside, Pitcairn Islands",Vegan,2.8,Moderate,Wrinkles,Combination,Dark,,,1.2,5,Low,Yes,3,Normal,Never
+Melissa Bowers,28,Other,"East Carol, Cyprus",Vegetarian,3.7,Moderate,"Wrinkles, Pigmentation, Redness",Combination,Dark,Eczema,"Pollen, None",0.2,7,High,Yes,1,Combination,Regular
+Randy Johnson,56,Female,"Angelaborough, Burkina Faso",Vegetarian,1.7,High,Wrinkles,Rough,Fair,,Dust,0.6,8,Moderate,Yes,2,Combination,Occasional
+Billy Cantrell,22,Female,"Lake Danielmouth, Georgia",Non-Vegetarian,2.5,Low,"Dryness, Pigmentation, Acne",Rough,Dark,,"None, Pollen",3.3,7,Low,No,6,Combination,Never
+Nicole Sutton,60,Male,"East Kevinchester, Austria",Vegan,1.5,Moderate,"Wrinkles, Pigmentation",Rough,Dark,,"None, Dust",0.0,7,High,Yes,0,Combination,Regular
+Kathleen Carlson,56,Female,"Susanview, Libyan Arab Jamahiriya",Vegetarian,1.4,Low,Redness,Rough,Dark,Psoriasis,,1.7,7,High,Yes,4,Oily,Regular
+Timothy Chaney,54,Female,"East Nicole, Romania",Vegan,3.4,Moderate,Redness,Combination,Medium,Eczema,"Pollen, Dust",0.8,9,High,No,5,Combination,Regular
+Shannon Hunter,35,Female,"South Rebekah, Trinidad and Tobago",Vegetarian,3.7,High,Pigmentation,Smooth,Olive,,,1.6,10,Low,Yes,5,Dry,Occasional
+Daniel Allen,23,Other,"North Danielland, Lao People's Democratic Republic",Vegetarian,2.9,Low,"Dryness, Wrinkles, Redness",Combination,Olive,,"None, Dust",0.2,6,Moderate,Yes,0,Combination,Occasional
+Sandra Davis,61,Male,"Port Jasonmouth, Belize",Vegetarian,3.7,Low,"Dryness, Pigmentation, Acne",Rough,Dark,Eczema,Dust,5.6,9,Low,Yes,0,Combination,Regular
+Emma Garza,44,Male,"South Michelle, Sao Tome and Principe",Vegan,3.7,Low,Pigmentation,Smooth,Medium,Psoriasis,Dust,0.4,7,Moderate,Yes,5,Dry,Never
+Madeline Thomas,60,Female,"Lake Courtneyton, Aruba",Non-Vegetarian,2.6,High,"Wrinkles, Acne",Rough,Medium,,,1.6,5,Low,Yes,2,Oily,Occasional
+Deborah Ray,29,Male,"East Christopher, Bosnia and Herzegovina",Vegetarian,2.8,High,Wrinkles,Smooth,Dark,,,3.3,5,High,No,5,Combination,Regular
+Todd Bridges,44,Male,"New Glendaport, Gibraltar",Vegetarian,1.8,Moderate,Dryness,Rough,Olive,Psoriasis,,0.3,5,High,Yes,5,Dry,Never
+Stephen Hess,41,Female,"Berryview, Falkland Islands (Malvinas)",Vegetarian,3.7,High,"Pigmentation, Acne, Redness",Rough,Dark,Eczema,,1.2,6,High,No,6,Normal,Occasional
+Mark Rodriguez,35,Other,"Stephanieburgh, Fiji",Non-Vegetarian,2.4,Low,"Redness, Acne",Combination,Olive,Eczema,,0.2,5,High,Yes,6,Normal,Regular
+Erica Trevino,43,Other,"North Jeffrey, New Zealand",Vegetarian,2.2,Moderate,Dryness,Rough,Olive,,"Dust, Pollen",1.9,4,High,Yes,2,Normal,Occasional
+Brittany Morrow,46,Male,"West Carla, Germany",Vegan,2.6,Moderate,Redness,Combination,Fair,Eczema,Pollen,0.1,5,High,Yes,1,Oily,Never
+David Barr,45,Male,"North Natalieburgh, Chad",Vegetarian,2.9,Moderate,"Acne, Redness",Combination,Fair,Eczema,Dust,4.7,8,Moderate,Yes,1,Normal,Occasional
+Rebecca Carter,35,Female,"Vangmouth, Mozambique",Vegetarian,3.0,Moderate,Wrinkles,Combination,Dark,Psoriasis,,5.4,7,Moderate,Yes,1,Dry,Never
+Jorge Mcdowell,19,Male,"Robinsonview, El Salvador",Vegetarian,1.4,Moderate,Acne,Combination,Fair,Psoriasis,"Dust, Pollen",2.5,6,High,No,5,Normal,Regular
+Nicholas Edwards,51,Male,"Adamsland, Oman",Non-Vegetarian,2.9,Low,"Pigmentation, Wrinkles",Rough,Olive,,,3.4,6,High,Yes,6,Combination,Occasional
+Ryan Cunningham,34,Other,"South Hectorburgh, Gibraltar",Non-Vegetarian,1.8,Low,"Pigmentation, Redness",Rough,Olive,,,4.3,6,Moderate,Yes,0,Normal,Never
+William Kirby,54,Male,"West Samuel, Puerto Rico",Non-Vegetarian,2.9,Low,"Redness, Pigmentation, Dryness",Combination,Medium,,"None, Dust",1.9,10,Low,No,2,Oily,Occasional
+Pamela Cooper,63,Other,"Payneburgh, Lebanon",Non-Vegetarian,2.3,Moderate,"Wrinkles, Dryness, Acne",Smooth,Fair,,"Dust, Pollen",0.8,10,High,Yes,2,Normal,Occasional
+William Harris,68,Male,"North Wesleymouth, Eritrea",Vegan,3.5,Low,Dryness,Smooth,Fair,,"None, Pollen",2.0,9,Moderate,Yes,6,Oily,Occasional
+Mark Wilkins,36,Male,"Jamesburgh, Egypt",Vegetarian,2.6,Low,"Redness, Pigmentation, Wrinkles",Smooth,Medium,,Pollen,0.9,10,High,No,1,Oily,Never
+Cynthia Reed,56,Female,"Simschester, Heard Island and McDonald Islands",Non-Vegetarian,2.2,High,"Wrinkles, Dryness, Pigmentation",Rough,Dark,,"Pollen, Dust",5.8,10,Low,Yes,0,Dry,Occasional
+Charles Robinson,53,Male,"South Randy, Nigeria",Vegan,3.1,High,"Wrinkles, Dryness",Smooth,Medium,Psoriasis,"Dust, Pollen",3.2,10,High,Yes,0,Combination,Occasional
+Robin Thomas,57,Male,"South Dustin, Afghanistan",Non-Vegetarian,1.5,High,Redness,Rough,Medium,,,5.1,4,Low,Yes,1,Dry,Never
+Marissa Reyes,27,Other,"New Tony, Morocco",Vegan,1.8,High,"Pigmentation, Acne",Rough,Medium,Eczema,"Pollen, Dust",2.3,4,Low,Yes,4,Oily,Regular
+Nicholas Williams,64,Other,"New Richardburgh, Belgium",Vegetarian,2.4,Moderate,Wrinkles,Smooth,Dark,Psoriasis,"None, Pollen",0.1,10,High,Yes,1,Oily,Occasional
+Donald Tucker,27,Female,"Kaitlynbury, Congo",Non-Vegetarian,2.2,Moderate,Dryness,Rough,Medium,,Pollen,2.1,10,Low,No,2,Oily,Occasional
+Jennifer Jackson,25,Female,"Melissachester, Macedonia",Vegetarian,2.2,High,"Redness, Acne",Combination,Medium,,,4.6,5,Moderate,Yes,7,Normal,Regular
+Sarah Pennington,61,Female,"Cohenland, Bulgaria",Vegetarian,3.7,Moderate,"Wrinkles, Redness",Smooth,Olive,Psoriasis,"Dust, Pollen",5.4,10,High,No,0,Normal,Never
+Diana Graves,67,Male,"Kellymouth, Syrian Arab Republic",Vegan,2.7,High,"Wrinkles, Redness",Rough,Medium,Psoriasis,,5.5,6,Low,No,6,Combination,Regular
+Holly Chavez,49,Other,"North Natalieville, Saint Barthelemy",Vegetarian,2.1,Moderate,Acne,Smooth,Olive,Eczema,"Dust, None",4.4,6,High,Yes,5,Oily,Never
+Kevin Bradley,30,Female,"Port Lonnieview, Oman",Vegan,1.4,High,"Redness, Wrinkles, Pigmentation",Rough,Olive,Psoriasis,,1.7,5,High,Yes,5,Dry,Never
+Joseph Manning,50,Female,"Markstad, Pakistan",Vegetarian,1.8,Low,"Dryness, Pigmentation, Acne",Combination,Dark,Psoriasis,,2.3,8,Low,No,4,Combination,Regular
+Justin Finley,70,Female,"Lake David, Tanzania",Vegetarian,1.2,Low,"Dryness, Wrinkles",Rough,Olive,Psoriasis,,0.6,5,High,Yes,3,Normal,Never
+Laura Butler,69,Male,"Moralesville, Cape Verde",Non-Vegetarian,1.8,High,Acne,Smooth,Medium,Psoriasis,Pollen,5.1,4,Moderate,Yes,0,Dry,Occasional
+Christian Martin,37,Other,"North Debratown, Jamaica",Non-Vegetarian,3.9,High,"Redness, Wrinkles",Rough,Olive,Eczema,,2.5,4,Low,No,0,Normal,Occasional
+Lori Torres,33,Other,"Kelleyfurt, Madagascar",Vegetarian,3.8,Low,"Pigmentation, Redness",Rough,Medium,Eczema,Dust,5.1,8,Low,Yes,1,Oily,Occasional
+Tara Phillips,61,Female,"New Mark, Qatar",Vegan,2.1,High,Redness,Rough,Fair,,Pollen,5.4,8,High,No,7,Oily,Regular
+Gina Alexander,50,Male,"East Tami, Cameroon",Non-Vegetarian,1.1,Low,"Pigmentation, Wrinkles",Combination,Medium,Eczema,,0.3,10,High,Yes,6,Combination,Occasional
+Kayla Joseph,26,Other,"Lake Philip, Serbia",Non-Vegetarian,2.1,Moderate,Redness,Smooth,Dark,Eczema,Pollen,3.4,4,High,No,4,Dry,Occasional
+Jeanette Gomez,25,Male,"Frankmouth, Guam",Non-Vegetarian,1.1,Moderate,"Pigmentation, Dryness",Combination,Dark,Eczema,"Pollen, None",4.4,10,Moderate,No,7,Combination,Never
+Gloria Hurst,33,Other,"Port Thomas, Chad",Vegetarian,2.5,Moderate,"Acne, Pigmentation",Combination,Olive,Eczema,,2.9,9,High,No,1,Combination,Regular
+Sheila Santos,63,Other,"Brownside, Mauritania",Vegetarian,1.7,High,Dryness,Rough,Fair,Psoriasis,,3.2,6,High,Yes,6,Oily,Never
+Denise Santos,64,Other,"North Hannahmouth, Serbia",Vegetarian,3.0,Low,"Acne, Redness",Combination,Fair,,,0.6,9,Low,Yes,3,Oily,Never
+Stephanie Lane,39,Male,"Craigside, Venezuela",Non-Vegetarian,2.2,High,Redness,Smooth,Olive,Psoriasis,"Dust, None",2.5,6,Low,Yes,0,Oily,Occasional
+Matthew Dorsey,33,Female,"Lake Billy, Serbia",Vegan,3.0,Moderate,"Dryness, Wrinkles",Smooth,Medium,Psoriasis,,2.2,10,Moderate,Yes,6,Combination,Never
+Daniel Nunez,34,Male,"Carloston, Dominican Republic",Non-Vegetarian,3.3,Moderate,"Dryness, Redness, Acne",Combination,Medium,,"Dust, Pollen",3.1,5,Moderate,No,6,Normal,Never
+Rodney Reeves,31,Female,"East Brendanburgh, British Virgin Islands",Vegetarian,2.2,Moderate,"Acne, Dryness",Rough,Dark,Psoriasis,,0.9,9,High,No,7,Combination,Regular
+Heather Mcdonald,32,Other,"Alishafurt, Mauritania",Vegan,1.8,Low,Pigmentation,Rough,Dark,Eczema,"Dust, Pollen",1.3,9,High,No,1,Dry,Never
+Jason Duffy,70,Other,"Halltown, French Guiana",Vegan,1.8,Low,"Redness, Wrinkles, Pigmentation",Smooth,Medium,Psoriasis,Dust,4.7,8,High,No,3,Normal,Regular
+Lindsay Bean,68,Female,"South Erin, Philippines",Non-Vegetarian,1.8,High,Redness,Smooth,Dark,Psoriasis,,1.5,9,High,Yes,3,Combination,Occasional
+Jacob Boyd,65,Other,"Melissaville, Cambodia",Vegan,3.2,Moderate,Redness,Smooth,Olive,Eczema,,2.1,7,High,No,3,Dry,Regular
+Patrick Johnson,63,Other,"Port Jenniferhaven, Benin",Non-Vegetarian,1.8,Low,Dryness,Smooth,Olive,Eczema,,1.8,7,High,Yes,2,Normal,Occasional
+John Carey,22,Male,"Davisport, Palau",Non-Vegetarian,3.6,High,"Redness, Dryness",Combination,Fair,,Dust,2.3,10,High,Yes,0,Combination,Regular
+Jonathan Fuller,55,Male,"Port Renee, Liechtenstein",Vegan,2.7,Moderate,"Pigmentation, Acne, Redness",Combination,Medium,Psoriasis,"Dust, None",1.4,4,Low,No,3,Dry,Regular
+Eric Hunt DVM,69,Male,"Stephenstad, Saint Martin",Vegetarian,2.3,High,"Pigmentation, Dryness",Smooth,Medium,Psoriasis,"Dust, None",0.4,4,High,No,7,Combination,Regular
+Gloria Little,51,Male,"Thomasport, Seychelles",Vegetarian,3.8,Moderate,Wrinkles,Combination,Olive,Psoriasis,,0.4,10,Low,Yes,6,Oily,Regular
+Michael Stevenson,21,Other,"Lake Brookemouth, Cambodia",Vegetarian,1.4,High,"Redness, Dryness",Rough,Olive,Psoriasis,,4.4,6,Moderate,No,1,Dry,Occasional
+Lauren Logan,35,Male,"Port Jason, Hong Kong",Non-Vegetarian,1.1,Low,"Dryness, Pigmentation",Combination,Fair,Psoriasis,"Pollen, Dust",0.5,9,High,No,5,Dry,Occasional
+Christopher Sanchez,70,Male,"North Barbara, Bahrain",Non-Vegetarian,1.5,Low,"Acne, Wrinkles, Redness",Combination,Dark,,Dust,3.1,4,Low,No,5,Dry,Regular
+Christopher Cochran,32,Other,"East Kimberlychester, Saint Pierre and Miquelon",Non-Vegetarian,3.6,Moderate,"Dryness, Acne",Rough,Olive,,"Pollen, Dust",1.0,9,Low,Yes,0,Dry,Regular
+Kathryn Hernandez,64,Other,"Mcbridebury, Palestinian Territory",Non-Vegetarian,3.2,High,"Pigmentation, Acne",Smooth,Olive,,Pollen,1.5,8,Moderate,No,1,Oily,Never
+William Salazar,39,Other,"New Paulburgh, Svalbard & Jan Mayen Islands",Vegan,1.4,Moderate,"Redness, Wrinkles",Combination,Fair,,,2.0,4,Low,No,6,Oily,Never
+Kevin Curtis,33,Other,"North Kayla, Belgium",Non-Vegetarian,2.3,High,"Dryness, Wrinkles, Pigmentation",Combination,Olive,Psoriasis,"Pollen, None",2.4,7,High,Yes,1,Combination,Never
+Matthew Clements,23,Male,"Deleonstad, Comoros",Non-Vegetarian,2.7,Low,Pigmentation,Smooth,Fair,,"Dust, None",2.4,7,Low,No,7,Combination,Occasional
+Amber Castro,56,Other,"North Michellemouth, Jordan",Non-Vegetarian,3.2,Low,Acne,Combination,Fair,Eczema,Dust,4.9,4,High,Yes,6,Combination,Regular
+Julie Ibarra,36,Male,"Annshire, Jamaica",Vegan,1.4,Low,Acne,Rough,Medium,Psoriasis,"Dust, None",4.9,5,Moderate,Yes,3,Normal,Occasional
+Mr. Kelly Reynolds,63,Female,"North Emmachester, Mauritius",Vegetarian,2.8,High,Acne,Rough,Olive,Psoriasis,"Dust, None",0.6,9,Low,No,3,Combination,Occasional
+Daniel Harmon,53,Female,"Bridgesburgh, Ethiopia",Vegetarian,3.3,High,Wrinkles,Combination,Fair,Psoriasis,"Dust, Pollen",1.0,9,Moderate,No,1,Oily,Occasional
+Daniel Reynolds,23,Other,"Haroldhaven, Antarctica (the territory South of 60 deg S)",Non-Vegetarian,3.9,Low,"Dryness, Redness, Wrinkles",Rough,Medium,Psoriasis,,4.9,8,High,Yes,4,Normal,Regular
+Kathryn Khan,39,Other,"Kelseyport, Lebanon",Vegetarian,2.6,Moderate,"Redness, Pigmentation",Smooth,Olive,Eczema,,1.9,10,Low,Yes,5,Normal,Regular
+Dawn Hudson,40,Female,"Pearsonside, Denmark",Non-Vegetarian,2.1,Low,"Pigmentation, Acne",Rough,Medium,Psoriasis,,5.7,4,High,No,7,Oily,Regular
+Heather Anderson,27,Female,"Tapiaport, Macedonia",Non-Vegetarian,3.6,Moderate,"Pigmentation, Wrinkles",Rough,Dark,Psoriasis,"Dust, None",6.0,9,Low,Yes,6,Combination,Never
+Debra Massey,42,Female,"West Mckenzieview, Denmark",Vegan,2.5,Moderate,Pigmentation,Combination,Fair,Eczema,"None, Pollen",2.7,7,High,No,0,Normal,Occasional
+Jessica Gutierrez,26,Female,"New Anita, Kiribati",Non-Vegetarian,3.9,Moderate,"Acne, Wrinkles",Combination,Fair,Psoriasis,,0.5,10,Low,No,3,Normal,Never
+Nathan Harris,50,Male,"Millerhaven, Senegal",Vegan,2.4,High,Redness,Combination,Fair,,,4.3,10,Moderate,Yes,5,Normal,Occasional
+Brittany Norton,37,Male,"Allenmouth, Seychelles",Vegan,2.9,Low,"Redness, Wrinkles, Acne",Combination,Dark,,Dust,4.1,7,Low,Yes,0,Oily,Never
+Mrs. Becky Young,65,Female,"North Matthewport, Mayotte",Non-Vegetarian,1.1,High,"Acne, Dryness, Redness",Combination,Dark,Psoriasis,,0.3,7,Moderate,Yes,3,Dry,Occasional
+Haley Hopkins,19,Other,"Martinstad, Portugal",Vegetarian,2.4,Moderate,Pigmentation,Rough,Dark,Psoriasis,,3.7,8,Moderate,No,0,Combination,Occasional
+Joseph Coleman,34,Other,"Garychester, Uganda",Vegan,2.0,Moderate,"Wrinkles, Acne, Dryness",Rough,Dark,Psoriasis,"Pollen, Dust",5.3,4,Moderate,Yes,3,Oily,Occasional
+Richard Huang,66,Female,"Timothyshire, Netherlands Antilles",Non-Vegetarian,1.2,Moderate,Dryness,Smooth,Olive,Psoriasis,,0.7,8,Low,Yes,1,Normal,Never
+Nicholas Morrison,55,Female,"Port Steven, Belarus",Vegan,1.4,Moderate,"Acne, Pigmentation, Dryness",Rough,Fair,Eczema,"Pollen, Dust",5.7,5,Moderate,No,4,Oily,Occasional
+Heather Phelps,69,Other,"East Charlesland, Vietnam",Vegan,1.2,Moderate,"Dryness, Acne, Wrinkles",Smooth,Olive,Psoriasis,"None, Dust",1.3,10,Moderate,Yes,6,Dry,Never
+Christy Harris,48,Other,"West Roger, Moldova",Vegetarian,2.5,High,Redness,Smooth,Medium,,"None, Pollen",0.6,10,Moderate,No,0,Normal,Regular
+Michael Cunningham,30,Male,"West Matthew, Niger",Vegan,1.1,Moderate,Redness,Smooth,Olive,Eczema,Dust,5.2,7,Moderate,Yes,3,Combination,Occasional
+John Sanchez,43,Male,"New Amy, Luxembourg",Non-Vegetarian,1.1,Low,"Dryness, Wrinkles, Acne",Rough,Medium,,Pollen,3.0,8,High,No,4,Combination,Occasional
+Austin Johnson,57,Female,"Lake Julie, Netherlands Antilles",Vegetarian,3.4,Low,"Dryness, Wrinkles",Rough,Medium,,"None, Dust",4.1,7,High,No,1,Normal,Regular
+Adrian Houston,61,Other,"Carrmouth, Guinea-Bissau",Vegetarian,1.8,Moderate,Dryness,Combination,Dark,Eczema,,0.4,4,High,Yes,7,Dry,Regular
+Mr. Ian Meza,18,Female,"New Jessica, Netherlands Antilles",Vegan,3.4,Low,"Dryness, Acne",Combination,Dark,Psoriasis,Dust,3.3,7,Low,No,5,Oily,Never
+Dennis Colon,39,Female,"West Tammyport, Thailand",Vegetarian,2.0,High,"Wrinkles, Redness, Pigmentation",Smooth,Medium,Eczema,,2.6,9,High,Yes,6,Oily,Regular
+Jennifer Garcia,21,Male,"Douglaston, Kyrgyz Republic",Non-Vegetarian,2.5,Moderate,"Wrinkles, Dryness",Smooth,Medium,Eczema,"Dust, Pollen",4.3,6,High,Yes,0,Combination,Never
+Kathryn Barton,40,Female,"Davidborough, Zimbabwe",Non-Vegetarian,3.3,Low,"Acne, Redness, Wrinkles",Rough,Olive,Psoriasis,"Dust, None",1.6,4,Moderate,No,5,Normal,Regular
+Terrance White,46,Other,"Port Eric, Russian Federation",Vegan,1.5,Moderate,Dryness,Smooth,Olive,,"Dust, Pollen",1.1,9,Low,No,3,Combination,Never
+Edward Harrison,37,Other,"West Cindychester, Indonesia",Non-Vegetarian,1.1,Moderate,Dryness,Rough,Medium,,Dust,0.6,4,High,Yes,4,Normal,Regular
+Casey Campbell,36,Female,"South Ashleyborough, Liberia",Vegetarian,3.5,Low,Redness,Combination,Medium,Psoriasis,,1.2,7,Moderate,No,1,Oily,Occasional
+Jason Johnson,48,Other,"Port Jessefurt, Morocco",Vegetarian,2.7,Moderate,Dryness,Smooth,Fair,Psoriasis,,5.6,7,Moderate,Yes,2,Normal,Occasional
+William Smith,69,Male,"Hunterland, Bosnia and Herzegovina",Non-Vegetarian,2.2,High,Pigmentation,Rough,Olive,Psoriasis,Dust,4.3,7,Moderate,No,7,Oily,Occasional
+Danielle Yang,23,Male,"North Holly, Ireland",Vegetarian,3.1,Moderate,Dryness,Smooth,Fair,Eczema,Pollen,1.4,8,Low,Yes,0,Normal,Never
+Christina Ramirez,52,Male,"New Kyle, Lesotho",Vegan,2.6,Moderate,"Acne, Pigmentation, Dryness",Rough,Olive,Eczema,,5.4,6,Low,Yes,2,Normal,Regular
+Julian Cooper,48,Other,"East Donald, Saint Vincent and the Grenadines",Non-Vegetarian,2.2,Low,"Wrinkles, Pigmentation, Dryness",Smooth,Olive,,,1.9,5,Moderate,Yes,2,Dry,Regular
+Jennifer Gardner,39,Other,"Gregoryfurt, Cape Verde",Vegan,1.5,Moderate,"Wrinkles, Acne",Smooth,Dark,Psoriasis,Pollen,3.7,7,Moderate,Yes,7,Normal,Regular
+John Fowler,67,Other,"Valentinefurt, Rwanda",Vegan,2.2,Low,"Acne, Pigmentation",Rough,Medium,Eczema,"Dust, Pollen",0.1,4,Moderate,No,6,Normal,Never
+Carlos Hernandez,69,Male,"Pricehaven, British Virgin Islands",Non-Vegetarian,2.8,Low,"Acne, Redness",Smooth,Fair,Psoriasis,,5.3,5,High,No,3,Dry,Never
+Michael Brown,60,Male,"South Abigail, Libyan Arab Jamahiriya",Non-Vegetarian,2.6,Moderate,"Redness, Acne",Rough,Dark,Psoriasis,"Pollen, None",5.0,4,Moderate,Yes,0,Combination,Regular
+Shannon Juarez,25,Other,"North Paul, Liberia",Non-Vegetarian,3.4,Low,Acne,Smooth,Fair,,,2.1,9,Moderate,Yes,3,Oily,Regular
+Donald Lawrence,41,Female,"Jennifermouth, Seychelles",Vegetarian,1.1,Low,"Dryness, Redness, Wrinkles",Rough,Medium,Eczema,Pollen,5.4,4,Low,Yes,1,Oily,Never
+Emily Robbins,21,Male,"Sanchezbury, Samoa",Non-Vegetarian,1.2,Moderate,"Redness, Acne, Pigmentation",Rough,Olive,Eczema,"Dust, None",0.5,6,Moderate,Yes,2,Dry,Never
+Anthony Webster,39,Female,"Brownbury, Jamaica",Non-Vegetarian,1.9,Low,"Pigmentation, Wrinkles",Combination,Dark,,"Pollen, Dust",4.1,8,Moderate,No,4,Normal,Regular
+Mrs. Regina Carlson,36,Female,"Brianmouth, Denmark",Non-Vegetarian,3.5,Low,"Wrinkles, Redness, Dryness",Smooth,Olive,Eczema,,1.3,4,Moderate,No,5,Combination,Never
+Matthew Mason,33,Male,"South Brittany, Bahrain",Vegetarian,1.8,Moderate,"Acne, Dryness",Rough,Fair,Eczema,,1.4,6,Low,No,1,Normal,Occasional
+Andrea Lopez,40,Male,"East Joshuaton, Canada",Vegetarian,2.7,High,"Wrinkles, Pigmentation, Dryness",Combination,Fair,Psoriasis,,1.3,9,Moderate,No,6,Oily,Regular
+Eric Mckenzie,21,Female,"Annshire, Bouvet Island (Bouvetoya)",Vegan,3.2,Low,Redness,Rough,Dark,Eczema,Pollen,2.9,8,Moderate,No,5,Combination,Regular
+Peggy Mckee,24,Female,"New Scott, Sao Tome and Principe",Vegetarian,2.0,Moderate,"Acne, Pigmentation, Dryness",Rough,Dark,,,4.2,8,High,No,4,Combination,Regular
+Teresa Anderson,20,Other,"East Tina, Sao Tome and Principe",Vegan,2.6,Low,"Dryness, Acne, Wrinkles",Combination,Medium,Psoriasis,"Dust, None",5.8,9,Low,No,5,Oily,Occasional
+Anthony Stout,58,Female,"West Johntown, Azerbaijan",Vegetarian,1.2,Moderate,"Pigmentation, Dryness, Wrinkles",Smooth,Olive,Psoriasis,"None, Pollen",5.1,10,Moderate,No,4,Oily,Occasional
+Michael Garza Jr.,62,Male,"Jeffreyland, Qatar",Vegetarian,2.4,Moderate,"Dryness, Wrinkles",Combination,Olive,Psoriasis,"None, Dust",5.3,7,High,Yes,2,Combination,Occasional
+John Lester,58,Other,"North Jennifer, Saint Pierre and Miquelon",Vegan,3.9,High,"Redness, Dryness",Combination,Fair,Eczema,,1.5,5,Moderate,No,0,Combination,Regular
+Anne Molina,22,Female,"Lake Erik, Jordan",Vegan,3.1,Moderate,Wrinkles,Smooth,Dark,Eczema,Dust,1.2,5,High,No,3,Dry,Never
+Angela Young,59,Female,"Lukechester, Qatar",Non-Vegetarian,1.3,Moderate,Dryness,Smooth,Medium,Eczema,"Pollen, None",3.8,8,High,Yes,3,Normal,Never
+Donald Mcdonald,21,Other,"Port Masonfurt, Comoros",Non-Vegetarian,1.9,Moderate,Dryness,Combination,Fair,Eczema,"None, Dust",0.4,4,High,No,6,Combination,Regular
+Spencer Dixon,41,Female,"Nguyenburgh, Japan",Non-Vegetarian,1.7,Low,Wrinkles,Rough,Medium,,"None, Dust",0.0,9,Low,Yes,3,Dry,Regular
+Mr. Jose Peters,34,Other,"New Amandafort, Egypt",Non-Vegetarian,2.1,High,"Acne, Dryness",Smooth,Fair,Eczema,,4.0,6,Low,No,0,Combination,Regular
+Kimberly Williams,58,Female,"South Amanda, Saint Vincent and the Grenadines",Vegetarian,1.2,Low,Redness,Smooth,Fair,,"None, Pollen",4.8,4,Moderate,No,7,Oily,Regular
+Dr. Kevin Mcgee,33,Female,"Edwardsborough, Djibouti",Vegetarian,2.1,Moderate,"Wrinkles, Acne",Rough,Fair,Eczema,,0.7,5,High,Yes,4,Combination,Never
+Victor Phillips,25,Female,"East Joseton, Chad",Vegan,1.6,High,"Redness, Acne",Smooth,Medium,Eczema,,1.9,5,Low,Yes,1,Combination,Regular
+Jimmy Brown,30,Female,"North Andrew, Singapore",Vegetarian,1.9,Low,"Acne, Wrinkles, Pigmentation",Combination,Medium,Psoriasis,"Dust, None",2.8,9,Low,Yes,0,Combination,Never
+Jean Hays,60,Female,"Lake Debrabury, El Salvador",Vegetarian,2.3,Low,"Pigmentation, Dryness",Combination,Olive,Psoriasis,"None, Dust",5.6,5,High,No,1,Dry,Never
+Susan Clark,26,Male,"Rosetown, Colombia",Vegetarian,1.5,Moderate,Dryness,Combination,Fair,Psoriasis,"None, Pollen",3.1,6,Moderate,Yes,4,Combination,Regular
+Michael Robertson,68,Male,"South Sarah, Hong Kong",Vegetarian,3.2,Low,Wrinkles,Smooth,Dark,Eczema,Pollen,0.9,8,Moderate,No,6,Dry,Regular
+Gary Richardson,26,Male,"East Jack, Hungary",Vegan,3.4,Low,Pigmentation,Smooth,Olive,Eczema,,2.1,5,Moderate,Yes,4,Dry,Occasional
+Matthew Parker,32,Male,"West Teresa, Tonga",Vegetarian,2.9,Low,"Dryness, Acne, Wrinkles",Rough,Medium,,,5.6,4,Moderate,No,5,Oily,Occasional
+Anna Wells,39,Other,"Kirkmouth, Faroe Islands",Vegan,1.6,High,Acne,Rough,Olive,Eczema,,1.3,6,Moderate,No,2,Dry,Occasional
+Emily Henderson,37,Male,"Edwardsview, Jordan",Vegan,1.9,Moderate,"Wrinkles, Pigmentation, Redness",Rough,Olive,Psoriasis,Pollen,5.7,7,Moderate,Yes,0,Combination,Occasional
+Ashley Santos,27,Other,"Davidshire, Anguilla",Vegetarian,2.6,Moderate,"Acne, Wrinkles",Combination,Olive,Psoriasis,Dust,1.3,6,High,Yes,5,Dry,Never
+Sean Soto,31,Male,"Port Connieport, Burundi",Non-Vegetarian,3.5,High,"Wrinkles, Redness, Acne",Smooth,Medium,,,4.1,8,Low,No,0,Oily,Never
+Michael Dunn,44,Other,"Port Michael, Latvia",Vegan,2.8,Moderate,"Acne, Pigmentation",Smooth,Fair,Psoriasis,Pollen,1.0,6,Low,Yes,0,Oily,Regular
+Luis Garner,30,Female,"Port Kennethshire, Mayotte",Non-Vegetarian,1.5,Moderate,"Redness, Acne, Dryness",Smooth,Medium,,,3.8,6,Low,No,5,Normal,Occasional
+Mrs. Jennifer Ford,49,Female,"Watkinsland, Italy",Vegetarian,3.1,Low,Acne,Rough,Olive,,Pollen,4.2,7,Moderate,Yes,5,Dry,Occasional
+Jonathan Dalton,64,Male,"Lloydborough, Ukraine",Vegan,1.5,High,"Wrinkles, Dryness, Pigmentation",Rough,Olive,Psoriasis,Dust,4.8,10,Low,Yes,3,Dry,Regular
+Valerie Perez,59,Other,"New William, Singapore",Non-Vegetarian,2.4,Moderate,Wrinkles,Combination,Fair,Eczema,,2.1,9,Moderate,No,3,Oily,Regular
+Tamara Pearson,32,Male,"New Curtis, Cook Islands",Vegan,1.9,Low,Dryness,Smooth,Olive,Psoriasis,,3.0,8,Moderate,No,1,Normal,Never
+Charles Wise,65,Male,"Bowmanborough, French Polynesia",Vegan,3.9,High,"Pigmentation, Dryness, Acne",Smooth,Fair,,"None, Dust",4.2,9,Moderate,Yes,6,Normal,Never
+Amanda Santos,56,Female,"Lake Donald, Georgia",Vegan,1.0,High,"Acne, Wrinkles",Combination,Fair,Psoriasis,,1.7,9,High,No,3,Oily,Never
+John Poole,67,Female,"Jeffreymouth, Ireland",Vegetarian,3.6,High,"Dryness, Wrinkles, Acne",Smooth,Fair,,,5.6,10,Low,Yes,5,Combination,Regular
+Sandra Moreno,47,Other,"Everettville, Afghanistan",Non-Vegetarian,3.4,Low,Acne,Combination,Medium,,,2.8,10,High,Yes,7,Combination,Occasional
+Kevin Wright,49,Other,"New Lindsay, Lesotho",Non-Vegetarian,3.8,Moderate,"Wrinkles, Pigmentation, Dryness",Rough,Medium,,,1.5,9,High,Yes,6,Combination,Never
+Laura Hayes,46,Female,"Maxwellton, Indonesia",Non-Vegetarian,1.6,Moderate,Wrinkles,Rough,Olive,Eczema,"None, Dust",1.0,7,Low,No,2,Oily,Never
+Michelle Peterson,46,Other,"Christopherberg, Kazakhstan",Non-Vegetarian,2.9,High,"Redness, Acne, Pigmentation",Rough,Fair,,Pollen,4.5,5,High,No,0,Dry,Regular
+Andres Riley,70,Other,"Port Kelseyhaven, Papua New Guinea",Vegan,1.3,High,"Redness, Dryness, Wrinkles",Rough,Medium,Psoriasis,,4.6,6,High,Yes,0,Dry,Occasional
+Janet Chung,33,Other,"Beanchester, French Guiana",Vegan,3.9,Moderate,"Redness, Acne, Pigmentation",Rough,Dark,,,2.9,10,Moderate,Yes,2,Oily,Occasional
+Bryan Allen,31,Female,"North Tiffanyport, Pitcairn Islands",Non-Vegetarian,3.4,High,"Acne, Pigmentation",Rough,Medium,Psoriasis,,5.8,6,High,No,5,Combination,Regular
+Jennifer West,23,Male,"West Brendachester, Vanuatu",Vegetarian,4.0,Moderate,"Redness, Pigmentation, Dryness",Combination,Medium,,Pollen,5.5,5,High,Yes,2,Combination,Occasional
+Eric Brown,38,Female,"Lake Kathryn, Barbados",Vegetarian,1.5,Low,Pigmentation,Rough,Fair,Eczema,Dust,2.0,5,Low,Yes,1,Combination,Regular
+Mark Costa,47,Female,"Stevenbury, Lao People's Democratic Republic",Vegetarian,1.2,Moderate,"Redness, Wrinkles",Rough,Dark,Eczema,"Pollen, None",1.9,10,High,Yes,4,Combination,Occasional
+Caroline Moran,30,Other,"Gonzalezborough, Grenada",Vegetarian,3.5,High,Redness,Combination,Olive,Eczema,Dust,2.8,6,High,No,3,Combination,Regular
+Rodney Allen,18,Male,"Smithville, Cuba",Vegetarian,1.7,Moderate,"Redness, Pigmentation",Rough,Dark,Eczema,"Pollen, None",4.4,7,Low,Yes,6,Dry,Never
+Melinda Warren,42,Other,"Mollyland, Fiji",Non-Vegetarian,2.0,Low,"Dryness, Acne, Wrinkles",Smooth,Dark,Eczema,,0.5,10,Low,No,3,Oily,Regular
+Michael Farmer,44,Other,"Hugheschester, Burkina Faso",Vegan,1.4,Low,"Pigmentation, Dryness",Rough,Medium,Psoriasis,Pollen,0.9,8,High,No,5,Combination,Never
+Stacy Reynolds,41,Female,"North Carmenhaven, Pitcairn Islands",Vegetarian,1.9,Low,"Acne, Redness, Pigmentation",Smooth,Olive,Eczema,,5.1,6,High,Yes,6,Normal,Never
+Daniel Carter,70,Other,"Rowlandhaven, Myanmar",Vegetarian,1.2,High,"Acne, Dryness",Rough,Medium,Psoriasis,"None, Dust",2.3,7,High,No,1,Combination,Never
+Robert Acosta,35,Male,"North Ryan, Central African Republic",Vegetarian,1.3,Moderate,"Acne, Pigmentation",Rough,Dark,,Dust,4.1,4,High,Yes,7,Combination,Occasional
+Kevin Koch,63,Male,"Jessicaside, Croatia",Vegan,2.0,Low,"Redness, Acne",Combination,Olive,Psoriasis,"Dust, Pollen",5.3,5,Low,No,3,Oily,Regular
+Donald Taylor,31,Other,"Ericside, United Arab Emirates",Vegan,1.1,Moderate,"Acne, Wrinkles",Combination,Dark,,Dust,2.8,5,Moderate,No,5,Normal,Occasional
+Brandon White,60,Other,"Jenniferberg, Israel",Non-Vegetarian,3.5,High,"Acne, Dryness, Redness",Combination,Dark,Psoriasis,,5.3,6,Moderate,Yes,1,Dry,Regular
+Cathy Fritz,19,Male,"Joneschester, Afghanistan",Vegetarian,1.4,Moderate,"Dryness, Acne",Smooth,Olive,,"Pollen, None",2.3,4,Moderate,Yes,7,Oily,Regular
+Steve Chavez,65,Other,"East Mary, Andorra",Vegetarian,1.4,Moderate,"Wrinkles, Pigmentation, Redness",Smooth,Olive,,Dust,0.0,5,High,Yes,6,Oily,Regular
+Meredith Salazar,53,Male,"Joanborough, Saint Kitts and Nevis",Vegetarian,2.4,Low,"Dryness, Pigmentation, Acne",Combination,Medium,,"Pollen, Dust",3.1,6,Low,Yes,2,Combination,Regular
+Curtis Gomez,34,Male,"New Garrett, Nepal",Non-Vegetarian,1.9,Low,"Redness, Pigmentation, Acne",Rough,Medium,,Dust,4.5,5,Low,Yes,6,Dry,Occasional
+Sherri Jones,65,Female,"Sawyerfort, Armenia",Non-Vegetarian,2.1,Low,"Acne, Dryness",Rough,Olive,Psoriasis,"Pollen, Dust",2.1,7,Low,No,1,Normal,Never
+Rodney Powers,24,Male,"Perryport, Cape Verde",Non-Vegetarian,2.4,Moderate,"Pigmentation, Wrinkles",Rough,Medium,,,1.8,10,High,Yes,1,Oily,Never
+Joseph Garcia,18,Other,"Francesside, Svalbard & Jan Mayen Islands",Vegan,1.3,High,"Pigmentation, Dryness, Wrinkles",Smooth,Dark,,,3.0,6,Low,No,2,Dry,Occasional
+Dana Nelson,53,Other,"East Ralph, Vanuatu",Vegan,1.3,High,Dryness,Smooth,Dark,Eczema,"None, Dust",4.5,7,Low,No,7,Oily,Regular
+Bonnie Smith,49,Male,"Johnnyland, French Polynesia",Vegetarian,2.7,Moderate,"Dryness, Wrinkles",Combination,Olive,,,5.3,6,High,No,5,Normal,Occasional
+Caleb Patterson,67,Male,"Matthewville, Zimbabwe",Vegetarian,2.8,High,Dryness,Rough,Olive,,Dust,0.6,5,High,No,4,Combination,Occasional
+Julia Maddox,32,Male,"East Melissachester, United Kingdom",Non-Vegetarian,4.0,Moderate,Pigmentation,Smooth,Medium,Eczema,,0.3,10,Low,No,6,Dry,Occasional
+Derek Jones,40,Male,"Hillmouth, Nigeria",Non-Vegetarian,2.3,Low,"Redness, Wrinkles",Rough,Olive,Eczema,,5.0,5,Low,No,0,Normal,Regular
+Sherry Luna,64,Female,"Mccormickmouth, Czech Republic",Vegan,4.0,Low,Acne,Combination,Fair,Psoriasis,"Pollen, None",4.2,4,High,No,4,Oily,Never
+Melissa Gomez,39,Other,"West Jennifermouth, Samoa",Non-Vegetarian,1.4,High,"Acne, Wrinkles",Smooth,Olive,Eczema,,4.9,7,Moderate,Yes,0,Dry,Occasional
+David Brown,20,Male,"Lake Matthewmouth, Marshall Islands",Non-Vegetarian,2.6,High,"Dryness, Acne",Combination,Fair,,Dust,2.7,10,High,No,7,Normal,Occasional
+Amy Stewart,36,Male,"Hendersonmouth, Gabon",Vegan,1.8,High,"Pigmentation, Acne, Dryness",Smooth,Olive,Psoriasis,"Dust, Pollen",1.0,7,Low,Yes,0,Dry,Regular
+Stacy Miller,38,Male,"Whitneyview, Saint Barthelemy",Vegan,2.3,Moderate,"Pigmentation, Wrinkles, Redness",Combination,Olive,,Dust,0.4,5,Low,No,5,Oily,Never
+Shawn Freeman,33,Male,"Nunezmouth, Senegal",Vegetarian,3.6,Moderate,"Dryness, Pigmentation, Wrinkles",Rough,Olive,Eczema,,4.5,4,Moderate,No,7,Oily,Occasional
+Bobby Ryan,55,Female,"New Andrewland, Slovenia",Vegan,2.1,Moderate,"Acne, Redness, Dryness",Rough,Dark,Eczema,"Dust, Pollen",3.7,7,Moderate,Yes,3,Normal,Never
+Benjamin Harris,64,Male,"Curtischester, Zimbabwe",Vegan,2.7,High,Wrinkles,Smooth,Olive,,"Pollen, Dust",1.2,7,Low,No,0,Combination,Never
+Melissa Romero,51,Female,"East James, Mongolia",Vegetarian,1.7,Low,"Dryness, Acne",Combination,Medium,Psoriasis,,4.4,10,Low,Yes,2,Normal,Occasional
+Brandon Rivera,47,Other,"Lake James, Peru",Vegan,2.5,Moderate,"Acne, Dryness, Pigmentation",Smooth,Dark,Psoriasis,,0.2,7,Low,Yes,2,Normal,Regular
+Caleb Robertson,68,Other,"New Margarethaven, Bangladesh",Vegetarian,2.7,Low,"Redness, Acne, Pigmentation",Smooth,Medium,,,1.0,4,Moderate,No,5,Combination,Never
+Sharon Villa,43,Male,"East Melissafurt, Swaziland",Vegan,3.4,Low,Dryness,Smooth,Dark,Psoriasis,Dust,3.9,9,Moderate,No,3,Dry,Occasional
+Sarah Allen,59,Female,"South Angela, Svalbard & Jan Mayen Islands",Vegetarian,3.6,Low,"Dryness, Pigmentation",Combination,Dark,Psoriasis,Pollen,1.6,6,Low,No,1,Combination,Occasional
+John Park,63,Male,"Charlesfort, Lao People's Democratic Republic",Non-Vegetarian,3.6,High,"Acne, Dryness, Wrinkles",Smooth,Fair,Eczema,"None, Dust",2.3,10,Low,No,4,Oily,Regular
+Douglas Walter,62,Male,"Lake Melissa, Sweden",Non-Vegetarian,2.6,High,Acne,Rough,Dark,Eczema,,4.8,9,High,No,5,Combination,Occasional
+Thomas Campbell,66,Male,"New Clarence, Paraguay",Vegan,3.3,Low,"Redness, Acne",Rough,Fair,Eczema,,0.6,8,High,No,1,Normal,Occasional
+Paul Anderson,23,Female,"Rodriguezton, Tonga",Vegetarian,3.7,Moderate,"Pigmentation, Wrinkles",Smooth,Fair,,Pollen,5.6,7,Moderate,No,0,Normal,Never
+Cassandra Griffin,60,Other,"West Williammouth, Bhutan",Non-Vegetarian,2.3,High,"Acne, Dryness",Rough,Olive,Eczema,,4.2,7,Low,No,7,Oily,Regular
+Laura Ayala,56,Male,"East Ashleyport, Morocco",Vegetarian,3.7,High,"Pigmentation, Dryness",Combination,Dark,Eczema,Pollen,5.0,10,Moderate,Yes,0,Normal,Never
+Beverly Raymond,21,Other,"North Shannon, Netherlands Antilles",Vegan,3.9,High,"Acne, Pigmentation",Smooth,Fair,Psoriasis,Pollen,0.0,10,Low,No,2,Normal,Regular
+Stephanie Anderson,29,Other,"West Michaelshire, Monaco",Non-Vegetarian,3.1,Moderate,"Redness, Dryness, Pigmentation",Rough,Olive,Eczema,Pollen,0.5,4,Low,Yes,1,Oily,Occasional
+Michael Arnold,33,Other,"New Michael, Cook Islands",Vegan,2.4,Low,"Wrinkles, Dryness, Redness",Combination,Olive,Eczema,"Dust, Pollen",3.7,4,Moderate,Yes,0,Dry,Regular
+Mary Ward,32,Other,"Jonesville, Sao Tome and Principe",Non-Vegetarian,3.0,Low,"Redness, Wrinkles",Combination,Dark,Psoriasis,,5.0,9,Moderate,Yes,1,Dry,Regular
+Christina Miller,58,Female,"Stricklandview, Swaziland",Vegetarian,3.5,Low,Acne,Rough,Olive,Psoriasis,,2.1,8,Moderate,No,0,Combination,Regular
+Toni Wheeler MD,55,Other,"Alexanderburgh, Iraq",Non-Vegetarian,3.0,High,"Redness, Wrinkles",Rough,Medium,Eczema,,0.2,10,Low,No,7,Dry,Regular
+Yvonne Garrett,70,Male,"Rodriguezfort, Spain",Vegetarian,1.5,Low,"Redness, Dryness",Combination,Fair,Psoriasis,,1.7,4,Low,Yes,4,Normal,Regular
+Jason Matthews,25,Female,"Wendyfort, Liberia",Non-Vegetarian,2.4,Low,Acne,Rough,Fair,Psoriasis,,2.3,4,Low,No,1,Combination,Regular
+Jackie Kim,35,Female,"Piercehaven, Chad",Vegan,1.5,Low,"Pigmentation, Redness",Combination,Olive,Psoriasis,Dust,4.4,10,High,Yes,2,Dry,Occasional
+Debbie Perez,55,Male,"Amyshire, Brunei Darussalam",Vegetarian,2.5,Low,"Redness, Wrinkles",Rough,Medium,Psoriasis,"None, Pollen",0.4,7,Moderate,Yes,4,Oily,Regular
+Amy Paul,41,Female,"Jonesside, Papua New Guinea",Non-Vegetarian,2.4,Moderate,"Redness, Dryness",Smooth,Medium,,,4.9,10,Moderate,Yes,6,Combination,Never
+Alvin Johnson,39,Other,"Franciscofurt, Sri Lanka",Vegetarian,2.0,Moderate,"Acne, Dryness",Rough,Fair,,,0.6,9,High,Yes,4,Combination,Regular
+Sheila Gray MD,47,Other,"Suebury, Hungary",Non-Vegetarian,1.7,High,"Pigmentation, Redness, Wrinkles",Rough,Medium,Psoriasis,"None, Pollen",6.0,6,Moderate,No,6,Oily,Occasional
+Scott Santiago,46,Female,"Danielleberg, Cape Verde",Vegetarian,2.4,High,Redness,Combination,Fair,,"None, Pollen",4.8,7,Low,Yes,6,Normal,Never
+Stephanie Delacruz,27,Other,"Bergstad, Mauritania",Vegan,1.3,High,"Acne, Dryness, Pigmentation",Rough,Dark,Psoriasis,,3.2,9,Low,No,3,Combination,Occasional
+Justin Bailey,21,Female,"New Jenny, Luxembourg",Vegetarian,1.6,High,"Pigmentation, Wrinkles, Acne",Combination,Dark,Psoriasis,,5.7,4,High,No,7,Oily,Never
+David Haley,57,Other,"New Julie, Oman",Vegetarian,1.1,Low,"Pigmentation, Wrinkles",Smooth,Medium,,"Dust, None",5.3,9,Low,No,3,Oily,Occasional
+Amber Montoya,38,Female,"Livingstonstad, Lesotho",Vegan,2.7,Low,"Wrinkles, Acne",Smooth,Dark,,,0.5,5,High,No,0,Oily,Occasional
+Leslie Rodriguez,38,Other,"Lake Fernando, Northern Mariana Islands",Non-Vegetarian,2.7,Low,"Wrinkles, Acne",Combination,Medium,Psoriasis,,5.3,9,Moderate,Yes,3,Combination,Occasional
+Teresa Robinson,69,Male,"Brianview, Albania",Vegan,2.9,High,Dryness,Smooth,Medium,Eczema,,1.5,5,High,No,0,Oily,Occasional
+Kim Smith,31,Other,"Jacksonport, Samoa",Vegetarian,1.7,Low,Dryness,Combination,Olive,Psoriasis,,1.8,8,Moderate,No,7,Dry,Occasional
+Jennifer Freeman,61,Other,"Port Johnnyfort, Malawi",Vegetarian,3.3,Low,Wrinkles,Smooth,Olive,Eczema,"None, Dust",3.6,10,Low,Yes,4,Combination,Regular
+Tammy Watkins,67,Female,"Desireefurt, Dominica",Vegetarian,3.0,Low,"Acne, Wrinkles",Smooth,Fair,,"Pollen, None",5.1,9,Moderate,No,5,Oily,Regular
+Richard Gonzales,43,Female,"Tylerberg, Morocco",Non-Vegetarian,3.5,High,"Wrinkles, Acne",Combination,Medium,Eczema,,1.8,6,High,Yes,5,Dry,Never
+Kathleen Williams,27,Female,"North Kevinside, Saint Martin",Non-Vegetarian,2.8,High,Redness,Rough,Medium,,,4.9,7,High,No,2,Dry,Occasional
+Christopher Warren,41,Other,"Parkston, Saint Kitts and Nevis",Vegan,2.5,High,"Acne, Dryness, Wrinkles",Combination,Medium,Eczema,,2.6,4,High,No,4,Oily,Regular
+Edward Dixon,55,Female,"Chelsealand, Serbia",Vegetarian,2.2,Moderate,Wrinkles,Combination,Fair,Psoriasis,,0.2,9,Low,Yes,6,Dry,Occasional
+Robert Perry,60,Female,"East Jennifer, Cambodia",Vegetarian,4.0,High,"Pigmentation, Dryness",Rough,Fair,Eczema,,3.9,10,Moderate,Yes,7,Combination,Occasional
+Miss Denise Wolf DDS,64,Other,"Port Aaronborough, Hungary",Vegan,2.8,Moderate,Dryness,Combination,Fair,,Dust,3.2,5,Low,Yes,0,Dry,Regular
+Christopher Martin,22,Male,"Hamptonport, Guadeloupe",Vegetarian,1.3,High,"Wrinkles, Acne, Redness",Combination,Fair,,,5.3,8,Moderate,Yes,4,Dry,Never
+Shannon Lowery,63,Other,"Larryport, Samoa",Non-Vegetarian,2.2,High,Redness,Combination,Olive,,"Dust, None",2.7,6,Low,No,0,Dry,Regular
+Carolyn Dawson,54,Other,"Owenville, Italy",Vegetarian,1.5,Moderate,"Acne, Wrinkles, Pigmentation",Smooth,Olive,,,5.1,7,Low,Yes,7,Dry,Never
+William Williams,61,Other,"Wisefort, Comoros",Vegetarian,4.0,Moderate,Pigmentation,Rough,Fair,,"None, Pollen",4.9,8,High,Yes,7,Dry,Never
+Andrew Glover DVM,51,Male,"East Markshire, Lithuania",Non-Vegetarian,2.5,Low,"Redness, Acne, Pigmentation",Rough,Medium,,"None, Pollen",1.8,10,Low,Yes,1,Dry,Never
+Michael Jarvis,47,Female,"Johnsonmouth, United Kingdom",Vegetarian,2.0,High,Redness,Combination,Dark,Psoriasis,,6.0,7,Low,No,4,Normal,Regular
+Audrey Guerrero,34,Female,"Vickiside, Falkland Islands (Malvinas)",Vegan,1.3,High,"Wrinkles, Acne",Rough,Medium,Psoriasis,Pollen,3.4,6,High,Yes,1,Dry,Never
+Linda Galloway,30,Female,"Jefferystad, Macao",Vegan,2.5,Moderate,Acne,Smooth,Fair,Eczema,"None, Pollen",3.0,7,High,Yes,7,Normal,Occasional
+Sheila Jones,34,Other,"Lake Brenda, Bahrain",Vegan,2.0,High,Redness,Rough,Olive,,Dust,0.1,5,Moderate,Yes,6,Normal,Regular
+Andrea Sampson,49,Male,"West Rebecca, El Salvador",Non-Vegetarian,2.6,Low,Pigmentation,Combination,Dark,Eczema,,4.2,7,High,No,3,Combination,Never
+David Powell,26,Male,"Buchananshire, Mexico",Non-Vegetarian,3.9,Low,"Pigmentation, Acne",Rough,Fair,Eczema,"Pollen, Dust",1.7,9,Low,No,1,Dry,Occasional
+Heather Shannon,59,Other,"Jasonberg, Mongolia",Vegetarian,3.1,High,Dryness,Combination,Medium,Eczema,"Pollen, Dust",5.0,4,Low,Yes,3,Combination,Regular
+Kathleen Peterson,59,Female,"Brianfurt, Vanuatu",Vegan,2.3,High,Redness,Smooth,Fair,,Pollen,5.0,6,High,Yes,4,Oily,Regular
+Michelle Hayden,50,Other,"Maryton, Kuwait",Vegan,3.1,Low,"Acne, Dryness, Wrinkles",Combination,Medium,Eczema,"Dust, None",3.3,9,Moderate,Yes,3,Dry,Occasional
+Bethany Wilson,36,Male,"North Aaron, Iraq",Vegetarian,2.9,Low,"Redness, Pigmentation",Combination,Dark,Psoriasis,,4.3,6,Low,No,4,Oily,Regular
+Elizabeth White,61,Female,"Richardsonburgh, Iceland",Vegan,2.3,Moderate,"Dryness, Acne, Wrinkles",Smooth,Fair,Eczema,Dust,1.5,5,Low,No,0,Combination,Regular
+Lindsay Johnson,41,Male,"Port Paulstad, Montenegro",Non-Vegetarian,2.4,Low,"Dryness, Pigmentation, Acne",Rough,Dark,,"Dust, Pollen",4.4,5,High,No,2,Oily,Never
+Joseph Pennington,43,Other,"Lake Hector, United Arab Emirates",Vegetarian,3.4,Moderate,"Dryness, Pigmentation",Rough,Medium,,,4.6,7,Moderate,No,6,Normal,Regular
+Billy Scott,56,Female,"North Helen, Aruba",Vegan,2.4,Low,Pigmentation,Smooth,Medium,Eczema,,2.8,8,Low,No,7,Oily,Never
+Justin Peterson,49,Female,"Williamport, Mauritius",Vegan,3.5,Moderate,"Dryness, Pigmentation, Acne",Smooth,Medium,,Pollen,4.8,9,Low,Yes,2,Oily,Never
+Lisa Knight,70,Male,"Charlesberg, Saint Helena",Vegetarian,2.2,Moderate,"Acne, Dryness",Smooth,Dark,,,3.2,6,Low,No,4,Oily,Occasional
+Susan Smith,57,Female,"Benjaminborough, Belgium",Vegan,3.0,Moderate,"Pigmentation, Redness",Rough,Medium,,Dust,5.6,5,Low,No,0,Dry,Regular
+Christian Mendez,28,Female,"Lake Melissaport, Aruba",Non-Vegetarian,3.5,High,"Redness, Wrinkles, Acne",Combination,Dark,,Dust,3.5,9,Moderate,No,3,Normal,Never
+Rachel Kim,67,Male,"New Kim, Czech Republic",Vegan,2.6,High,"Dryness, Acne",Combination,Dark,,"Pollen, None",1.4,10,Moderate,Yes,1,Combination,Never
+Cynthia Burke,42,Female,"Lake Leonardton, Tunisia",Non-Vegetarian,1.5,High,"Pigmentation, Dryness, Acne",Smooth,Olive,,Dust,2.1,4,Moderate,Yes,2,Normal,Occasional
+Kelsey Brooks,24,Male,"Bookershire, Tajikistan",Vegetarian,3.3,Moderate,Acne,Smooth,Fair,,"None, Dust",4.8,10,Low,No,6,Combination,Occasional
+Tina Briggs,29,Other,"West Stephanieburgh, Ukraine",Vegan,3.8,High,"Acne, Wrinkles",Smooth,Medium,Eczema,"Dust, Pollen",0.2,9,High,No,6,Normal,Occasional
+John Rogers,33,Male,"New David, Mauritius",Vegan,4.0,Moderate,"Pigmentation, Dryness",Combination,Medium,Psoriasis,Pollen,4.5,6,Moderate,No,1,Normal,Occasional
+Kenneth Spencer,49,Male,"North Robert, Dominica",Vegetarian,1.6,Low,"Wrinkles, Pigmentation",Smooth,Olive,Psoriasis,"None, Pollen",1.1,10,High,Yes,6,Normal,Regular
+Anna Patel,65,Male,"Sawyermouth, Guyana",Vegan,1.0,Moderate,"Acne, Wrinkles, Pigmentation",Rough,Medium,,"Dust, None",3.5,9,Moderate,Yes,0,Combination,Regular
+Robert Powers,47,Other,"New Davidside, Switzerland",Vegetarian,3.7,Moderate,"Dryness, Wrinkles, Acne",Combination,Medium,,,5.1,8,Low,No,5,Oily,Regular
+Barbara Fox,65,Other,"Larryport, Nigeria",Vegan,3.5,Moderate,"Acne, Dryness",Combination,Dark,Psoriasis,,3.3,4,Low,No,4,Normal,Never
+Christopher Hensley,34,Female,"West Gabrielle, Cambodia",Vegan,2.1,Low,Wrinkles,Rough,Olive,Psoriasis,,5.5,6,Low,No,7,Combination,Never
+Alex Reed,48,Male,"Williamtown, Guinea",Non-Vegetarian,1.0,Moderate,"Acne, Pigmentation, Dryness",Combination,Dark,Psoriasis,"None, Dust",3.2,10,Low,No,7,Normal,Occasional
+Tammy Robinson,40,Other,"New Diana, Uruguay",Vegan,1.7,Moderate,"Dryness, Wrinkles",Rough,Fair,Eczema,,4.4,4,High,Yes,3,Dry,Regular
+Ashley Jimenez,29,Male,"Tracyfurt, Bhutan",Non-Vegetarian,1.2,High,Redness,Combination,Dark,Psoriasis,"None, Dust",0.4,7,High,No,5,Combination,Never
+Paul Coleman,27,Other,"Reidchester, Samoa",Vegetarian,2.8,Moderate,"Redness, Dryness, Wrinkles",Rough,Medium,Eczema,"Dust, Pollen",1.0,6,High,Yes,4,Oily,Regular
+Nathan Crawford,68,Male,"East Vincent, Qatar",Vegan,3.6,High,"Redness, Dryness",Combination,Fair,,Pollen,2.2,7,Moderate,Yes,2,Normal,Never
+Kathleen Moreno,70,Other,"West Sean, Brunei Darussalam",Vegan,1.9,Moderate,"Wrinkles, Dryness, Redness",Combination,Dark,Psoriasis,"Dust, None",1.2,5,Moderate,No,6,Dry,Regular
+Diane Blanchard,30,Other,"Nelsonfort, Mayotte",Vegetarian,2.5,High,"Redness, Pigmentation, Acne",Smooth,Medium,Eczema,"Pollen, Dust",3.4,7,Low,No,2,Dry,Regular
+Jodi Glenn MD,47,Other,"South Ivanland, Panama",Vegetarian,3.4,High,"Acne, Wrinkles, Dryness",Combination,Olive,Eczema,,0.0,6,Moderate,No,2,Combination,Regular
+Michael Burgess,27,Other,"Steveton, Peru",Vegetarian,3.3,Low,Dryness,Smooth,Dark,Eczema,,4.8,4,High,Yes,5,Dry,Occasional
+Olivia Taylor,25,Female,"Jasonside, Paraguay",Non-Vegetarian,2.8,High,"Acne, Pigmentation, Wrinkles",Combination,Fair,,,3.7,5,High,Yes,0,Oily,Never
+Diana Summers,18,Other,"Port Rebekahfort, Slovenia",Non-Vegetarian,2.4,Moderate,"Pigmentation, Dryness",Combination,Dark,Psoriasis,,1.2,10,Low,No,3,Normal,Never
+Andrew Soto,38,Female,"Dukemouth, British Virgin Islands",Non-Vegetarian,2.5,Moderate,"Wrinkles, Acne",Smooth,Fair,,"Dust, Pollen",0.2,4,Moderate,Yes,7,Dry,Occasional
+Wesley Long,39,Male,"East Travisville, Gambia",Vegan,1.9,Low,"Acne, Wrinkles",Smooth,Dark,Eczema,Dust,3.4,9,Low,Yes,6,Combination,Occasional
+Melissa Preston,50,Male,"Lake Dustinborough, Guadeloupe",Vegetarian,3.2,High,"Wrinkles, Redness, Acne",Smooth,Medium,,"Dust, Pollen",0.7,7,High,No,6,Dry,Occasional
+Neil Howe,63,Female,"West Dana, Denmark",Non-Vegetarian,3.4,High,Pigmentation,Combination,Fair,,,0.8,8,Low,Yes,4,Dry,Occasional
+Joseph Molina,53,Female,"Hendrixtown, Gibraltar",Vegan,3.1,Low,"Dryness, Redness, Pigmentation",Combination,Medium,Eczema,Pollen,5.4,7,Moderate,Yes,5,Dry,Never
+Colin Young,44,Male,"Leahfort, Sweden",Vegan,1.1,Low,Acne,Combination,Dark,Eczema,"Pollen, Dust",1.7,7,High,No,5,Combination,Occasional
+Scott Shelton,33,Other,"Port Michaelland, Northern Mariana Islands",Non-Vegetarian,2.5,High,Redness,Combination,Medium,Eczema,,5.6,4,High,Yes,4,Combination,Regular
+Johnathan Morris,42,Female,"Charlesport, Angola",Non-Vegetarian,1.4,Moderate,"Acne, Dryness",Combination,Dark,,,2.2,8,High,No,2,Dry,Occasional
+Jennifer Lambert,38,Female,"Arnoldfort, Swaziland",Non-Vegetarian,2.4,High,"Pigmentation, Redness",Combination,Medium,Psoriasis,Pollen,1.5,4,Moderate,No,6,Combination,Regular
+Stacey Whitney,63,Other,"Lake Julie, Nepal",Vegetarian,2.1,Moderate,"Wrinkles, Pigmentation, Dryness",Rough,Medium,Eczema,"Pollen, Dust",1.0,10,Moderate,Yes,7,Normal,Regular
+Allen Terrell,40,Female,"Veronicaborough, Congo",Vegan,1.1,High,"Acne, Pigmentation, Wrinkles",Smooth,Olive,Eczema,"Pollen, Dust",1.2,9,Moderate,Yes,7,Dry,Never
+Lisa Adkins,25,Female,"Brownhaven, Puerto Rico",Vegetarian,2.1,High,Dryness,Rough,Fair,,,1.6,4,Low,No,1,Normal,Regular
+Kimberly Sandoval,61,Other,"Wrightbury, Azerbaijan",Vegan,2.8,Moderate,"Wrinkles, Acne",Smooth,Medium,Eczema,,5.6,7,High,Yes,3,Oily,Occasional
+David Anderson,33,Female,"West Kevin, Nicaragua",Vegetarian,2.3,High,"Acne, Redness, Wrinkles",Rough,Olive,Eczema,"Dust, None",3.8,6,Moderate,Yes,3,Combination,Regular
+Keith Collins,23,Male,"South Daniel, Mexico",Vegan,3.6,Moderate,Pigmentation,Smooth,Medium,Psoriasis,,4.4,10,High,Yes,5,Oily,Never
+Dustin Garcia,66,Other,"Lake Stephen, British Indian Ocean Territory (Chagos Archipelago)",Vegan,3.1,Low,"Pigmentation, Wrinkles",Rough,Olive,,"Pollen, None",0.8,7,Low,No,2,Dry,Occasional
+Stephen Davis,55,Male,"Franklinburgh, Saint Helena",Non-Vegetarian,1.7,Moderate,"Dryness, Wrinkles, Pigmentation",Rough,Fair,Psoriasis,"Pollen, None",5.6,10,Low,No,7,Dry,Never
+Rebekah Williams,58,Other,"Garyfurt, French Southern Territories",Vegetarian,2.3,High,Pigmentation,Smooth,Medium,Psoriasis,Dust,3.9,4,Low,No,5,Oily,Occasional
+Jorge Padilla,50,Other,"Stephenfurt, Egypt",Vegan,2.9,Low,Pigmentation,Rough,Dark,Eczema,,0.9,8,High,Yes,0,Dry,Regular
+Angela Ball,49,Female,"Gilbertshire, Guinea",Non-Vegetarian,2.8,Low,"Redness, Wrinkles",Rough,Dark,Psoriasis,,1.0,7,Low,Yes,6,Combination,Never
+Jennifer Anderson,29,Male,"East Jacobside, Tanzania",Vegan,1.5,High,"Dryness, Pigmentation, Redness",Smooth,Dark,Eczema,Pollen,2.4,10,High,Yes,1,Dry,Occasional
+Samantha Garrett,33,Male,"Meganfort, Saint Lucia",Non-Vegetarian,3.7,High,Pigmentation,Smooth,Dark,Psoriasis,Pollen,3.9,10,High,Yes,7,Oily,Never
+Adam Miller,29,Other,"New Michele, Bahamas",Vegan,1.5,Low,Acne,Rough,Fair,Eczema,Dust,4.6,6,High,No,6,Oily,Regular
+Shannon Dickerson,40,Male,"South Lisa, Macao",Non-Vegetarian,2.5,High,"Pigmentation, Acne, Dryness",Smooth,Fair,,Pollen,4.0,4,Moderate,Yes,6,Normal,Regular
+John Goodman,65,Female,"Hollymouth, Monaco",Vegan,1.1,High,"Pigmentation, Redness, Dryness",Combination,Olive,Eczema,"None, Dust",0.7,6,Low,No,6,Oily,Occasional
+Jeffrey Alvarado,54,Other,"Zoeville, Tuvalu",Vegan,2.8,Moderate,Pigmentation,Rough,Fair,Psoriasis,,1.5,4,Moderate,No,6,Dry,Never
+Jason Humphrey,19,Male,"Port Angelachester, Turks and Caicos Islands",Vegan,2.6,Moderate,Redness,Combination,Medium,Psoriasis,,0.5,9,High,Yes,2,Normal,Occasional
+Adam Moore,50,Male,"New Caleb, Japan",Non-Vegetarian,1.6,Low,"Redness, Wrinkles, Acne",Smooth,Fair,Psoriasis,Pollen,4.1,5,High,Yes,5,Normal,Regular
+Patricia Vang,60,Male,"Lake Tara, Eritrea",Non-Vegetarian,3.6,Low,"Wrinkles, Dryness, Acne",Rough,Medium,,,0.6,6,High,Yes,5,Normal,Occasional
+Ms. Leah Cooper,64,Male,"Lake Raymond, Indonesia",Vegetarian,3.8,Moderate,Acne,Combination,Medium,Eczema,Dust,0.1,5,Moderate,Yes,0,Combination,Regular
+Aaron Miller,39,Male,"North Kaitlyn, Zambia",Vegetarian,2.3,Moderate,Dryness,Combination,Fair,,,1.6,6,Moderate,No,3,Oily,Never
+Andrew Phillips,32,Male,"Lake Jacquelineside, New Zealand",Non-Vegetarian,3.3,High,"Redness, Wrinkles",Combination,Olive,,,1.6,7,High,No,4,Dry,Occasional
+John Porter,55,Female,"Desireebury, Congo",Non-Vegetarian,2.6,Moderate,Acne,Smooth,Fair,,Pollen,5.7,8,Moderate,Yes,3,Combination,Regular
+Sheila Houston,67,Male,"North Matthewchester, El Salvador",Vegetarian,2.3,High,"Dryness, Redness",Combination,Olive,Eczema,Dust,3.5,8,Moderate,No,2,Oily,Occasional
+Justin Johnson,28,Female,"Hayesborough, Azerbaijan",Vegetarian,3.6,High,"Wrinkles, Redness",Combination,Olive,Psoriasis,Dust,1.9,7,Moderate,No,5,Dry,Never
+Carla Webb,45,Female,"South Jenniferbury, Tuvalu",Non-Vegetarian,2.8,Moderate,Dryness,Smooth,Fair,,,3.0,9,Low,No,7,Normal,Never
+Lauren Conrad,27,Other,"Lake Melissaton, Jamaica",Vegan,4.0,Low,Dryness,Rough,Fair,,"Dust, Pollen",4.8,10,Moderate,No,5,Dry,Never
+Nicholas Peters,70,Other,"Sullivanview, Martinique",Vegetarian,2.0,Low,"Redness, Dryness",Smooth,Fair,Psoriasis,,4.3,9,Moderate,Yes,5,Oily,Never
+Jermaine Levine,38,Male,"Staceyberg, Sao Tome and Principe",Vegetarian,1.4,High,Pigmentation,Rough,Dark,Eczema,"None, Pollen",5.5,6,High,No,2,Dry,Never
+Anthony Horton,50,Female,"East Maurice, Estonia",Vegan,3.1,Moderate,"Dryness, Acne",Smooth,Olive,Eczema,"None, Pollen",1.8,5,High,Yes,4,Normal,Regular
+Scott Horton,45,Female,"Youngville, Heard Island and McDonald Islands",Vegan,3.0,High,Pigmentation,Rough,Olive,Eczema,Dust,4.5,10,Low,Yes,4,Dry,Regular
+Pedro Davis,31,Male,"Davismouth, Myanmar",Non-Vegetarian,1.8,Low,"Redness, Pigmentation",Smooth,Dark,,"None, Dust",3.2,9,High,No,4,Oily,Never
+Kristina Martin,68,Other,"East Christopherhaven, Syrian Arab Republic",Vegan,1.6,High,"Wrinkles, Pigmentation",Smooth,Fair,Psoriasis,,3.9,8,Low,Yes,4,Dry,Never
+Kristina Hobbs,28,Male,"Lake Lawrenceton, Netherlands Antilles",Non-Vegetarian,1.1,Moderate,"Pigmentation, Redness",Rough,Medium,Eczema,Pollen,3.6,6,Low,Yes,1,Combination,Regular
+Thomas Villa,36,Other,"Snyderton, Sweden",Non-Vegetarian,1.9,Low,"Redness, Acne",Smooth,Dark,,"Dust, None",2.9,9,Moderate,No,5,Combination,Regular
+Daniel Gonzalez,67,Female,"Port Jessicahaven, Dominican Republic",Vegetarian,3.4,Moderate,"Wrinkles, Acne",Combination,Dark,Psoriasis,"Dust, None",3.1,7,Moderate,No,4,Dry,Regular
+Elizabeth Stevenson,41,Male,"Lake Matthew, Bolivia",Vegetarian,1.4,Moderate,"Pigmentation, Wrinkles, Dryness",Combination,Medium,,,5.5,8,Moderate,No,6,Combination,Never
+Ryan Davis,70,Other,"Darrenburgh, Iceland",Vegan,3.9,Moderate,"Acne, Pigmentation, Dryness",Smooth,Medium,Eczema,,0.8,10,Low,Yes,5,Oily,Never
+Phyllis Harris,47,Other,"Allenhaven, Heard Island and McDonald Islands",Vegan,2.3,Low,Redness,Combination,Olive,Psoriasis,,2.6,4,Moderate,Yes,1,Combination,Regular
+Bruce Montgomery,26,Male,"Padillahaven, Timor-Leste",Vegetarian,2.5,High,"Redness, Acne",Smooth,Medium,Psoriasis,,0.5,8,Moderate,Yes,5,Dry,Regular
+William Gutierrez,60,Other,"Lesliemouth, Swaziland",Vegetarian,2.7,Moderate,Redness,Combination,Medium,Psoriasis,,3.1,5,Low,No,5,Oily,Occasional
+Samantha Andrade,30,Male,"Josephmouth, Ghana",Vegan,1.2,Low,Redness,Combination,Dark,Eczema,,5.7,5,High,Yes,0,Oily,Never
+Charles Hurley,66,Female,"Smithburgh, Iraq",Vegetarian,1.3,Low,"Acne, Redness, Dryness",Rough,Olive,Psoriasis,,1.5,4,Moderate,Yes,0,Normal,Never
+Nicole Kramer,67,Other,"Port Thomas, Northern Mariana Islands",Vegetarian,3.9,Moderate,Acne,Combination,Fair,Eczema,Dust,3.9,8,Moderate,No,4,Oily,Never
+Grant Garrett,51,Male,"Kathleenhaven, Uganda",Vegan,2.5,Moderate,"Dryness, Wrinkles",Smooth,Dark,Psoriasis,,5.0,5,High,Yes,2,Combination,Never
+Jill Burns,63,Other,"New Heather, Turkey",Vegetarian,2.9,High,"Pigmentation, Dryness, Wrinkles",Smooth,Medium,Psoriasis,,1.2,9,Moderate,No,3,Dry,Never
+Laura Snow,29,Other,"Port Kenneth, Guadeloupe",Vegan,2.2,Low,"Redness, Acne, Wrinkles",Smooth,Fair,Eczema,"None, Pollen",3.2,9,Moderate,Yes,3,Oily,Regular
+Brooke Williams,62,Female,"Dianemouth, Niue",Vegetarian,3.4,Moderate,"Acne, Dryness",Combination,Medium,Psoriasis,Dust,4.6,6,Low,No,0,Normal,Regular
+Katie Mendoza,50,Male,"Stephensmouth, Lesotho",Non-Vegetarian,3.3,Moderate,Acne,Combination,Olive,,,4.4,9,Moderate,Yes,7,Dry,Never
+James Anderson,35,Male,"West Maurice, Mongolia",Non-Vegetarian,2.2,Moderate,"Wrinkles, Acne",Rough,Olive,Eczema,,1.3,8,Moderate,Yes,4,Oily,Never
+Keith Rosario,20,Male,"Janiceton, Togo",Vegetarian,2.8,Moderate,Redness,Rough,Olive,Eczema,"None, Dust",4.3,9,Low,No,6,Oily,Never
+Amanda Ferrell DVM,68,Other,"North Alexandria, Togo",Vegetarian,1.0,Low,"Acne, Pigmentation, Wrinkles",Rough,Olive,Eczema,,4.5,6,Moderate,No,6,Combination,Never
+James Whitehead,46,Female,"East Todd, Gambia",Vegetarian,1.1,Moderate,"Redness, Acne",Smooth,Dark,,Pollen,2.5,7,Low,Yes,5,Normal,Occasional
+Derek Weiss,38,Other,"Kerrshire, South Africa",Vegan,3.1,Moderate,"Pigmentation, Acne, Wrinkles",Combination,Fair,,,0.8,10,High,No,1,Normal,Regular
+Emily Reynolds,28,Female,"West Josephburgh, Guinea-Bissau",Non-Vegetarian,2.6,Low,"Redness, Pigmentation",Combination,Fair,Eczema,,1.7,6,Moderate,No,2,Normal,Never
+Joshua Wise,50,Female,"Santiagohaven, Anguilla",Vegan,1.3,High,"Pigmentation, Acne",Rough,Fair,,,3.0,8,High,Yes,4,Dry,Occasional
+Heather Krause,48,Other,"Gabriellemouth, Chad",Vegan,3.6,High,Pigmentation,Rough,Medium,Psoriasis,Pollen,2.1,8,Low,No,6,Dry,Regular
+Michael Cohen,48,Male,"Deniseport, United Kingdom",Vegan,3.2,Moderate,"Acne, Dryness, Pigmentation",Smooth,Dark,,Pollen,1.1,5,High,No,3,Oily,Occasional
+Dalton Olson,42,Other,"Lauraview, Somalia",Non-Vegetarian,1.4,Low,"Pigmentation, Dryness",Combination,Olive,Eczema,,5.1,6,Low,No,5,Dry,Occasional
+Luke Lawrence,42,Female,"New Michelleshire, Lao People's Democratic Republic",Vegan,1.7,Low,Redness,Smooth,Medium,Eczema,,5.7,9,Moderate,No,4,Normal,Occasional
+Ian Mcdonald,25,Other,"Heatherbury, Liberia",Vegan,1.8,Low,"Pigmentation, Redness",Smooth,Dark,,,5.2,6,Low,No,1,Normal,Regular
+Rebecca Green,37,Other,"Johnberg, Christmas Island",Vegan,1.9,Moderate,"Wrinkles, Acne, Redness",Smooth,Fair,Psoriasis,"None, Pollen",3.6,7,Low,Yes,1,Combination,Never
+Brandi Randall,69,Other,"Wayneland, Nauru",Non-Vegetarian,3.4,Moderate,"Dryness, Redness, Pigmentation",Rough,Medium,,"None, Pollen",0.3,7,Moderate,No,2,Normal,Regular
+Mark Lloyd,68,Female,"Lake Brittanyport, Cote d'Ivoire",Vegan,3.9,Low,"Redness, Dryness",Smooth,Olive,,Dust,4.0,6,Low,Yes,0,Dry,Regular
+Chris Smith,34,Male,"Port Bradleytown, British Virgin Islands",Non-Vegetarian,3.0,Low,"Dryness, Wrinkles, Pigmentation",Smooth,Fair,Psoriasis,Dust,2.0,10,High,Yes,5,Oily,Regular
+Thomas Collins,52,Female,"Douglasmouth, Liechtenstein",Non-Vegetarian,3.6,Low,"Pigmentation, Wrinkles, Dryness",Rough,Fair,,,4.9,4,Low,No,4,Combination,Never
+Tara Moran,51,Female,"North Claire, Suriname",Non-Vegetarian,1.4,High,Wrinkles,Combination,Dark,Eczema,Pollen,2.5,10,Low,Yes,6,Normal,Occasional
+Tanya Tapia,18,Other,"Williamsbury, Latvia",Vegan,1.2,Low,"Redness, Pigmentation",Smooth,Dark,Eczema,Dust,3.7,4,Low,No,5,Dry,Regular
+Curtis Hernandez,64,Other,"Karahaven, Germany",Vegetarian,2.9,High,Acne,Rough,Dark,,,5.8,6,Moderate,No,4,Oily,Never
+Molly Johnson,70,Other,"Rachelville, Cuba",Vegetarian,3.9,High,"Wrinkles, Redness, Pigmentation",Rough,Medium,,"None, Dust",4.9,9,Low,No,3,Combination,Regular
+Ryan Thomas,34,Male,"Port Michelle, Guinea",Vegetarian,1.6,Moderate,Wrinkles,Rough,Fair,Psoriasis,"None, Dust",1.9,9,Moderate,No,2,Normal,Never
+Kathryn Pierce,54,Female,"East Kristin, United States of America",Vegan,2.8,High,"Acne, Redness, Wrinkles",Rough,Fair,Psoriasis,Pollen,1.5,4,Moderate,Yes,7,Dry,Occasional
+Barbara Porter,18,Male,"North David, Wallis and Futuna",Non-Vegetarian,2.6,Low,Redness,Smooth,Olive,Psoriasis,,1.3,7,Low,Yes,6,Oily,Regular
+Guy Stewart,47,Other,"Padillafurt, Marshall Islands",Vegan,3.4,Moderate,Redness,Combination,Fair,,"Dust, Pollen",3.9,10,Low,Yes,1,Oily,Never
+Melanie Davis,18,Female,"Lake Lukeville, Croatia",Non-Vegetarian,3.2,Moderate,"Wrinkles, Redness, Acne",Combination,Medium,Psoriasis,Pollen,5.8,8,Moderate,No,0,Normal,Never
+Matthew Kennedy,31,Female,"South Karenborough, Ghana",Vegan,1.9,Low,Redness,Combination,Dark,Psoriasis,"None, Dust",1.0,7,High,Yes,0,Dry,Occasional
+Russell Kent,59,Male,"West Victoria, Bahamas",Vegan,3.4,High,"Dryness, Pigmentation",Smooth,Medium,Eczema,,3.2,10,Low,No,6,Dry,Occasional
+Nicole Gonzalez,66,Other,"South Danielstad, Saudi Arabia",Vegetarian,1.4,Moderate,Redness,Smooth,Fair,,,5.8,4,Moderate,No,7,Dry,Never
+Amy Ibarra,38,Female,"Amyside, Czech Republic",Non-Vegetarian,3.7,High,"Pigmentation, Acne, Dryness",Rough,Medium,,,1.3,9,High,No,5,Oily,Occasional
+Donna Hansen,61,Other,"Kingborough, India",Vegetarian,1.9,Moderate,Pigmentation,Smooth,Fair,Psoriasis,Dust,3.2,4,Moderate,No,6,Normal,Never
+Maureen Guerrero,49,Female,"South Rachel, Israel",Vegetarian,3.7,Moderate,"Dryness, Pigmentation",Combination,Dark,,Dust,2.8,8,Low,No,5,Normal,Never
+Jordan Adams,59,Male,"Edwardshire, Mongolia",Vegetarian,3.3,Low,"Acne, Pigmentation, Dryness",Smooth,Dark,Eczema,,2.6,6,Low,Yes,0,Combination,Regular
+Bradley Moreno,54,Female,"Garybury, Romania",Vegan,3.3,Low,"Pigmentation, Acne",Rough,Olive,Psoriasis,"None, Dust",5.3,9,High,Yes,3,Combination,Occasional
+Jessica Palmer,60,Male,"Pearsonview, Faroe Islands",Vegan,1.6,Moderate,Acne,Rough,Dark,Eczema,,3.0,4,Moderate,No,5,Combination,Regular
+Wanda Young,53,Female,"West Wesley, Palestinian Territory",Vegan,2.4,Low,"Pigmentation, Wrinkles, Redness",Combination,Fair,Eczema,"Pollen, Dust",3.2,10,Moderate,Yes,7,Normal,Occasional
+Michael Krueger,69,Female,"North Michaelfort, Gibraltar",Vegetarian,3.1,Moderate,"Pigmentation, Wrinkles, Acne",Smooth,Olive,Eczema,,2.7,6,Moderate,No,3,Combination,Regular
+Mr. David Berry,19,Other,"Brighthaven, Germany",Vegetarian,1.9,High,"Wrinkles, Dryness",Rough,Olive,Psoriasis,,5.5,6,High,Yes,6,Combination,Never
+Christopher Craig,61,Female,"East Samanthaberg, Myanmar",Non-Vegetarian,2.1,Low,"Wrinkles, Dryness",Smooth,Dark,Eczema,Dust,5.6,5,Moderate,No,2,Oily,Never
+Nancy Fleming,64,Female,"New Jenniferstad, Ukraine",Non-Vegetarian,1.7,Low,"Wrinkles, Acne, Redness",Combination,Olive,,,2.5,6,Low,No,2,Combination,Occasional
+Brian Chambers,59,Female,"South Madelineview, Morocco",Vegan,1.6,Low,"Dryness, Redness",Smooth,Fair,Psoriasis,,1.0,6,High,No,3,Oily,Regular
+Keith Johnson,51,Other,"Monicaborough, Serbia",Vegetarian,1.6,Moderate,Wrinkles,Smooth,Dark,Eczema,,2.8,6,High,Yes,2,Normal,Regular
+Bruce Benjamin,18,Other,"West Benjamin, South Africa",Vegan,2.8,Low,"Redness, Pigmentation",Smooth,Dark,Eczema,,3.1,6,High,No,1,Normal,Occasional
+Randall Christian,41,Female,"South Jasminefurt, Reunion",Vegan,3.3,Low,Acne,Rough,Olive,Psoriasis,"None, Pollen",3.6,7,Low,Yes,4,Normal,Regular
+Natalie Rush DVM,35,Female,"East Karen, Panama",Vegetarian,3.6,Moderate,Pigmentation,Smooth,Fair,,,0.1,7,Low,Yes,0,Normal,Never
+Kyle Schroeder,65,Other,"West Joshuabury, Holy See (Vatican City State)",Non-Vegetarian,3.0,Low,"Dryness, Pigmentation, Wrinkles",Combination,Dark,Eczema,Dust,3.2,5,Moderate,Yes,6,Combination,Never
+Russell Middleton,19,Other,"North Donnaton, Ethiopia",Vegan,1.9,Low,"Wrinkles, Acne",Combination,Fair,,Dust,4.3,10,Moderate,Yes,7,Normal,Regular
+Drew Bradford,48,Other,"Davidfort, Pakistan",Vegetarian,1.1,High,"Redness, Dryness",Combination,Dark,,"Dust, Pollen",5.7,10,High,No,6,Combination,Regular
+Mike Travis,34,Female,"Stevenville, Niue",Non-Vegetarian,2.4,High,Acne,Smooth,Medium,,,2.1,5,Low,Yes,0,Combination,Regular
+James Kelley,45,Female,"Port Hannah, Netherlands",Non-Vegetarian,2.8,Moderate,Dryness,Combination,Medium,Eczema,"Pollen, Dust",2.3,4,Moderate,Yes,3,Oily,Occasional
+Breanna Wells,34,Male,"North Sandra, Palestinian Territory",Non-Vegetarian,3.4,Low,"Wrinkles, Pigmentation",Smooth,Medium,,,0.6,7,Moderate,No,6,Normal,Occasional
+Matthew Pineda,66,Male,"Port Stacy, Greenland",Vegan,1.0,High,"Pigmentation, Acne, Redness",Smooth,Medium,,,1.6,10,High,No,3,Normal,Never
+Gregory Coleman,49,Female,"Hamiltonhaven, Jordan",Vegan,1.6,Moderate,Pigmentation,Combination,Olive,,,2.8,7,High,No,1,Dry,Regular
+Danny Powers,62,Female,"Walkerville, Bermuda",Vegan,1.2,High,"Acne, Redness",Smooth,Dark,Psoriasis,,2.8,8,Moderate,Yes,6,Oily,Occasional
+Anita Herrera,41,Other,"Lake Ralph, Malta",Vegetarian,1.7,Moderate,"Pigmentation, Dryness, Redness",Combination,Olive,Psoriasis,,0.6,9,Low,Yes,2,Dry,Regular
+Anthony Steele,20,Other,"Wilkinsonfort, Zambia",Non-Vegetarian,3.1,Moderate,"Redness, Dryness, Wrinkles",Combination,Olive,Psoriasis,,4.0,10,Low,No,4,Combination,Regular
+Danielle Williams,53,Other,"South Robin, Lao People's Democratic Republic",Vegetarian,3.1,Moderate,Wrinkles,Rough,Olive,,,0.4,7,Moderate,Yes,5,Oily,Occasional
+Susan Blevins,31,Female,"West Brian, Senegal",Vegan,1.4,High,"Pigmentation, Dryness",Combination,Medium,Psoriasis,,3.0,4,High,Yes,2,Oily,Regular
+Katherine Thomas,37,Male,"Alvarezview, British Indian Ocean Territory (Chagos Archipelago)",Vegan,3.0,High,"Wrinkles, Pigmentation, Dryness",Combination,Olive,Eczema,,2.2,4,Moderate,Yes,0,Combination,Regular
+Jake Johnson,44,Female,"North Tomland, Iraq",Vegetarian,3.5,Moderate,"Acne, Dryness, Wrinkles",Smooth,Olive,Psoriasis,,5.9,8,High,No,0,Combination,Never
+Shawn Williams,67,Female,"New Michaeltown, Solomon Islands",Vegetarian,1.0,Moderate,"Dryness, Pigmentation, Redness",Rough,Medium,,,5.8,5,Low,No,4,Combination,Regular
+Mark Blair,56,Female,"Dakotaton, Vietnam",Vegetarian,3.0,Moderate,Acne,Combination,Dark,,"Dust, Pollen",1.3,10,Low,No,5,Oily,Never
+Steven Simon,19,Male,"North Todd, Congo",Vegetarian,1.3,High,"Pigmentation, Redness",Smooth,Medium,Psoriasis,"Dust, Pollen",1.2,5,High,No,1,Normal,Occasional
+Victoria Wolfe,44,Female,"Williamport, Marshall Islands",Vegetarian,2.9,Low,"Pigmentation, Redness",Smooth,Dark,Eczema,"None, Pollen",3.3,5,High,No,7,Oily,Regular
+Anthony Crawford,20,Female,"East Devin, Wallis and Futuna",Vegan,2.0,High,"Pigmentation, Redness",Smooth,Dark,Eczema,Dust,3.8,10,Moderate,No,0,Dry,Occasional
+Richard Andrews,64,Other,"Leeview, Cape Verde",Vegetarian,3.0,Low,"Redness, Pigmentation",Rough,Dark,,,1.6,7,Moderate,Yes,5,Normal,Never
+Kristin Allison,65,Male,"Caitlinview, Romania",Non-Vegetarian,3.9,Moderate,"Wrinkles, Acne, Redness",Rough,Olive,,,3.8,10,Moderate,No,1,Oily,Occasional
+Roger Gentry,18,Other,"Rebeccaland, Philippines",Vegetarian,2.0,Low,Pigmentation,Rough,Medium,Psoriasis,,5.0,7,Moderate,No,3,Oily,Regular
+Devon Lee,53,Male,"Port Ericashire, Thailand",Vegan,3.7,Moderate,Wrinkles,Rough,Fair,,,3.3,6,Low,Yes,3,Normal,Regular
+Jose Warren,63,Other,"Port Howard, Tanzania",Vegan,1.2,Moderate,"Redness, Wrinkles",Smooth,Medium,Psoriasis,"Pollen, Dust",5.2,7,High,No,4,Combination,Never
+Debra Conway,57,Female,"Jeffreystad, Panama",Non-Vegetarian,2.2,Moderate,"Dryness, Redness",Combination,Dark,Psoriasis,"None, Pollen",5.4,9,Moderate,Yes,7,Oily,Never
+Sarah Costa,54,Female,"Tonyton, Azerbaijan",Vegetarian,1.9,Moderate,"Pigmentation, Acne, Dryness",Combination,Fair,Psoriasis,,5.4,4,Moderate,Yes,5,Combination,Never
+Jonathan Williams,31,Other,"Tylerport, Kenya",Non-Vegetarian,1.4,High,"Wrinkles, Redness",Rough,Medium,,,2.4,8,Moderate,No,2,Normal,Occasional
+Julia Kennedy,64,Other,"Danielborough, Netherlands Antilles",Non-Vegetarian,3.0,Low,"Pigmentation, Redness",Combination,Dark,Eczema,,2.6,9,High,Yes,1,Dry,Never
+Laura Byrd,51,Other,"Audreybury, Korea",Non-Vegetarian,2.2,Moderate,"Wrinkles, Redness",Smooth,Olive,Psoriasis,,5.8,10,Moderate,Yes,6,Dry,Never
+Steven Gray,36,Other,"East Betty, Iraq",Vegetarian,1.5,High,"Acne, Redness",Smooth,Dark,Psoriasis,Pollen,1.9,5,High,Yes,5,Combination,Occasional
+Bradley Wheeler,34,Female,"Port Destiny, United States Minor Outlying Islands",Non-Vegetarian,2.9,Moderate,"Redness, Pigmentation",Combination,Dark,Psoriasis,"Pollen, None",4.6,8,Moderate,Yes,3,Dry,Regular
+Patrick Hunter,20,Female,"Michaelburgh, Antarctica (the territory South of 60 deg S)",Vegetarian,2.3,High,"Acne, Pigmentation, Wrinkles",Rough,Dark,,Pollen,4.2,8,Moderate,Yes,4,Dry,Regular
+Kelly Buckley,59,Male,"North Meghan, Palestinian Territory",Vegan,3.3,Moderate,"Dryness, Pigmentation, Wrinkles",Combination,Olive,Eczema,,0.1,5,Low,No,1,Normal,Regular
+Jessica Barker,30,Male,"South Beverly, Ukraine",Non-Vegetarian,2.0,Low,"Acne, Pigmentation",Smooth,Fair,,"None, Dust",1.1,6,High,Yes,6,Normal,Never
+Matthew Reynolds,45,Male,"Rickyton, Trinidad and Tobago",Vegan,3.1,Low,Dryness,Smooth,Dark,Psoriasis,Dust,4.8,7,High,No,3,Oily,Regular
+Kenneth Smith,19,Male,"Wattsbury, Romania",Non-Vegetarian,1.1,Low,Acne,Rough,Fair,,Dust,2.1,9,Low,No,4,Normal,Occasional
+Matthew Johnson,46,Female,"Brownview, Sudan",Non-Vegetarian,3.6,High,Redness,Combination,Olive,Psoriasis,,5.3,7,High,Yes,5,Normal,Never
+Bruce Woodward,52,Female,"Andersonshire, Sao Tome and Principe",Non-Vegetarian,1.7,Low,"Dryness, Acne, Redness",Smooth,Dark,Eczema,"Pollen, None",5.2,6,Moderate,Yes,4,Dry,Occasional
+Sarah Miles,48,Other,"Lake Melissa, Finland",Non-Vegetarian,2.0,High,Wrinkles,Combination,Medium,Psoriasis,,5.3,5,Low,No,5,Normal,Regular
+Amanda Carroll,53,Other,"Lake Heatherberg, Armenia",Vegan,2.4,Moderate,Redness,Combination,Medium,,"Dust, Pollen",0.3,9,Low,No,6,Oily,Regular
+Derek Taylor,55,Male,"Lake Sheila, Grenada",Vegetarian,1.6,Moderate,"Wrinkles, Acne, Redness",Rough,Olive,Eczema,,3.2,7,Moderate,No,2,Dry,Never
+Heidi Robinson,62,Male,"New Elizabethbury, Central African Republic",Non-Vegetarian,3.0,Moderate,Acne,Smooth,Dark,,"Pollen, Dust",0.3,8,Low,Yes,1,Normal,Never
+James Rodriguez,40,Female,"West Jesse, Hong Kong",Vegan,3.8,High,Wrinkles,Combination,Fair,Psoriasis,"None, Pollen",2.5,5,Low,No,2,Dry,Occasional
+Kyle Young,55,Other,"Pierceton, Gambia",Vegetarian,3.9,Low,Pigmentation,Rough,Dark,Eczema,,5.7,5,Moderate,Yes,7,Oily,Regular
+Paula Orozco,29,Male,"East Kimberly, Azerbaijan",Non-Vegetarian,1.3,High,Pigmentation,Combination,Dark,Eczema,Pollen,5.0,7,Low,Yes,7,Dry,Regular
+Alexander Donaldson,40,Female,"Alisontown, Burundi",Vegan,1.4,High,"Pigmentation, Acne",Smooth,Fair,,,4.2,7,Low,No,7,Normal,Occasional
+Christopher Wright,40,Male,"Hallstad, Bermuda",Vegan,1.6,Low,Acne,Rough,Medium,,Dust,0.9,9,Low,No,5,Dry,Never
+Dwayne Smith DVM,41,Female,"East Peter, Andorra",Non-Vegetarian,1.8,High,"Wrinkles, Pigmentation, Redness",Rough,Dark,Psoriasis,"None, Dust",0.6,8,Moderate,No,1,Normal,Regular
+Brandon Callahan,46,Other,"Hillmouth, Israel",Non-Vegetarian,1.4,High,"Wrinkles, Dryness",Combination,Dark,Eczema,"Pollen, Dust",0.4,6,Low,Yes,4,Dry,Occasional
+Brandon Medina,33,Male,"Lake Lindafort, Puerto Rico",Non-Vegetarian,3.8,High,"Acne, Wrinkles",Combination,Fair,,Pollen,5.0,5,High,No,5,Oily,Never
+Bradley Gordon,24,Male,"Rosefurt, Sierra Leone",Vegetarian,2.8,High,"Pigmentation, Dryness, Redness",Combination,Dark,Psoriasis,"Dust, Pollen",3.4,10,Moderate,Yes,2,Normal,Regular
+Tina Riley,24,Other,"Owensburgh, Dominican Republic",Vegan,1.3,Moderate,Acne,Smooth,Fair,Psoriasis,,1.3,9,High,Yes,1,Normal,Occasional
+Sherry Jackson,56,Other,"Mathewbury, Paraguay",Vegan,2.9,Moderate,"Redness, Wrinkles",Smooth,Medium,Psoriasis,Pollen,5.3,10,Moderate,No,4,Oily,Occasional
+Edward Pennington,39,Male,"Charlesmouth, Hong Kong",Non-Vegetarian,3.7,Low,Acne,Rough,Dark,Eczema,,0.5,10,Low,Yes,2,Combination,Regular
+Robert Reid,62,Male,"Michaelfort, Dominica",Vegetarian,1.7,High,"Redness, Dryness",Rough,Olive,,,0.2,8,Moderate,No,4,Oily,Regular
+Ashley Beasley,37,Other,"Williamstown, Norfolk Island",Vegetarian,2.1,High,"Acne, Dryness, Redness",Smooth,Medium,Psoriasis,"Dust, None",4.8,8,Low,No,7,Oily,Occasional
+Crystal May,25,Male,"Lake Brenda, Ethiopia",Non-Vegetarian,2.6,Moderate,"Acne, Redness",Combination,Dark,,"None, Pollen",2.4,10,Low,No,2,Combination,Occasional
+Mary Buck,26,Male,"East Markmouth, Slovenia",Vegan,3.2,High,"Dryness, Pigmentation, Wrinkles",Combination,Olive,,"Dust, None",3.1,7,High,No,3,Normal,Occasional
+Noah Conner,61,Female,"Port Kimberlyfort, Cuba",Vegetarian,1.8,High,"Acne, Redness",Rough,Dark,Psoriasis,Dust,4.7,10,Moderate,No,1,Dry,Never
+Tanya Anderson,43,Female,"North Travis, Belarus",Non-Vegetarian,1.4,Low,"Wrinkles, Pigmentation, Redness",Combination,Olive,Psoriasis,"Pollen, None",5.7,8,High,No,4,Oily,Occasional
+Mrs. Lorraine Lee MD,54,Male,"Janetborough, Bermuda",Non-Vegetarian,3.9,High,"Dryness, Redness, Wrinkles",Combination,Medium,Eczema,,1.7,9,Low,Yes,3,Oily,Occasional
+Joseph Payne,29,Female,"Lake Kimberly, Martinique",Vegetarian,1.5,Low,Wrinkles,Combination,Fair,Psoriasis,"None, Dust",3.9,8,High,No,3,Oily,Occasional
+Michelle Anderson,33,Female,"West Dominique, Gambia",Non-Vegetarian,3.6,High,Pigmentation,Smooth,Fair,Psoriasis,,4.7,7,Moderate,Yes,2,Combination,Occasional
+Nathan George,47,Other,"Martinborough, Tunisia",Non-Vegetarian,1.5,High,"Pigmentation, Dryness",Smooth,Olive,Eczema,"None, Dust",3.7,4,Moderate,Yes,4,Combination,Never
+Jonathon Long,60,Male,"North Christopherfurt, Chile",Vegan,1.5,Moderate,"Pigmentation, Redness",Smooth,Fair,,,5.9,10,High,Yes,6,Oily,Regular
+Mrs. Holly Bell,28,Male,"Port Monica, Maldives",Vegetarian,2.2,Moderate,Acne,Smooth,Dark,Eczema,"Dust, Pollen",0.4,8,Low,Yes,6,Dry,Never
+Jennifer Gonzalez,22,Other,"Jeremymouth, Trinidad and Tobago",Vegetarian,3.5,Moderate,"Dryness, Wrinkles",Combination,Medium,Psoriasis,Pollen,5.1,6,Moderate,No,6,Dry,Occasional
+Hannah Newton,38,Female,"South Michaelburgh, Wallis and Futuna",Vegetarian,1.5,High,Redness,Combination,Fair,Eczema,"None, Pollen",2.1,5,High,Yes,0,Normal,Occasional
+Connor Morales,46,Female,"Douglaschester, Svalbard & Jan Mayen Islands",Vegetarian,3.0,High,"Pigmentation, Redness, Acne",Combination,Medium,Psoriasis,,4.4,4,High,No,4,Combination,Never
+Brittany Ruiz,57,Male,"Port Lisa, United Arab Emirates",Non-Vegetarian,1.3,Moderate,"Wrinkles, Redness, Dryness",Smooth,Fair,Eczema,"Pollen, Dust",5.8,4,High,No,4,Normal,Regular
+Hayden Anderson,38,Female,"South Sara, Guatemala",Vegetarian,2.7,High,"Acne, Dryness",Rough,Olive,,,4.4,5,High,Yes,7,Combination,Occasional
+Philip Mills,27,Male,"Tiffanyfurt, Portugal",Non-Vegetarian,2.4,High,"Pigmentation, Acne, Dryness",Smooth,Medium,,"Pollen, Dust",4.7,6,Moderate,No,2,Combination,Regular
+Mark Mann,39,Other,"East Jameston, Seychelles",Vegetarian,1.1,High,"Wrinkles, Redness, Pigmentation",Smooth,Medium,,,5.9,10,High,Yes,2,Combination,Regular
+Hector Walters,25,Male,"Kimberlyview, Chad",Non-Vegetarian,2.5,High,"Dryness, Acne, Redness",Rough,Fair,Psoriasis,"Dust, Pollen",3.5,6,High,No,0,Normal,Occasional
+Melissa House,59,Female,"East Dominiquehaven, Peru",Vegan,2.5,Low,"Dryness, Pigmentation",Combination,Dark,Eczema,,0.2,4,High,No,1,Dry,Occasional
+David Bishop,21,Female,"Lake Williamborough, Uruguay",Vegan,3.0,High,"Acne, Redness, Dryness",Combination,Olive,Eczema,"Pollen, None",2.5,4,Low,No,2,Oily,Regular
+Matthew Brown,29,Female,"Sullivanton, Finland",Vegetarian,1.6,Low,"Redness, Wrinkles, Pigmentation",Combination,Medium,Eczema,"Pollen, Dust",1.5,7,Low,No,6,Normal,Never
+Krystal Moore,29,Female,"Brewerville, Cote d'Ivoire",Vegetarian,3.1,High,Wrinkles,Rough,Olive,Eczema,,0.2,9,Low,No,7,Oily,Never
+Tracey Clark,63,Male,"South Olivia, Croatia",Non-Vegetarian,2.4,Moderate,"Acne, Wrinkles, Pigmentation",Smooth,Dark,Eczema,"None, Pollen",5.9,8,Moderate,No,3,Oily,Occasional
+Robert Watkins,44,Male,"Lake Jacquelinehaven, Nicaragua",Vegetarian,1.6,High,"Redness, Wrinkles",Smooth,Dark,,,2.9,9,Moderate,No,2,Oily,Occasional
+Charles Mccullough,46,Male,"Tylerstad, Marshall Islands",Non-Vegetarian,2.2,High,"Redness, Acne",Rough,Olive,,,2.5,8,Moderate,Yes,2,Dry,Never
+Dana Cobb,35,Male,"Conradburgh, Mozambique",Vegetarian,1.8,High,Dryness,Rough,Olive,Eczema,,1.2,4,High,Yes,1,Oily,Regular
+Mary Garcia,44,Other,"New Jennifer, Cote d'Ivoire",Vegetarian,2.3,High,"Dryness, Wrinkles, Acne",Combination,Olive,,"Pollen, Dust",0.8,7,Low,No,6,Normal,Regular
+Melanie Sherman,67,Female,"Lake Anthony, Heard Island and McDonald Islands",Non-Vegetarian,1.7,Low,Pigmentation,Rough,Fair,,"Dust, None",4.4,8,Low,No,3,Oily,Occasional
+Alan Davis,32,Female,"Matthewshire, Uruguay",Non-Vegetarian,3.8,Low,Redness,Combination,Medium,Psoriasis,"Dust, None",3.4,8,High,No,7,Combination,Occasional
+Diane Williams,19,Other,"Hartland, Jamaica",Vegan,3.7,Low,"Wrinkles, Acne, Dryness",Rough,Olive,Psoriasis,,3.7,10,Low,Yes,5,Oily,Regular
+Melissa Simmons,30,Other,"North Debbieview, Malaysia",Vegetarian,3.9,High,"Dryness, Wrinkles",Combination,Dark,Psoriasis,,5.5,6,Low,Yes,6,Oily,Occasional
+Brandon Harris,63,Other,"Williamsmouth, Antigua and Barbuda",Non-Vegetarian,3.8,Low,Redness,Combination,Medium,Psoriasis,,5.2,10,High,Yes,1,Dry,Regular
+Frank Steele,20,Male,"West Williamtown, Maldives",Vegetarian,3.4,Moderate,"Acne, Redness, Wrinkles",Rough,Dark,Eczema,Pollen,5.4,10,Moderate,No,1,Dry,Never
+Ashley George,68,Female,"West Jennifer, India",Vegetarian,3.0,Low,Wrinkles,Smooth,Medium,Eczema,"Pollen, Dust",5.4,4,Low,No,0,Normal,Occasional
+Heather Smith,37,Male,"New Anthonyton, Italy",Non-Vegetarian,1.5,Low,"Pigmentation, Dryness",Combination,Olive,,Dust,1.9,5,Low,No,5,Combination,Regular
+Luis Shaw,54,Female,"New Kimberly, Libyan Arab Jamahiriya",Vegetarian,3.7,Moderate,Pigmentation,Smooth,Fair,Eczema,,5.1,7,High,No,2,Dry,Occasional
+Holly Alvarez,21,Female,"Kelleyland, Bulgaria",Vegetarian,1.0,Moderate,Dryness,Smooth,Olive,Eczema,Pollen,3.9,4,High,No,0,Normal,Regular
+Tamara Gregory,26,Male,"South Jennifer, Netherlands",Non-Vegetarian,2.0,Low,"Pigmentation, Acne",Rough,Olive,,"None, Pollen",5.7,5,Low,No,3,Oily,Never
+Richard Steele,34,Other,"North James, Canada",Vegetarian,3.4,Low,"Dryness, Wrinkles, Redness",Combination,Dark,,,3.1,8,High,Yes,5,Oily,Never
+Roy Wong,53,Male,"South Christina, Mali",Vegetarian,2.7,High,"Redness, Pigmentation",Combination,Olive,Eczema,,3.9,7,Low,No,5,Oily,Never
+Candace Hammond,65,Male,"West Jennifer, Reunion",Non-Vegetarian,3.1,High,Acne,Smooth,Olive,,"Dust, Pollen",4.2,7,Low,No,3,Oily,Regular
+Gina Crawford,53,Other,"Wilsonland, Uruguay",Non-Vegetarian,1.4,Low,"Acne, Dryness, Pigmentation",Smooth,Olive,,,2.6,4,Low,Yes,3,Combination,Occasional
+Jeffrey Snyder,59,Male,"Briantown, Western Sahara",Vegan,1.1,Moderate,Wrinkles,Rough,Dark,Psoriasis,,3.1,10,Moderate,Yes,4,Combination,Regular
+Monica Harris,65,Male,"Melissaberg, Mali",Vegan,3.0,High,"Dryness, Redness, Wrinkles",Combination,Medium,,"Dust, None",2.7,9,High,No,5,Dry,Occasional
+Lisa Contreras,61,Male,"Zacharystad, Croatia",Vegan,1.1,Moderate,"Pigmentation, Acne",Rough,Olive,,,5.1,8,Low,Yes,5,Dry,Regular
+James Bush,28,Female,"New Keith, Ethiopia",Non-Vegetarian,2.8,Moderate,"Redness, Dryness",Rough,Olive,,"Dust, None",5.5,4,Moderate,No,0,Normal,Regular
+Amanda Jenkins,53,Female,"East Karen, Suriname",Non-Vegetarian,3.1,Moderate,"Pigmentation, Dryness, Wrinkles",Rough,Olive,Psoriasis,"None, Dust",0.8,10,High,Yes,1,Normal,Occasional
+Ronald Hopkins,67,Male,"Lake Meganborough, Nepal",Vegetarian,1.2,High,"Pigmentation, Redness, Wrinkles",Smooth,Dark,,"Pollen, Dust",1.8,10,Moderate,No,7,Normal,Never
+Jessica Sanders,39,Other,"Saundershaven, Comoros",Non-Vegetarian,2.8,High,"Redness, Wrinkles",Smooth,Fair,Psoriasis,"Dust, None",4.3,9,Moderate,No,0,Oily,Occasional
+Roy Gould,43,Other,"Molinahaven, Iceland",Vegetarian,3.8,High,"Pigmentation, Wrinkles",Smooth,Medium,,,3.7,5,High,Yes,3,Normal,Occasional
+Steven Flores,62,Female,"New Louisberg, Maldives",Vegan,3.0,High,"Acne, Wrinkles",Smooth,Olive,Psoriasis,,5.0,10,High,No,2,Oily,Never
+Jennifer Sharp,39,Male,"Stevenchester, American Samoa",Non-Vegetarian,4.0,High,"Dryness, Redness",Rough,Fair,Eczema,"Pollen, Dust",0.5,5,Moderate,No,1,Normal,Regular
+Kristen Simpson,52,Other,"Danieltown, Marshall Islands",Vegetarian,2.4,High,"Pigmentation, Wrinkles",Combination,Medium,Eczema,Dust,5.8,4,Moderate,Yes,1,Combination,Occasional
+James Hunter,56,Other,"Timothymouth, Nicaragua",Vegetarian,2.3,Moderate,"Dryness, Pigmentation",Smooth,Medium,,,2.6,4,High,Yes,4,Normal,Never
+Anna White,52,Other,"Perezborough, Montserrat",Vegetarian,1.9,Moderate,"Acne, Pigmentation, Wrinkles",Combination,Medium,Psoriasis,,4.3,8,Moderate,No,2,Dry,Regular
+Steven Schneider,35,Male,"Jenniferburgh, Norway",Vegan,2.9,Moderate,"Pigmentation, Wrinkles",Rough,Fair,,"Pollen, None",0.8,5,Moderate,No,3,Oily,Occasional
+Steven Olson,37,Other,"South Lindsayshire, Ghana",Vegan,3.7,High,Acne,Combination,Dark,Psoriasis,,3.7,9,Moderate,No,4,Oily,Never
+Amy Morales,47,Other,"Valdezshire, United States of America",Vegetarian,1.1,Low,"Pigmentation, Redness, Dryness",Smooth,Dark,Eczema,,4.8,9,Low,No,6,Oily,Occasional
+Travis Conway,39,Male,"East Shannonborough, Suriname",Vegan,3.8,Low,"Dryness, Redness, Acne",Smooth,Olive,Eczema,"Pollen, None",3.1,8,High,No,4,Dry,Never
+Robert James,44,Female,"Lake Annettefort, Papua New Guinea",Non-Vegetarian,3.8,High,Acne,Rough,Olive,,"Dust, Pollen",0.9,9,Moderate,Yes,7,Combination,Occasional
+Courtney Salinas,32,Female,"Newmanview, Malta",Non-Vegetarian,3.9,Low,"Acne, Wrinkles, Dryness",Rough,Fair,,Dust,3.7,9,High,Yes,4,Normal,Never
+Dana Cisneros,36,Other,"Trevorport, Kuwait",Vegan,3.4,High,Acne,Combination,Medium,,,5.2,7,Moderate,Yes,1,Combination,Occasional
+Robin Cole,29,Male,"Garcialand, Qatar",Vegan,1.9,Low,"Pigmentation, Acne",Rough,Fair,,"Pollen, Dust",1.8,10,Moderate,Yes,1,Oily,Never
+Michael Holmes,61,Other,"Paulstad, Guam",Vegan,1.4,High,"Pigmentation, Redness",Smooth,Medium,,,4.7,5,Low,Yes,1,Dry,Regular
+Sharon Miller,35,Male,"Port Teresa, Somalia",Vegetarian,3.0,Moderate,Redness,Rough,Medium,Psoriasis,Pollen,3.4,9,High,Yes,2,Oily,Occasional
+Felicia Wagner,57,Male,"Burkehaven, Swaziland",Vegetarian,1.4,Moderate,Pigmentation,Smooth,Olive,Psoriasis,,0.6,5,Moderate,No,3,Dry,Occasional
+Lucas Greene,24,Other,"Jesseside, Djibouti",Vegetarian,2.5,Low,"Acne, Wrinkles, Pigmentation",Combination,Dark,,Dust,2.5,9,Moderate,No,0,Combination,Never
+Scott Thompson,53,Male,"North Lacey, India",Vegetarian,2.5,Moderate,Wrinkles,Rough,Medium,Eczema,"None, Dust",4.3,4,Low,No,4,Normal,Occasional
+Samantha Wells,58,Female,"East Jessica, Armenia",Vegetarian,3.9,Moderate,Dryness,Smooth,Fair,Eczema,,4.7,9,High,No,2,Normal,Occasional
+Tommy Kelly,69,Female,"East Stephaniemouth, Paraguay",Vegetarian,3.4,Low,Pigmentation,Smooth,Medium,Psoriasis,,0.4,9,Low,Yes,5,Normal,Never
+Frank Jackson,32,Male,"New Melindamouth, Jordan",Vegan,3.4,Low,Acne,Smooth,Olive,,"Pollen, Dust",3.0,9,Low,Yes,7,Dry,Never
+Felicia Mills,48,Female,"West Brendamouth, Micronesia",Vegan,2.7,Moderate,"Wrinkles, Redness",Smooth,Olive,Psoriasis,Dust,2.3,8,Moderate,No,7,Combination,Regular
+Steven King,34,Other,"Port Gregoryfurt, Puerto Rico",Non-Vegetarian,3.4,Low,"Wrinkles, Pigmentation",Smooth,Medium,Eczema,Dust,4.1,9,High,Yes,4,Dry,Never
+William Hart,66,Other,"Debrafurt, Andorra",Vegetarian,1.2,Low,"Pigmentation, Acne, Dryness",Smooth,Dark,,Pollen,4.2,5,High,No,4,Combination,Occasional
+Deborah Wallace,36,Female,"South Tonystad, Gambia",Non-Vegetarian,1.8,High,"Wrinkles, Redness",Rough,Fair,Eczema,"None, Dust",2.6,4,Low,No,6,Combination,Regular
+Aaron Guzman,33,Other,"Walshton, Liechtenstein",Non-Vegetarian,1.8,Moderate,"Wrinkles, Acne",Combination,Dark,Psoriasis,Pollen,4.7,7,High,Yes,5,Dry,Never
+Andrew Peterson,38,Male,"North Jennifer, Guatemala",Vegan,3.4,Moderate,"Wrinkles, Dryness, Acne",Smooth,Olive,,,1.3,10,High,Yes,0,Oily,Occasional
+Stephanie Chen,59,Other,"Grantfurt, Saint Barthelemy",Non-Vegetarian,1.9,Low,"Wrinkles, Redness, Dryness",Smooth,Medium,Psoriasis,"Pollen, Dust",0.9,6,Moderate,No,2,Dry,Regular
+Cesar Jones,60,Female,"Andrefurt, Colombia",Vegan,2.0,High,"Redness, Acne",Rough,Fair,,,3.7,9,High,Yes,1,Normal,Regular
+Amy Hartman,67,Other,"Tuckerborough, Chile",Non-Vegetarian,3.8,High,Dryness,Rough,Olive,Psoriasis,Dust,5.9,7,Low,Yes,5,Combination,Occasional
+Ronald Middleton,24,Male,"Rebeccatown, New Caledonia",Non-Vegetarian,2.1,Moderate,Wrinkles,Combination,Medium,,,5.0,10,Moderate,No,2,Normal,Never
+Brandon Barker,42,Male,"Macdonaldland, Vietnam",Vegetarian,3.0,Moderate,"Wrinkles, Pigmentation",Combination,Medium,Eczema,"None, Pollen",3.5,8,High,Yes,4,Combination,Regular
+Eric Ramirez,37,Female,"North Jorge, Swaziland",Vegetarian,2.6,Moderate,"Pigmentation, Wrinkles, Dryness",Smooth,Olive,Eczema,,4.9,5,Moderate,No,4,Combination,Occasional
+Tracy Willis,52,Female,"Sydneymouth, Serbia",Vegetarian,1.4,High,Acne,Combination,Olive,Eczema,"None, Dust",5.9,5,High,No,2,Normal,Occasional
+Kendra Ortega,43,Female,"Simmonsmouth, Fiji",Vegan,1.7,High,"Dryness, Redness",Rough,Medium,Eczema,,3.9,8,Low,Yes,3,Normal,Never
+Lorraine Jones,25,Female,"Lake Jessicamouth, Tunisia",Vegetarian,2.8,Low,Wrinkles,Smooth,Dark,Psoriasis,"None, Dust",2.8,8,High,Yes,4,Dry,Occasional
+Amber Alvarado,52,Male,"Lake Joshua, Italy",Vegan,3.2,High,Wrinkles,Smooth,Dark,,Pollen,5.2,10,Moderate,No,1,Dry,Occasional
+Amanda Lee,38,Female,"Lake Madison, Bahamas",Vegan,3.4,Low,"Wrinkles, Dryness",Smooth,Medium,Psoriasis,Pollen,1.2,4,Moderate,Yes,0,Dry,Occasional
+Linda Campbell,54,Other,"Riosland, Jamaica",Vegan,2.5,Moderate,"Wrinkles, Redness",Combination,Medium,Psoriasis,"Dust, Pollen",5.0,10,Moderate,Yes,5,Combination,Never
+Madeline Richardson,40,Other,"Madelinefort, Bermuda",Vegan,2.5,High,"Dryness, Redness, Acne",Smooth,Olive,,Dust,3.7,5,High,Yes,4,Normal,Occasional
+John Brown,29,Female,"Tinabury, Canada",Non-Vegetarian,3.8,Low,Wrinkles,Smooth,Medium,Eczema,Dust,1.1,4,High,Yes,0,Combination,Occasional
+Barry Jackson,48,Other,"North Adam, United States Virgin Islands",Non-Vegetarian,3.7,High,Acne,Smooth,Fair,,"None, Dust",0.1,8,Low,No,0,Normal,Occasional
+Hannah Dickerson,70,Male,"North Natashabury, Ireland",Non-Vegetarian,1.6,Moderate,Wrinkles,Rough,Medium,Eczema,,2.9,5,Moderate,Yes,4,Normal,Never
+Micheal Skinner,54,Female,"Danahaven, Pakistan",Non-Vegetarian,3.2,Moderate,"Acne, Redness, Pigmentation",Rough,Olive,,,4.2,4,Moderate,Yes,2,Combination,Never
+Tammy Haas,30,Male,"East Kimberlyborough, Guadeloupe",Vegetarian,1.9,High,Wrinkles,Smooth,Fair,,,2.9,7,Low,No,6,Combination,Never
+Amanda Hicks,55,Male,"North Patrick, Morocco",Vegetarian,2.7,High,"Wrinkles, Redness",Combination,Olive,Eczema,Pollen,5.4,9,Low,Yes,2,Normal,Occasional
+Andrea Medina,66,Female,"North Clayton, Micronesia",Non-Vegetarian,3.9,Moderate,Wrinkles,Rough,Dark,,"None, Pollen",1.5,10,Low,No,2,Oily,Regular
+Casey Cobb,24,Male,"Pamburgh, San Marino",Vegetarian,1.3,High,"Redness, Wrinkles",Smooth,Medium,,,2.1,8,Moderate,No,2,Combination,Occasional
+Kaitlyn Middleton,46,Female,"South Matthewport, Lesotho",Vegan,1.6,Low,"Pigmentation, Wrinkles",Smooth,Olive,,,5.4,7,Low,No,2,Dry,Occasional
+Kara Powell,52,Male,"Suzannechester, Cape Verde",Vegetarian,3.7,Low,Dryness,Combination,Olive,Psoriasis,"None, Pollen",4.8,6,Low,No,7,Normal,Never
+Lacey Barron,39,Other,"Rachelmouth, Belgium",Vegan,3.8,Moderate,"Wrinkles, Acne",Smooth,Medium,Eczema,"None, Pollen",0.4,7,Low,Yes,1,Normal,Occasional
+Paul Austin,50,Female,"Clarkton, Isle of Man",Vegetarian,2.6,Low,"Dryness, Pigmentation",Combination,Medium,,"None, Pollen",1.9,4,Low,Yes,0,Normal,Never
+Stephanie Mccullough,66,Other,"Port Savannahfort, Indonesia",Vegetarian,3.7,Moderate,"Dryness, Acne",Combination,Dark,Eczema,,2.4,5,High,No,5,Oily,Regular
+Mr. Dale Shepherd,49,Other,"Port Troyville, Estonia",Vegetarian,2.1,High,"Acne, Dryness, Pigmentation",Smooth,Medium,,,3.2,8,High,No,0,Combination,Never
+Brian Gonzalez,66,Other,"New Michaelmouth, British Indian Ocean Territory (Chagos Archipelago)",Vegetarian,1.9,Low,"Wrinkles, Acne",Rough,Olive,,"Pollen, Dust",2.2,10,Low,Yes,4,Oily,Never
+Brandon Wells,29,Female,"Robertshire, United States Minor Outlying Islands",Vegetarian,3.0,Low,Redness,Rough,Olive,Eczema,"Dust, None",4.4,8,Low,No,2,Combination,Never
+Wendy Bowman,55,Male,"Danielmouth, Haiti",Vegetarian,2.2,Moderate,"Wrinkles, Acne, Redness",Smooth,Medium,Psoriasis,Dust,5.5,5,Moderate,Yes,0,Combination,Occasional
+William Jackson,19,Male,"Davishaven, Iceland",Vegan,1.3,Low,"Dryness, Wrinkles",Rough,Olive,,"None, Dust",2.9,5,Low,Yes,5,Combination,Occasional
+Benjamin Williams,33,Other,"Bruceborough, Wallis and Futuna",Non-Vegetarian,1.1,High,"Pigmentation, Dryness, Wrinkles",Combination,Fair,Psoriasis,,2.8,5,Low,Yes,7,Normal,Regular
+Alyssa Mcintyre,27,Other,"Richardsonburgh, Nepal",Vegetarian,1.8,Low,"Pigmentation, Wrinkles, Dryness",Combination,Fair,Psoriasis,,4.3,6,High,No,4,Dry,Occasional
+Carrie Hamilton,33,Male,"Sarahmouth, Guatemala",Vegetarian,3.5,High,"Acne, Dryness",Combination,Medium,Psoriasis,"Dust, None",3.8,6,Low,Yes,4,Oily,Never
+Dennis Smith,44,Female,"Port Samantha, Antigua and Barbuda",Vegetarian,2.8,Low,"Acne, Dryness",Smooth,Medium,Psoriasis,,4.3,7,Moderate,Yes,5,Oily,Occasional
+Luke Nash,47,Other,"Jonathanfort, Mayotte",Vegetarian,1.1,Low,Acne,Rough,Fair,Psoriasis,,3.3,9,Moderate,Yes,2,Dry,Regular
+Steven Lynch,55,Female,"Lake Anthony, Palestinian Territory",Non-Vegetarian,1.8,High,Redness,Combination,Olive,Psoriasis,,0.4,8,Low,No,4,Oily,Occasional
+John Peterson,25,Other,"New Catherine, Costa Rica",Non-Vegetarian,2.7,High,"Acne, Dryness",Combination,Fair,Psoriasis,,0.5,10,High,No,6,Normal,Never
+Denise Choi,59,Other,"Lake Davidburgh, Belize",Vegan,3.2,Low,"Dryness, Redness, Wrinkles",Rough,Medium,,,2.9,5,Low,No,4,Normal,Regular
+Patricia Young,18,Female,"Pratttown, Guyana",Non-Vegetarian,3.8,High,"Dryness, Redness, Wrinkles",Combination,Dark,Psoriasis,"Dust, Pollen",5.4,8,Low,Yes,3,Normal,Never
+Tyler Ramirez,35,Female,"New Luke, Indonesia",Vegan,3.3,High,"Pigmentation, Dryness, Redness",Combination,Medium,,Pollen,0.7,7,Moderate,No,5,Oily,Occasional
+Daniel Gibson,51,Male,"New Dianachester, Suriname",Non-Vegetarian,3.9,High,"Acne, Pigmentation",Combination,Medium,,Dust,1.9,6,High,No,0,Combination,Occasional
+Matthew Peterson,27,Female,"Gibsonport, United States Virgin Islands",Non-Vegetarian,3.3,Moderate,Acne,Rough,Olive,Eczema,,1.2,10,High,Yes,0,Combination,Occasional
+Michael Gibson,66,Female,"Lake Brian, Fiji",Vegan,1.2,Low,"Wrinkles, Pigmentation, Redness",Combination,Olive,Eczema,"None, Pollen",1.9,9,High,Yes,0,Dry,Occasional
+Mary Sanford,70,Other,"New Jamietown, Timor-Leste",Vegan,1.6,Moderate,"Pigmentation, Wrinkles, Dryness",Smooth,Fair,,,0.2,7,High,Yes,5,Dry,Never
+Frank Thompson,54,Other,"South Kimberly, Maldives",Non-Vegetarian,1.8,Moderate,"Redness, Pigmentation, Wrinkles",Smooth,Fair,Eczema,"None, Dust",0.1,10,High,No,0,Dry,Never
+Christopher Moore,38,Female,"New Brendatown, Bermuda",Non-Vegetarian,1.6,High,"Acne, Pigmentation, Redness",Rough,Olive,,Dust,0.5,10,High,No,5,Normal,Never
+David Mccarty,37,Male,"Fullerbury, Ghana",Vegan,1.4,High,"Dryness, Acne",Rough,Olive,Psoriasis,,2.1,10,Low,Yes,5,Combination,Regular
+Tiffany Jordan,56,Female,"East Jadefort, Martinique",Vegan,3.0,High,Dryness,Combination,Olive,,"Pollen, Dust",0.0,5,Moderate,Yes,2,Dry,Occasional
+Jeffrey Solomon,64,Other,"Lake Jennifer, Brazil",Vegetarian,1.5,Low,"Acne, Wrinkles",Rough,Olive,Eczema,,5.5,6,High,No,1,Normal,Never
+Michelle Smith,31,Other,"Jasonside, Georgia",Vegan,2.6,Moderate,"Wrinkles, Pigmentation, Dryness",Combination,Fair,Psoriasis,Dust,0.7,9,High,Yes,7,Combination,Never
+Michael Miller,42,Other,"Jenniferchester, Dominican Republic",Vegan,1.1,High,"Pigmentation, Wrinkles, Redness",Combination,Fair,,,2.7,6,Moderate,No,5,Dry,Occasional
+Michael Wright,24,Male,"Brownchester, United States Virgin Islands",Non-Vegetarian,3.8,High,"Wrinkles, Pigmentation",Combination,Olive,,"None, Pollen",4.8,9,High,No,0,Combination,Never
+James Williams,49,Male,"Toddshire, Saint Lucia",Non-Vegetarian,3.9,Moderate,"Redness, Acne",Rough,Olive,Psoriasis,Pollen,0.0,9,Low,No,7,Dry,Occasional
+Steven Montes,55,Male,"Katieburgh, Marshall Islands",Vegetarian,2.9,Low,"Dryness, Acne, Pigmentation",Rough,Olive,,"None, Pollen",4.0,6,High,Yes,0,Dry,Occasional
+Michael Jennings,55,Male,"North Davidfurt, Hong Kong",Non-Vegetarian,3.9,High,Pigmentation,Smooth,Fair,Eczema,"Dust, None",1.7,8,Moderate,No,1,Normal,Regular
+Joseph Powell,62,Male,"East Melissatown, Bolivia",Vegetarian,3.2,Low,"Acne, Wrinkles",Smooth,Olive,,,2.3,10,Moderate,Yes,6,Combination,Occasional
+Brian Mitchell,28,Other,"Vegaland, El Salvador",Vegan,3.7,High,Pigmentation,Smooth,Fair,,Pollen,5.1,8,Low,No,7,Normal,Regular
+Mary Wells,21,Female,"Hamiltonport, Malaysia",Non-Vegetarian,2.8,Moderate,"Dryness, Wrinkles",Combination,Olive,,Dust,0.5,8,Low,No,0,Oily,Occasional
+Amber Yu,19,Female,"East Jennifer, Portugal",Vegetarian,3.1,Moderate,"Acne, Dryness, Wrinkles",Smooth,Dark,,,0.5,10,High,Yes,4,Normal,Regular
+Cathy Hernandez,68,Male,"Kevinview, Honduras",Vegan,3.2,High,"Redness, Wrinkles",Rough,Fair,,,0.3,9,High,No,3,Oily,Regular
+Keith Rojas,48,Female,"Lake Christineview, Netherlands",Vegetarian,1.9,High,"Wrinkles, Dryness, Pigmentation",Combination,Olive,Eczema,Dust,5.6,8,Low,Yes,2,Normal,Never
+Christine Robertson,68,Female,"Port Marilyn, Uruguay",Vegetarian,2.5,High,Redness,Combination,Medium,Eczema,,4.1,8,High,Yes,4,Normal,Never
+Thomas Smith,55,Female,"Ericburgh, Mayotte",Vegetarian,2.7,Moderate,"Wrinkles, Dryness, Pigmentation",Combination,Dark,,"Dust, None",2.3,5,Low,No,1,Combination,Never
+Cristina Choi,29,Male,"West Evan, Oman",Vegetarian,2.2,Low,"Redness, Dryness",Rough,Olive,Psoriasis,Dust,0.4,4,High,Yes,5,Dry,Occasional
+Stacey Harrison,66,Other,"Carriefort, Rwanda",Non-Vegetarian,2.7,High,Dryness,Smooth,Dark,Psoriasis,,4.4,4,High,Yes,0,Oily,Never
+Dustin Gould,50,Male,"West Raymondville, Heard Island and McDonald Islands",Vegan,1.7,Low,"Acne, Dryness, Wrinkles",Rough,Olive,,"Pollen, Dust",5.2,5,Moderate,No,4,Dry,Regular
+Heather Matthews,37,Other,"New David, Guinea-Bissau",Non-Vegetarian,3.5,Low,"Acne, Dryness, Pigmentation",Combination,Medium,Eczema,,5.6,5,Low,No,7,Oily,Never
+Aaron Durham,18,Male,"Stevensborough, Pitcairn Islands",Non-Vegetarian,1.6,Moderate,"Dryness, Wrinkles, Pigmentation",Smooth,Fair,Psoriasis,,3.1,10,High,No,2,Normal,Never
+Andrew Kelley,64,Male,"East Selenabury, British Indian Ocean Territory (Chagos Archipelago)",Vegetarian,1.3,High,Acne,Combination,Fair,Psoriasis,"Pollen, None",1.3,5,Moderate,Yes,5,Dry,Regular
+Alicia Jimenez,57,Male,"Lewisview, Italy",Vegan,2.0,Moderate,Acne,Rough,Medium,Psoriasis,"Dust, None",1.7,9,Moderate,No,5,Normal,Never
+Joshua Williams,65,Other,"Nancybury, El Salvador",Vegan,3.6,Low,Redness,Smooth,Olive,Psoriasis,"Dust, Pollen",0.9,8,Low,Yes,7,Normal,Never
+Christian Stone,45,Female,"Omarville, Tonga",Non-Vegetarian,2.4,Moderate,"Redness, Acne, Wrinkles",Combination,Dark,Psoriasis,"Pollen, Dust",1.9,8,Moderate,No,2,Dry,Regular
+Benjamin Hill,41,Other,"Terrellmouth, Guam",Vegan,3.7,High,"Pigmentation, Redness, Wrinkles",Combination,Olive,Eczema,,5.7,7,Low,No,6,Oily,Regular
+Mr. John Zavala,70,Other,"North Jasmine, Seychelles",Non-Vegetarian,3.6,Low,"Pigmentation, Redness, Acne",Smooth,Fair,Psoriasis,Pollen,5.4,7,High,Yes,4,Normal,Regular
+Douglas Young,62,Other,"Washingtonmouth, Bangladesh",Vegan,3.5,High,"Redness, Pigmentation",Rough,Dark,Eczema,Dust,3.4,9,Low,Yes,5,Combination,Occasional
+Robert Johnson,49,Male,"Francismouth, Morocco",Vegetarian,2.8,Moderate,Pigmentation,Rough,Dark,Eczema,"Dust, None",5.8,8,Low,Yes,7,Normal,Occasional
+Amber Smith,65,Female,"Andersonshire, Romania",Non-Vegetarian,2.8,Low,Redness,Smooth,Fair,,"None, Pollen",5.3,9,Low,Yes,1,Combination,Occasional
+Julie Castillo,66,Other,"Bentleyfort, Honduras",Vegetarian,2.3,High,Pigmentation,Rough,Fair,Psoriasis,"Dust, Pollen",3.4,9,Low,No,7,Normal,Occasional
+Diana Carroll,38,Male,"South Sarah, Korea",Non-Vegetarian,3.0,High,"Redness, Dryness, Wrinkles",Smooth,Olive,Psoriasis,Pollen,4.0,10,Low,Yes,5,Normal,Regular
+Sandra Ramirez,43,Male,"Dianatown, Macao",Non-Vegetarian,1.4,Low,Pigmentation,Combination,Olive,Eczema,"Pollen, None",1.4,9,Moderate,No,2,Normal,Never
+Benjamin Park,22,Other,"New Victoriafurt, Chad",Non-Vegetarian,3.3,High,"Redness, Dryness",Rough,Fair,,,5.9,9,High,No,0,Oily,Never
+Lauren Sutton,44,Male,"Jonesmouth, Belize",Vegetarian,2.1,Low,"Pigmentation, Acne",Smooth,Dark,,Pollen,3.0,4,High,Yes,0,Normal,Regular
+Gregory Joseph,29,Other,"Haleyfort, Indonesia",Vegetarian,3.6,High,"Pigmentation, Acne, Wrinkles",Combination,Olive,Eczema,,5.7,5,High,Yes,0,Normal,Occasional
+Lisa Watson,64,Male,"Brownfort, Romania",Vegan,1.8,Moderate,"Acne, Pigmentation, Dryness",Combination,Medium,,,5.8,7,Low,Yes,6,Oily,Never
+Brandon Davis,21,Male,"Schmidtfurt, Antigua and Barbuda",Vegan,2.3,Low,"Pigmentation, Acne",Combination,Fair,Psoriasis,"Dust, None",5.4,5,High,No,0,Normal,Regular
+Richard Valentine,51,Male,"Port James, Colombia",Non-Vegetarian,3.2,Moderate,Pigmentation,Combination,Medium,Psoriasis,"None, Pollen",4.7,5,Low,No,3,Dry,Occasional
+Brittany Miller,29,Other,"East Sydney, Turks and Caicos Islands",Non-Vegetarian,2.8,High,Pigmentation,Smooth,Olive,Eczema,,4.3,8,Moderate,Yes,4,Oily,Regular
+Nicole Fernandez,47,Other,"North Williamside, Falkland Islands (Malvinas)",Vegan,1.0,Low,"Wrinkles, Dryness",Rough,Dark,Eczema,,2.0,4,High,No,6,Oily,Occasional
+Patricia Foster,68,Other,"Johnsonmouth, Mexico",Non-Vegetarian,4.0,High,"Redness, Acne, Dryness",Smooth,Dark,Eczema,Dust,5.2,7,Moderate,No,1,Dry,Occasional
+Michael Bray,63,Male,"West Lisafurt, Monaco",Vegan,1.1,Moderate,Wrinkles,Smooth,Dark,Psoriasis,"Dust, None",2.8,10,Moderate,Yes,0,Dry,Occasional
+Ryan Robles,21,Male,"Jonathonland, Tajikistan",Vegetarian,2.0,High,"Redness, Wrinkles",Smooth,Medium,Psoriasis,"None, Pollen",4.1,10,Low,Yes,4,Oily,Regular
+John Ross,43,Female,"South Davidmouth, Korea",Vegetarian,1.9,Moderate,"Acne, Pigmentation",Smooth,Fair,Eczema,,1.0,4,Moderate,No,0,Normal,Never
+Haley Robinson,33,Female,"Glennhaven, Namibia",Vegan,1.2,Low,"Pigmentation, Wrinkles",Rough,Olive,,,4.4,9,High,No,2,Oily,Regular
+Richard Strickland,57,Male,"Port Vanessaview, Georgia",Non-Vegetarian,3.8,High,Pigmentation,Combination,Dark,Eczema,"None, Dust",2.4,4,High,No,0,Normal,Regular
+Bobby Case,18,Other,"East Evelynview, Cameroon",Non-Vegetarian,1.2,High,"Dryness, Acne",Combination,Medium,Psoriasis,Dust,5.9,8,Low,No,4,Oily,Occasional
+David Gallagher,37,Female,"East Jillbury, Bermuda",Non-Vegetarian,1.1,Moderate,Wrinkles,Smooth,Fair,,,4.7,9,Moderate,No,0,Oily,Occasional
+Amanda Madden,31,Male,"Dawnhaven, China",Non-Vegetarian,3.6,High,Dryness,Rough,Olive,Psoriasis,Dust,3.8,6,Low,No,2,Oily,Regular
+Vanessa Wilson,69,Male,"Amberburgh, Brazil",Vegetarian,2.4,Moderate,"Dryness, Wrinkles",Rough,Dark,Psoriasis,,1.7,10,Moderate,Yes,5,Dry,Regular
+Robert Jones,22,Other,"East Rhonda, Luxembourg",Vegetarian,1.3,Moderate,"Dryness, Redness, Pigmentation",Smooth,Olive,Eczema,,4.2,4,High,No,7,Dry,Never
+Anthony Lawson,18,Other,"West Michael, Maldives",Non-Vegetarian,1.6,Moderate,"Redness, Dryness",Combination,Medium,Eczema,,0.5,8,Moderate,Yes,4,Normal,Occasional
+Brady Schwartz,53,Male,"North Jerrymouth, Anguilla",Vegetarian,1.6,Moderate,Dryness,Combination,Medium,Eczema,,5.1,9,Moderate,Yes,1,Normal,Occasional
+Eric Hart,23,Female,"North Jamieland, Nepal",Non-Vegetarian,3.7,High,"Wrinkles, Pigmentation, Acne",Combination,Olive,Eczema,,2.1,6,Moderate,No,5,Normal,Regular
+Robin Richardson,57,Female,"Port Donaldmouth, Somalia",Non-Vegetarian,2.9,Moderate,Acne,Smooth,Olive,Psoriasis,"Pollen, None",3.2,4,Moderate,No,7,Combination,Never
+Lauren Potter,49,Female,"Reidfurt, Australia",Vegan,1.5,Moderate,"Acne, Pigmentation",Smooth,Fair,,Dust,1.9,10,Moderate,No,5,Dry,Regular
+Jared Rogers,44,Female,"New Richardville, Syrian Arab Republic",Vegan,2.5,Moderate,"Wrinkles, Redness, Dryness",Rough,Medium,,"Pollen, Dust",5.5,5,Moderate,No,0,Combination,Regular
+Elizabeth Bowers,23,Male,"New Jamesberg, Egypt",Non-Vegetarian,1.1,Moderate,Dryness,Smooth,Medium,Eczema,,5.0,5,High,No,6,Combination,Regular
+Shane Carrillo,43,Male,"Housestad, Mexico",Vegan,2.2,Moderate,"Dryness, Pigmentation",Rough,Fair,,Dust,5.7,4,Low,Yes,3,Oily,Never
+Robert Lucero,50,Other,"Tammybury, Libyan Arab Jamahiriya",Non-Vegetarian,3.5,Moderate,"Redness, Wrinkles",Smooth,Dark,,"Pollen, Dust",3.1,6,Low,Yes,4,Oily,Regular
+Kelsey Baker,31,Male,"East Jennifer, Cook Islands",Non-Vegetarian,2.1,Low,"Dryness, Acne",Rough,Dark,Eczema,,3.9,6,High,Yes,1,Combination,Occasional
+Brian Thomas,25,Female,"Grantland, Cook Islands",Vegetarian,3.1,High,Redness,Rough,Fair,,,5.2,10,Low,No,5,Dry,Regular
+Linda Bradshaw,39,Male,"Reevesshire, Kyrgyz Republic",Non-Vegetarian,3.5,Low,Dryness,Combination,Dark,Psoriasis,"Pollen, Dust",3.8,8,High,Yes,6,Combination,Occasional
+Paula Williams,30,Male,"Kayleeburgh, Comoros",Non-Vegetarian,1.0,High,"Redness, Dryness, Wrinkles",Combination,Olive,Eczema,,0.8,10,High,Yes,3,Oily,Regular
+Sarah Gould,25,Other,"Kennethmouth, Mozambique",Vegetarian,2.7,High,Dryness,Rough,Olive,Psoriasis,"None, Dust",2.8,8,Moderate,Yes,4,Combination,Never
+Stacey Mccoy,65,Male,"Johnsonview, Timor-Leste",Non-Vegetarian,1.6,Low,"Dryness, Wrinkles, Redness",Combination,Dark,Eczema,Dust,0.0,6,High,No,1,Dry,Regular
+Jenna Rose DVM,33,Male,"Deborahshire, Palau",Vegetarian,1.8,Low,"Wrinkles, Acne, Redness",Smooth,Fair,,,0.1,8,Moderate,Yes,5,Oily,Occasional
+Haley Moreno,18,Male,"North Kimberly, Tanzania",Vegan,1.8,Low,"Redness, Acne, Wrinkles",Combination,Olive,Eczema,"Pollen, Dust",5.0,7,Moderate,No,6,Combination,Occasional
+Christopher Ramirez,31,Male,"East Melissa, Armenia",Non-Vegetarian,1.9,High,Pigmentation,Rough,Dark,,Dust,0.6,8,Moderate,No,0,Combination,Never
+Anthony Thompson,65,Other,"Port Christopherborough, Denmark",Non-Vegetarian,2.0,Moderate,"Wrinkles, Acne, Pigmentation",Combination,Medium,Eczema,,5.0,10,Moderate,Yes,1,Dry,Regular
+Jesse Turner,59,Male,"Lake Rebeccashire, Eritrea",Vegetarian,1.9,Moderate,"Pigmentation, Dryness",Rough,Dark,Eczema,,1.9,5,Low,No,3,Oily,Regular
+Elizabeth Clayton,30,Male,"North Bryan, Bosnia and Herzegovina",Vegan,1.4,High,"Redness, Pigmentation",Smooth,Dark,Eczema,Dust,3.6,8,High,Yes,2,Dry,Never
+Steven Jones,61,Female,"Lindseytown, Cocos (Keeling) Islands",Non-Vegetarian,2.8,Low,Pigmentation,Smooth,Medium,Eczema,"None, Pollen",0.5,7,High,Yes,2,Normal,Occasional
+Robert Rosario,39,Female,"Jeremyberg, Lebanon",Vegan,1.5,Low,"Pigmentation, Wrinkles",Combination,Medium,,,5.8,6,Moderate,Yes,3,Oily,Regular
+Christopher Allen,60,Other,"East Garyfort, Kazakhstan",Vegetarian,1.3,Low,"Redness, Pigmentation, Acne",Rough,Olive,Eczema,Dust,4.3,5,High,Yes,5,Oily,Never
+William Ramos,41,Female,"Danielsbury, Kuwait",Vegan,2.4,High,"Acne, Redness, Wrinkles",Combination,Medium,Eczema,"Dust, Pollen",0.6,4,Low,No,2,Combination,Regular
+Sherry Elliott,51,Other,"Whitneyside, Saint Lucia",Non-Vegetarian,2.4,Low,"Pigmentation, Dryness, Wrinkles",Smooth,Dark,Eczema,Pollen,1.0,9,High,Yes,3,Combination,Regular
+Frederick Williams,68,Other,"Port Scott, Macedonia",Vegetarian,1.4,Low,"Pigmentation, Dryness",Rough,Fair,Eczema,Pollen,3.9,7,Moderate,No,7,Combination,Regular
+Cathy Sullivan,43,Female,"Michaelton, Solomon Islands",Vegan,2.1,Low,Redness,Combination,Olive,,,0.3,5,High,Yes,3,Normal,Occasional
+Michael Phillips,48,Male,"West Kimberlybury, Namibia",Vegan,2.5,Low,"Pigmentation, Redness",Combination,Olive,Eczema,,1.1,5,Moderate,No,3,Dry,Occasional
+Daniel Miller,46,Other,"Richardborough, United States Minor Outlying Islands",Vegetarian,1.5,Moderate,Wrinkles,Smooth,Medium,Eczema,Dust,5.7,10,Low,No,5,Combination,Regular
+David Wyatt,25,Female,"Cherylstad, Northern Mariana Islands",Vegetarian,2.3,Low,"Wrinkles, Dryness, Acne",Rough,Olive,,,5.6,4,High,No,6,Dry,Occasional
+Lisa Thomas,61,Female,"South Feliciaview, Saint Pierre and Miquelon",Vegetarian,3.3,Moderate,"Redness, Dryness",Combination,Fair,Psoriasis,"None, Dust",3.1,10,Moderate,Yes,7,Dry,Occasional
+Shelby Morris,60,Male,"Davisshire, Switzerland",Vegetarian,1.1,High,"Redness, Pigmentation, Wrinkles",Combination,Fair,Eczema,"Dust, None",0.1,6,High,Yes,2,Normal,Never
+Courtney Bates,31,Female,"Nashhaven, Western Sahara",Vegan,1.0,High,"Redness, Acne",Rough,Medium,Eczema,,2.1,7,Moderate,No,7,Combination,Regular
+Christopher Moody,62,Female,"West Maria, Hungary",Vegetarian,1.0,Low,"Dryness, Wrinkles",Smooth,Olive,Eczema,"None, Dust",2.9,10,Low,No,1,Oily,Regular
+Jill Turner,59,Female,"Port Davidside, Saint Helena",Vegan,1.9,Moderate,Wrinkles,Smooth,Fair,Eczema,"None, Pollen",2.4,5,High,Yes,5,Normal,Never
+April Castillo,65,Other,"Gregoryland, Guyana",Vegetarian,2.7,High,"Acne, Wrinkles",Combination,Olive,,"None, Dust",1.9,9,High,No,2,Dry,Regular
+Robert Mathis,45,Female,"North Elijah, Guernsey",Vegetarian,1.3,Low,Redness,Combination,Medium,Psoriasis,Dust,1.3,6,Low,Yes,6,Combination,Never
+Richard Robinson,21,Female,"North Phillipberg, Senegal",Non-Vegetarian,3.0,Low,"Dryness, Wrinkles",Rough,Medium,,,3.0,10,Low,No,6,Normal,Never
+Mr. Cody Hoffman PhD,50,Male,"Beltranbury, Turkmenistan",Non-Vegetarian,2.8,Moderate,"Acne, Redness",Combination,Olive,,Dust,1.0,8,Moderate,Yes,6,Oily,Regular
+Tiffany Williams,24,Male,"Marksstad, Sudan",Vegan,3.4,High,"Wrinkles, Redness, Acne",Combination,Olive,Psoriasis,Pollen,5.3,7,Low,Yes,6,Combination,Never
+Shawn Riley,62,Male,"Lake Angela, Bosnia and Herzegovina",Vegan,3.9,Moderate,Redness,Rough,Olive,Psoriasis,Dust,4.9,7,Moderate,Yes,6,Oily,Occasional
+Anthony Stokes,68,Female,"North Stephanie, Poland",Non-Vegetarian,2.8,Low,"Redness, Dryness, Wrinkles",Rough,Dark,Psoriasis,,0.7,9,High,Yes,4,Oily,Regular
+Kathryn Jones,69,Female,"New Kathleenbury, Isle of Man",Vegetarian,3.7,Moderate,"Acne, Redness",Combination,Medium,,,0.4,9,Moderate,Yes,5,Oily,Regular
+Joseph Brown,63,Female,"South Kimberly, Taiwan",Vegetarian,1.1,High,"Acne, Dryness",Rough,Olive,Eczema,Pollen,1.3,10,Low,Yes,5,Oily,Regular
+Lisa Armstrong,21,Male,"South Jadeburgh, Saint Barthelemy",Vegetarian,3.3,Low,"Redness, Acne",Smooth,Olive,,Dust,6.0,5,Moderate,No,1,Normal,Regular
+Mary Hunt,68,Male,"South Louisberg, Philippines",Vegetarian,3.9,Moderate,Pigmentation,Combination,Olive,,"Pollen, None",4.6,9,Moderate,No,3,Dry,Occasional
+Chad Morse Jr.,18,Female,"North Melissaview, United Arab Emirates",Vegan,2.9,Low,"Dryness, Acne, Redness",Smooth,Dark,Psoriasis,"Pollen, None",2.2,6,High,No,6,Dry,Regular
+Richard Suarez,44,Other,"Howardtown, Ethiopia",Non-Vegetarian,2.4,Moderate,"Acne, Pigmentation",Smooth,Medium,Eczema,,3.2,5,Low,No,7,Dry,Occasional
+William Sanders,46,Male,"Amandachester, Grenada",Vegetarian,2.0,Moderate,"Dryness, Acne",Rough,Fair,Psoriasis,"Dust, None",4.1,6,Low,Yes,5,Normal,Never
+Michael Nunez,46,Other,"Taylorberg, Turks and Caicos Islands",Non-Vegetarian,3.8,Low,"Pigmentation, Dryness",Rough,Medium,Eczema,,5.5,6,High,No,6,Combination,Never
+Christina Moore,28,Other,"South Matthew, Guam",Vegan,1.6,Moderate,"Dryness, Pigmentation",Rough,Fair,Eczema,,0.1,5,High,Yes,3,Oily,Occasional
+Dawn Marshall,28,Male,"Robertmouth, Lebanon",Vegetarian,3.6,High,"Redness, Pigmentation, Acne",Smooth,Dark,,,6.0,5,Moderate,Yes,3,Normal,Regular
+Margaret Case,56,Other,"Watkinschester, Solomon Islands",Vegetarian,2.5,High,"Dryness, Pigmentation",Rough,Medium,,Dust,2.9,7,Moderate,No,4,Dry,Occasional
+Kenneth Smith,41,Other,"Lake Bradystad, South Georgia and the South Sandwich Islands",Non-Vegetarian,1.7,Moderate,"Redness, Pigmentation",Combination,Dark,,"None, Pollen",6.0,7,Moderate,No,3,Dry,Occasional
+Mary Raymond,57,Other,"Ronaldton, Niger",Vegan,3.8,Low,"Wrinkles, Pigmentation",Combination,Dark,Eczema,Dust,5.6,9,Moderate,Yes,5,Oily,Regular
+Amy Webster,53,Female,"East Michael, Sao Tome and Principe",Vegan,1.3,High,"Pigmentation, Redness, Acne",Smooth,Dark,Eczema,,2.9,9,Low,Yes,1,Combination,Never
+Natalie Smith,36,Other,"East Nicole, Peru",Non-Vegetarian,1.8,Moderate,"Acne, Wrinkles, Redness",Combination,Olive,,"Dust, Pollen",5.1,5,Low,No,6,Dry,Never
+Paul Garrett,51,Female,"East Ashley, Equatorial Guinea",Non-Vegetarian,3.1,High,"Wrinkles, Acne",Combination,Fair,,Pollen,5.9,9,Moderate,No,1,Dry,Regular
+Scott Stephens Jr.,53,Female,"South Johnshire, Montenegro",Vegan,3.8,Low,"Dryness, Acne, Wrinkles",Smooth,Dark,,"Dust, None",0.1,9,Moderate,Yes,4,Normal,Never
+Dr. Robin Walker,45,Other,"Nguyenbury, Taiwan",Non-Vegetarian,2.9,Low,"Dryness, Pigmentation",Rough,Dark,Psoriasis,"None, Pollen",5.8,10,High,Yes,6,Dry,Occasional
+James White,35,Female,"Lake Tara, United States Minor Outlying Islands",Non-Vegetarian,3.6,Moderate,"Pigmentation, Wrinkles, Redness",Smooth,Olive,Eczema,,0.2,6,Low,Yes,7,Normal,Regular
+Frank Alvarez,28,Other,"Martinezville, Afghanistan",Non-Vegetarian,3.1,Low,"Dryness, Redness, Wrinkles",Rough,Fair,,"Dust, Pollen",2.1,5,Moderate,Yes,7,Combination,Occasional
+Sarah Bennett,69,Male,"North Dawnfort, French Polynesia",Non-Vegetarian,1.3,Moderate,Acne,Rough,Medium,Eczema,,4.3,10,High,Yes,4,Oily,Regular
+Douglas Hicks,66,Male,"East Hunter, Cameroon",Non-Vegetarian,1.4,High,"Pigmentation, Redness, Dryness",Combination,Dark,,Dust,4.0,10,Low,Yes,3,Combination,Occasional
+Edward Oneill,23,Other,"Dyerberg, Ukraine",Non-Vegetarian,3.3,Moderate,Pigmentation,Smooth,Fair,Psoriasis,Dust,2.5,9,High,Yes,4,Normal,Occasional
+Jeffrey Gonzalez,66,Female,"South Eileen, Portugal",Vegan,3.1,Low,Dryness,Combination,Fair,Psoriasis,,1.2,8,Low,Yes,1,Combination,Never
+Timothy Lopez,61,Other,"West Angel, Maldives",Vegetarian,2.3,Moderate,"Redness, Acne, Wrinkles",Smooth,Olive,,,1.3,4,Low,Yes,1,Normal,Never
+Kim Lane,40,Female,"North Alexis, Zimbabwe",Vegan,2.7,High,"Pigmentation, Wrinkles, Acne",Smooth,Olive,Eczema,"None, Pollen",1.3,7,Moderate,No,6,Oily,Never
+Diane Matthews,49,Female,"New Sarah, Wallis and Futuna",Non-Vegetarian,3.7,Moderate,"Redness, Wrinkles",Smooth,Dark,,,1.8,10,Moderate,No,2,Dry,Regular
+Karen Smith,50,Female,"West Nathanmouth, Greenland",Vegetarian,3.2,Low,Redness,Smooth,Dark,,Pollen,2.5,8,High,No,1,Combination,Regular
+Rebecca Burgess,49,Male,"South Russell, Vanuatu",Vegetarian,2.6,Moderate,"Acne, Pigmentation",Rough,Dark,Eczema,Dust,2.6,8,Moderate,Yes,5,Combination,Regular
+David Williams,49,Female,"Danielborough, San Marino",Vegetarian,3.6,Low,Redness,Combination,Fair,Psoriasis,,2.9,6,Low,No,1,Combination,Occasional
+Melissa Spencer,57,Other,"New Sheilafurt, Tonga",Vegetarian,2.6,Moderate,"Wrinkles, Dryness",Smooth,Dark,,"Pollen, Dust",0.3,8,Moderate,Yes,2,Combination,Occasional
+Susan Gentry,69,Male,"Port John, Austria",Vegan,3.3,Low,"Wrinkles, Redness",Rough,Fair,,,2.9,10,Moderate,No,1,Combination,Occasional
+Shane Robinson,37,Male,"North Andrew, Bangladesh",Vegetarian,3.0,Moderate,"Acne, Pigmentation, Dryness",Rough,Olive,,"Dust, None",4.0,6,High,Yes,3,Dry,Regular
+Dillon Flores,31,Male,"Lake Nicole, Heard Island and McDonald Islands",Vegetarian,2.9,Moderate,"Wrinkles, Acne, Pigmentation",Rough,Olive,Eczema,"Pollen, Dust",1.7,6,Moderate,No,3,Normal,Occasional
+Mrs. Christina Collins,44,Male,"Shawville, Romania",Vegetarian,2.5,Moderate,Acne,Combination,Olive,,"Dust, Pollen",5.8,8,Low,No,5,Normal,Regular
+Erin Fernandez,45,Female,"East Julie, French Southern Territories",Non-Vegetarian,3.8,High,Acne,Rough,Olive,Psoriasis,,1.3,4,High,No,4,Dry,Never
+Carolyn Fuentes,63,Female,"Davidtown, Palestinian Territory",Non-Vegetarian,3.6,Moderate,"Pigmentation, Wrinkles",Smooth,Olive,Psoriasis,Pollen,0.2,6,Low,No,3,Combination,Regular
+Heidi Long,49,Female,"East Chrismouth, Portugal",Vegetarian,1.9,High,Redness,Combination,Fair,Psoriasis,,2.0,10,High,Yes,2,Normal,Occasional
+Jasmine Lucas,45,Female,"New Brandonmouth, Russian Federation",Non-Vegetarian,1.9,High,Acne,Smooth,Dark,,Dust,1.2,7,High,Yes,4,Combination,Occasional
+Charles Brown,40,Female,"Oscarhaven, Heard Island and McDonald Islands",Vegetarian,1.1,Moderate,Redness,Combination,Fair,Psoriasis,,6.0,7,High,Yes,6,Combination,Occasional
+William Austin,31,Other,"Lake Veronica, Belgium",Vegan,1.4,Low,Dryness,Rough,Dark,Eczema,Dust,5.5,9,Moderate,Yes,4,Dry,Regular
+Kimberly Barber,34,Male,"New John, Costa Rica",Vegan,2.4,High,Wrinkles,Rough,Medium,,"None, Pollen",3.8,7,Low,Yes,2,Dry,Regular
+Bethany Knight,48,Male,"Port Wayne, Barbados",Vegetarian,2.1,High,Pigmentation,Combination,Dark,Psoriasis,"None, Pollen",5.1,8,High,No,6,Dry,Never
+Jason Thompson,65,Female,"Thompsonville, Tonga",Vegetarian,1.1,High,"Redness, Acne, Dryness",Combination,Dark,,Pollen,3.7,10,Moderate,No,4,Normal,Regular
+Justin Smith,60,Male,"North Ruth, Sudan",Vegetarian,3.7,High,"Pigmentation, Redness",Smooth,Fair,Eczema,Pollen,3.5,5,Moderate,Yes,5,Dry,Never
+Lori Fox,38,Other,"Padillaland, Cuba",Vegetarian,2.3,High,"Redness, Wrinkles, Dryness",Combination,Fair,Psoriasis,,1.7,8,Moderate,Yes,3,Oily,Never
+Robert Bowers,42,Female,"New Jesse, Angola",Vegetarian,3.1,High,"Redness, Wrinkles, Dryness",Rough,Dark,Psoriasis,Pollen,1.7,4,Low,Yes,6,Normal,Occasional
+Wayne Banks,24,Other,"Kennethton, Bosnia and Herzegovina",Non-Vegetarian,3.7,High,Redness,Smooth,Dark,Eczema,"Pollen, Dust",3.4,4,High,Yes,5,Combination,Regular
+Mary Bailey,63,Male,"Carrollfurt, Korea",Non-Vegetarian,3.5,Low,"Pigmentation, Wrinkles",Combination,Dark,Psoriasis,,5.6,9,Low,No,4,Oily,Regular
+Jacob Hill,55,Male,"Port Elizabeth, Hong Kong",Vegan,2.3,Low,"Redness, Pigmentation, Wrinkles",Combination,Olive,,"Pollen, Dust",1.9,10,Low,No,7,Oily,Never
+Kimberly Garza,23,Other,"Marshallville, Australia",Vegan,2.4,Low,"Acne, Redness, Wrinkles",Combination,Medium,,,0.3,10,Moderate,No,0,Combination,Never
+Joshua Wallace,62,Female,"East Stephanieton, Czech Republic",Vegan,2.4,High,"Dryness, Redness, Acne",Combination,Dark,,Dust,3.9,7,Moderate,No,2,Combination,Regular
+Erika King,24,Other,"New Tabithaton, Burkina Faso",Non-Vegetarian,2.9,Low,Pigmentation,Rough,Dark,Psoriasis,Pollen,4.2,8,Low,No,7,Dry,Regular
+Tristan Johnson,29,Male,"New Harry, Cuba",Vegetarian,1.7,Low,"Dryness, Pigmentation, Wrinkles",Rough,Medium,Eczema,Dust,3.5,8,Moderate,Yes,0,Oily,Regular
+Tara Miller,29,Other,"New Andrewmouth, Spain",Non-Vegetarian,1.8,Moderate,Acne,Smooth,Dark,Eczema,"Dust, Pollen",5.2,9,Moderate,Yes,4,Dry,Regular
+Brianna Lawrence,25,Other,"Lake James, Bolivia",Vegan,2.0,High,"Wrinkles, Dryness, Pigmentation",Combination,Fair,Psoriasis,,1.2,7,High,Yes,6,Normal,Occasional
+Jose Lawrence,63,Other,"Jessicaville, Sierra Leone",Vegan,2.2,High,"Dryness, Redness, Acne",Combination,Olive,,,2.1,5,Low,Yes,3,Oily,Regular
+Austin Hendricks,51,Female,"New Timothyside, Cambodia",Vegetarian,3.6,Moderate,"Acne, Pigmentation",Rough,Fair,,"None, Pollen",3.1,5,Low,No,2,Dry,Never
+Stephanie Lopez,45,Other,"Lake Chelsea, Turks and Caicos Islands",Non-Vegetarian,1.8,Moderate,"Acne, Redness, Wrinkles",Rough,Dark,Psoriasis,,5.2,9,Moderate,Yes,1,Dry,Occasional
+Andrew Stewart,43,Male,"Sethberg, Cocos (Keeling) Islands",Non-Vegetarian,1.5,High,"Wrinkles, Pigmentation, Dryness",Smooth,Fair,Psoriasis,,3.0,8,High,Yes,5,Dry,Occasional
+Brian Harrison,37,Other,"Troytown, Zimbabwe",Vegan,2.6,Low,"Wrinkles, Acne",Rough,Fair,Psoriasis,,5.8,7,High,No,7,Combination,Never
+John Farmer,69,Other,"New Erinhaven, British Indian Ocean Territory (Chagos Archipelago)",Vegan,2.8,Low,Redness,Rough,Olive,Psoriasis,"None, Pollen",5.9,10,High,No,5,Combination,Regular
+Alexis Jenkins,46,Female,"East Johnmouth, Guernsey",Vegan,1.6,Moderate,Wrinkles,Rough,Fair,Eczema,"Pollen, Dust",6.0,9,Moderate,No,1,Dry,Regular
+Jason Velazquez,65,Male,"Port Claudiaport, Sri Lanka",Vegan,1.3,Low,"Wrinkles, Pigmentation, Acne",Combination,Medium,Psoriasis,Dust,0.7,10,Low,Yes,3,Dry,Regular
+Jennifer Landry,43,Other,"Woodsbury, Korea",Vegan,1.2,Moderate,Redness,Rough,Olive,Psoriasis,"Dust, Pollen",5.5,6,Moderate,Yes,7,Oily,Never
+Gordon Shelton,66,Male,"North Michealtown, Namibia",Vegetarian,2.5,High,Dryness,Rough,Medium,Psoriasis,Pollen,1.0,7,High,Yes,1,Combination,Never
+Kristen Martinez,30,Other,"South Maria, Guernsey",Vegetarian,2.1,Low,"Redness, Acne",Smooth,Dark,Psoriasis,"None, Dust",3.2,10,Moderate,No,1,Dry,Regular
+Mrs. Misty Leonard,21,Other,"Perezborough, Belgium",Vegan,2.2,Moderate,"Redness, Wrinkles",Rough,Fair,,,2.8,4,High,Yes,6,Dry,Occasional
+Sandra Stewart DVM,63,Female,"Kristinaview, Cape Verde",Non-Vegetarian,2.1,Moderate,"Pigmentation, Wrinkles, Dryness",Smooth,Fair,,"Dust, None",5.6,7,High,Yes,4,Combination,Never
+Stephanie Thomas,59,Other,"Kellyshire, Portugal",Non-Vegetarian,1.8,Low,Wrinkles,Combination,Fair,,Pollen,2.5,4,Moderate,No,7,Oily,Never
+Kenneth Brown,26,Other,"Brianfurt, Mongolia",Vegan,2.7,High,"Dryness, Wrinkles",Smooth,Olive,Eczema,,3.9,5,High,Yes,7,Combination,Regular
+Tara Wilkins,48,Female,"East Tiffanytown, Ukraine",Vegetarian,2.5,Moderate,"Redness, Wrinkles, Dryness",Smooth,Fair,Eczema,,3.3,8,High,Yes,3,Normal,Occasional
+Barry Wallace,60,Female,"Robinsonmouth, Ghana",Vegetarian,2.1,Moderate,"Acne, Wrinkles",Smooth,Medium,Eczema,,4.9,10,Moderate,Yes,7,Normal,Regular
+David Bartlett,34,Other,"Robertshire, Puerto Rico",Vegan,3.9,Moderate,Dryness,Combination,Fair,Eczema,"Pollen, None",0.1,10,Moderate,Yes,6,Dry,Never
+Larry Yates,33,Female,"West Michael, Colombia",Non-Vegetarian,1.5,Low,"Wrinkles, Dryness, Pigmentation",Rough,Dark,Eczema,,5.5,8,Low,No,6,Dry,Occasional
+Peter Terrell,49,Male,"Welchshire, Bahamas",Non-Vegetarian,1.2,Low,"Dryness, Pigmentation, Redness",Smooth,Medium,,,1.0,4,Low,Yes,5,Normal,Regular
+Patricia Parrish,35,Other,"Markmouth, Libyan Arab Jamahiriya",Vegan,1.9,Moderate,"Dryness, Wrinkles, Acne",Rough,Dark,,,1.8,4,Moderate,No,2,Combination,Occasional
+Eric Beck,25,Other,"Josephville, Azerbaijan",Non-Vegetarian,4.0,High,"Wrinkles, Pigmentation",Rough,Fair,Eczema,"Dust, None",0.7,7,Moderate,No,2,Dry,Regular
+Valerie Evans,57,Female,"New Thomas, Namibia",Vegetarian,2.6,High,"Acne, Pigmentation, Dryness",Rough,Dark,Psoriasis,,0.8,8,Moderate,No,6,Normal,Regular
+Dennis Harris,19,Female,"New Matthew, Albania",Vegan,1.1,High,"Dryness, Acne, Wrinkles",Rough,Fair,,"Pollen, Dust",1.9,9,Moderate,No,7,Normal,Regular
+Wesley Murphy,35,Female,"Nelsonton, Somalia",Vegetarian,2.0,Moderate,"Wrinkles, Redness",Rough,Olive,,,1.6,9,Moderate,Yes,7,Combination,Never
+Jose Velazquez,58,Female,"Lake Jacobshire, Netherlands",Non-Vegetarian,1.6,Low,Wrinkles,Rough,Dark,,,3.9,10,High,Yes,0,Dry,Never
+Joseph Rice,41,Other,"Adrianburgh, San Marino",Non-Vegetarian,1.5,Moderate,"Dryness, Redness, Acne",Combination,Olive,Psoriasis,,1.6,10,Low,Yes,2,Oily,Regular
+Benjamin Solis,52,Female,"Cathyberg, Norfolk Island",Non-Vegetarian,1.1,Low,Pigmentation,Rough,Fair,Eczema,,0.7,4,Low,Yes,2,Dry,Regular
+James Johnson,31,Male,"Jennaton, Afghanistan",Non-Vegetarian,3.8,Moderate,"Redness, Acne",Combination,Dark,,Dust,1.9,10,Moderate,No,7,Oily,Never
+Andrea Scott,31,Other,"Johnmouth, Pakistan",Non-Vegetarian,3.3,High,"Acne, Pigmentation",Smooth,Medium,Eczema,,2.0,6,Moderate,No,2,Combination,Occasional
+Anne James,39,Male,"Adamberg, Honduras",Vegan,1.3,Moderate,"Redness, Acne",Combination,Medium,,,0.9,10,Low,Yes,0,Dry,Regular
+Kimberly Brooks,20,Female,"Port Kyle, Grenada",Vegan,1.9,Low,Redness,Combination,Fair,,Dust,2.0,8,High,Yes,5,Combination,Regular
+Juan Ramos,44,Male,"Port Alexanderland, Vanuatu",Non-Vegetarian,1.7,Low,"Redness, Wrinkles",Rough,Olive,,"Pollen, None",3.8,8,Moderate,No,6,Dry,Never
+Joel Smith,31,Female,"Gillespieberg, Fiji",Non-Vegetarian,3.5,Moderate,"Redness, Wrinkles",Combination,Dark,,"Pollen, None",2.6,8,High,No,4,Normal,Never
+Jon Nguyen,55,Male,"Morrisfort, Turks and Caicos Islands",Vegan,3.8,High,"Wrinkles, Pigmentation, Redness",Rough,Olive,,Dust,3.4,6,High,Yes,5,Oily,Never
+Jodi King,43,Other,"Mejiamouth, Grenada",Non-Vegetarian,2.5,Moderate,"Wrinkles, Dryness, Redness",Smooth,Medium,Psoriasis,,2.3,7,Low,No,0,Oily,Never
+Deborah Morris,58,Other,"Lestermouth, Haiti",Vegetarian,1.8,Moderate,"Wrinkles, Dryness, Acne",Combination,Dark,Psoriasis,,1.5,8,Low,No,7,Oily,Regular
+Jesse Marshall,55,Female,"Gregoryshire, Lebanon",Vegetarian,3.2,High,"Redness, Wrinkles, Pigmentation",Combination,Dark,Eczema,"Pollen, None",0.2,6,Low,Yes,0,Dry,Never
+Madison Hernandez,34,Female,"North Biancashire, Burundi",Vegan,2.2,Low,"Redness, Acne, Dryness",Smooth,Dark,Psoriasis,,2.2,5,Low,No,2,Normal,Occasional
+Wendy Hammond,20,Male,"Fordland, Pitcairn Islands",Non-Vegetarian,2.3,Moderate,"Acne, Wrinkles",Combination,Fair,Eczema,,5.0,5,Moderate,Yes,4,Normal,Never
+Ross Rhodes,56,Male,"Mcdonaldchester, Yemen",Vegan,2.6,Moderate,"Wrinkles, Redness, Dryness",Rough,Medium,Psoriasis,,1.1,7,Moderate,No,7,Combination,Occasional
+Todd Sullivan,27,Female,"North Nicholastown, Tanzania",Vegetarian,1.2,Moderate,"Pigmentation, Wrinkles, Redness",Smooth,Fair,,"Dust, None",5.2,4,Moderate,Yes,0,Combination,Regular
+Sarah Rose,24,Female,"New Nathanielmouth, Italy",Vegan,1.5,Low,Redness,Combination,Medium,Psoriasis,,2.3,5,Low,Yes,2,Oily,Never
+Larry Friedman,55,Other,"Wardbury, Dominican Republic",Vegetarian,1.6,High,Wrinkles,Smooth,Dark,Eczema,,2.2,7,Low,No,4,Normal,Regular
+Jacqueline Jones,59,Other,"Fosterborough, Guam",Vegan,2.3,Moderate,"Wrinkles, Pigmentation, Dryness",Combination,Dark,Psoriasis,,5.7,8,Low,Yes,6,Dry,Regular
+Kurt Santiago,70,Male,"Port Sherri, Montenegro",Vegetarian,2.5,Low,"Wrinkles, Dryness, Pigmentation",Smooth,Medium,,Pollen,5.3,7,High,Yes,4,Dry,Occasional
+Ernest Fernandez,69,Male,"Lake David, Albania",Vegan,3.6,Low,"Redness, Acne, Wrinkles",Rough,Olive,Eczema,"None, Dust",4.7,7,High,No,1,Oily,Occasional
+Darlene Fernandez,52,Male,"Vasquezmouth, Haiti",Vegan,1.4,Low,"Acne, Dryness",Combination,Fair,,,2.4,8,Moderate,Yes,7,Normal,Occasional
+Kevin Johns,65,Male,"West Carlfurt, French Guiana",Non-Vegetarian,2.2,High,Pigmentation,Rough,Medium,Eczema,"None, Pollen",3.5,10,Low,No,3,Combination,Occasional
+Alex Macias,45,Female,"South Jakeville, Uruguay",Non-Vegetarian,3.6,Moderate,"Dryness, Redness",Smooth,Fair,Eczema,Pollen,0.5,5,High,Yes,6,Dry,Occasional
+Thomas Jones,52,Other,"Danielshire, Argentina",Vegan,2.3,High,"Pigmentation, Wrinkles",Rough,Dark,Eczema,,4.1,6,High,Yes,6,Normal,Never
+Tracy Adams,22,Female,"Matthewbury, Korea",Vegetarian,3.2,Moderate,"Redness, Dryness",Combination,Olive,Eczema,,3.7,7,Low,No,5,Combination,Regular
+David Preston,64,Female,"New Crystalland, United Arab Emirates",Non-Vegetarian,3.3,High,"Wrinkles, Acne, Redness",Combination,Olive,Eczema,,2.3,7,Low,No,2,Combination,Never
+Robert Lawrence,59,Female,"North Manuelmouth, Mayotte",Vegan,1.9,Low,"Pigmentation, Redness, Dryness",Smooth,Olive,Eczema,Dust,1.0,4,Low,Yes,7,Normal,Regular
+Jeremy Davis,23,Female,"Joshuahaven, Luxembourg",Vegetarian,2.8,Moderate,"Pigmentation, Dryness, Acne",Rough,Medium,Eczema,,4.7,10,Moderate,No,6,Dry,Occasional
+Alexandra Gardner,59,Male,"Lake Billyfurt, Gambia",Non-Vegetarian,2.3,Low,"Dryness, Wrinkles, Acne",Smooth,Olive,,Pollen,4.0,5,High,Yes,0,Dry,Regular
+Jeffrey Farmer,48,Female,"Lake Jane, Sao Tome and Principe",Vegan,3.9,Low,"Pigmentation, Dryness, Acne",Smooth,Fair,Psoriasis,,3.4,8,Moderate,No,4,Oily,Never
+Jeffrey Nelson,31,Male,"Mcintyreville, India",Vegetarian,2.8,High,Acne,Rough,Dark,Eczema,Dust,4.1,4,Low,No,1,Oily,Occasional
+Eric Snyder,67,Female,"Jefferyshire, Chile",Non-Vegetarian,2.4,Low,"Acne, Dryness",Smooth,Olive,Eczema,,5.0,9,Low,Yes,3,Oily,Regular
+Samantha Stephenson,55,Other,"Tammyfurt, Western Sahara",Non-Vegetarian,1.9,Moderate,Acne,Smooth,Olive,Eczema,"Pollen, Dust",3.5,9,High,No,6,Combination,Never
+Zachary Tate,26,Male,"Changburgh, Gambia",Vegetarian,2.7,High,"Wrinkles, Acne, Dryness",Combination,Dark,,"None, Dust",3.4,7,High,Yes,1,Oily,Occasional
+Monica Keller,21,Female,"East Lisa, Saint Vincent and the Grenadines",Vegan,2.1,Low,Redness,Smooth,Medium,Psoriasis,,3.3,4,Moderate,No,4,Combination,Occasional
+Jessica Reeves,51,Other,"North Michaelburgh, Tokelau",Non-Vegetarian,3.1,Moderate,"Dryness, Acne, Pigmentation",Combination,Medium,Psoriasis,,2.9,7,High,Yes,7,Oily,Occasional
+Ann Martinez MD,60,Male,"Lake Cynthiaview, Burundi",Non-Vegetarian,3.2,Moderate,"Dryness, Redness",Rough,Medium,Psoriasis,"Pollen, Dust",3.3,5,Low,No,5,Oily,Regular
+Alyssa Sullivan,37,Other,"Westside, United States Virgin Islands",Non-Vegetarian,1.9,High,"Dryness, Pigmentation",Rough,Fair,Psoriasis,Pollen,1.2,4,Moderate,No,6,Dry,Never
